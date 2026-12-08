@@ -701,6 +701,33 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .smsg8 .err{background:#b3261e33;color:#ff8a5c}
 .sysp{border-left:5px solid #ffd166}
 
+.ch9{display:flex;flex-direction:column;align-items:center;gap:2px;font-family:Kalam,cursive;color:#f1f1f1}
+.ch9 .c9{border:2px solid #ffffff66;border-radius:12px;padding:5px 14px;font-size:17px;width:90%;text-align:center;animation:c9 8s infinite backwards}
+.ch9 .c9 b{color:#ffd166;margin-right:6px}
+.ch9 .c9.g{border-color:#7ee2a8}
+.ch9 i{font-style:normal;color:#ffd166;animation:c9 8s infinite backwards}
+.ch9>*:nth-child(2){animation-delay:.6s}.ch9>*:nth-child(3){animation-delay:1.2s}.ch9>*:nth-child(4){animation-delay:1.8s}.ch9>*:nth-child(5){animation-delay:2.4s}.ch9>*:nth-child(6){animation-delay:3s}.ch9>*:nth-child(7){animation-delay:3.6s}
+@keyframes c9{0%{opacity:0;transform:translateY(-6px)}8%,88%{opacity:1;transform:none}100%{opacity:0}}
+#dbmode button.on{background:var(--acc);color:#fff}
+.dbview{display:grid;gap:8px;margin-top:10px}
+.dbview .big{background:#1e1f22;color:#eee;border-radius:12px;padding:16px;font-size:14px}
+.dbview .big pre{margin:8px 0;font-size:12px;white-space:pre-wrap}
+.dbview .stp9{display:grid;grid-template-columns:3.2em minmax(0,1fr) auto;gap:10px;align-items:center;background:#fff;border-radius:12px;padding:10px 14px;border:2px solid #0001}
+.dbview .stp9 b{font-size:18px;color:var(--acc)}
+.dbview .stp9 .out{font-family:"Geist Mono",monospace;font-size:12.5px;color:#333;background:#f4f4f4;border-radius:8px;padding:6px 8px;margin-top:4px;display:none}
+.dbview .stp9.open .out{display:block}
+.dbview .stp9 button{min-height:40px;padding:0 12px;border-radius:99px;border:2px solid var(--acc);background:#fff;color:var(--acc);font-weight:700;cursor:pointer}
+.dbview .stp9.bad{border-color:#b3261e}.dbview .stp9.ok{border-color:#137a45}
+.dbmsg{margin-top:10px;font-size:15px;min-height:1.5em}
+.dbmsg .w{color:#b3261e;font-weight:700}.dbmsg .g{color:#137a45;font-weight:700}
+.costlab{display:grid;gap:8px}
+.costlab .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:10px 14px}
+.costlab .r small{display:block;color:#666}
+.costlab select{min-height:40px;border-radius:8px;border:2px solid #0002;padding:0 8px;font-size:14px}
+.costsum{margin-top:12px;background:#1e1f22;color:#eee;border-radius:12px;padding:14px 16px;font-size:15px}
+.costsum b{color:#ffd166;font-size:20px}
+.costsum .bar2{height:12px;border-radius:6px;background:#ffffff1a;overflow:hidden;margin-top:8px}.costsum .bar2 i{display:block;height:100%;background:linear-gradient(90deg,#7ee2a8,#ffd166,#ff4f00);transition:width .5s}
+
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
@@ -740,7 +767,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -4238,7 +4265,210 @@ run_agent("I have ₹5,000. What is the price of an iPhone 17 "
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–8. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<div class="day" id="ai9" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 9 · Week 2</span>
+   <h1>Prompt Chaining</h1>
+   <p>Instead of one giant prompt that does everything, break a complex task into <b>small prompts that each do one job</b>, and pass each answer into the next prompt, like links in a chain. You get easy <b>debugging</b>, <b>modularity</b>, <b>cheaper models for easy steps</b>, and <b>retries per step</b>. Unlike ReAct, <b>you (the developer) decide the steps</b>.</p>
+   <p class="small mute">Video about 41 minutes (Hindi). Notes made from the full transcript. Board redrawn in the style of Sir's iPad notes.</p>
+  </div>
+  <div class="board" aria-label="Animated chain: data flows from one prompt to the next">
+   <div class="ch9">
+    <div class="c9"><b>P1</b> extract resume skills</div><i>⬇</i>
+    <div class="c9"><b>P2</b> extract JD skills</div><i>⬇</i>
+    <div class="c9"><b>P3</b> match → score</div><i>⬇</i>
+    <div class="c9 g"><b>P4</b> score &gt; 60 ? call : reject mail</div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 9 sections">
+ <a href="#e9-tldr">Summary</a><a href="#e9-map">Mind map</a><a href="#e9-qa">Your doubts</a><a href="#e9-what">What (video)</a><a href="#e9-board">Resume chain</a><a href="#e9-why">Why (video)</a><a href="#e9-lab">Debug lab</a><a href="#e9-cost">Model cost lab</a><a href="#e9-vs">vs ReAct</a><a href="#e9-code">Code</a><a href="#e9-bug">Live bug (video)</a><a href="#e9-bonus">Bonus</a><a href="#e9-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e9-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li>Real company tasks are complex (many steps), not "Raju had ₹100…".</li>
+  <li><b>Way 1:</b> one huge prompt with every step ("buy land, make the map, get permission, dig, build, paint…"). <b>Way 2:</b> split into sub-tasks; one prompt per sub-task; feed each LLM answer into the next prompt. Way 2 = <b>prompt chaining</b>.</li>
+  <li><b>Why chain:</b> (1) <b>debugging</b>: see exactly which step went wrong; (2) <b>modularity</b>: fix only that step's prompt/function; (3) <b>different models</b>: expensive model for hard steps, cheap/free for easy ones; (4) <b>retry</b> a single step until it is perfect.</li>
+  <li><b>vs ReAct:</b> in ReAct you give tools and the LLM decides the order. In chaining, <b>you decide</b> the steps and their order.</li>
+  <li>Demo: resume skills → JD skills → match + score + verdict. Sir hit a bug live and found it step by step: a missing <code>f</code> before the string, so the resume text never reached the LLM.</li>
+ </ul>
+</div></section>
+
+<section class="band alt" id="e9-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm9all">Open all</button><button type="button" id="mm9none">Close all</button><button type="button" id="mm9quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm9" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 9"></svg></div>
+ <div class="mmnote" id="mm9note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e9-qa"><div class="wrap">
+ <h2>Sir answers your comments first</h2>
+ <div class="grid">
+  <div class="card"><h3>"Where did we implement ReAct?"</h3><p class="small">You don't implement ReAct. It is the <b>name of the concept</b>: the LLM itself decides which available tool to use, when and where, based on your prompt. An interview asks "what is ReAct?", never "implement ReAct".</p></div>
+  <div class="card"><h3>"The code feels complex"</h3><p class="small">Give it time. Don't copy the code as it is. Watch once, then write it yourself line by line. Stuck on syntax? Ask ChatGPT to explain, then type it yourself (no Ctrl+C / Ctrl+V). Sir's own main language is C/C++; he is learning Python slowly too.</p></div>
+  <div class="card"><h3>"Please upload your notes"</h3><p class="small">Sir doesn't, on purpose: "Make your own notes: in a copy, on an iPad, anywhere." Use these notes for revision, but write your own too.</p></div>
+  <div class="card"><h3>"I want a RAG project"</h3><p class="small">It will come when RAG is taught. Practise by changing Sir's prompts and making them more complex.</p></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="e9-what"><div class="wrap">
+ <h2>Animated lesson: building a house, two ways</h2>
+ <div class="player" id="pl-house"></div>
+</div></section>
+
+<section class="band" id="e9-board"><div class="wrap">
+ <h2>Sir's board: the resume chain</h2>
+ <div class="board wide">
+  <svg viewBox="0 0 760 380" class="bdraw">
+   <g class="ink"><rect x="20" y="70" width="110" height="40" rx="14"/><rect x="190" y="70" width="250" height="44" rx="16"/><rect x="190" y="140" width="250" height="44" rx="16"/><rect x="190" y="210" width="250" height="60" rx="16"/><rect x="190" y="295" width="330" height="60" rx="16"/>
+   <path d="M130 92 H190 M130 162 H190 M130 240 H190 M130 325 H190"/><rect x="20" y="140" width="110" height="40" rx="14"/><rect x="20" y="220" width="110" height="40" rx="14"/><rect x="20" y="305" width="110" height="40" rx="14"/>
+   <path d="M450 92 H520 M450 162 H520 M450 240 H520 M530 325 H560" style="stroke:#ffd166"/></g>
+   <g class="hand" font-size="20"><text x="20" y="40" font-size="26">Kya zarurat hai??</text><text x="42" y="97">Prompt 1</text><text x="42" y="167">Prompt 2</text><text x="42" y="247">Prompt 3</text><text x="42" y="332">Prompt 4</text>
+   <text x="205" y="99">Extract resume skills</text><text x="205" y="169">Extract JD skills</text><text x="205" y="236">Match the skills</text><text x="205" y="260">and generate a score</text><text x="205" y="320">if score &gt; 60 → call (HR)</text><text x="205" y="344">else → reject email</text>
+   <text x="530" y="98" fill="#ffd166">LLM call 1</text><text x="530" y="168" fill="#ffd166">LLM call 2</text><text x="530" y="246" fill="#ffd166">LLM call 3</text><text x="570" y="331" fill="#ffd166">LLM call 4</text></g>
+  </svg>
+ </div>
+ <p class="small">Each step's output becomes the next step's input: P1 and P2 produce skill lists, P3 gets both lists, P4 gets the score. Step 4 is a <b>conditional</b> step: what happens next depends on the score.</p>
+</div></section>
+
+<section class="band alt" id="e9-why"><div class="wrap">
+ <h2>Animated lesson: 4 reasons to chain</h2>
+ <div class="player" id="pl-why9"></div>
+</div></section>
+
+<section class="band" id="e9-lab"><div class="wrap">
+ <h2>Debug lab: find the broken step</h2>
+ <p>HR complains: "<b>Rahul's resume matches the job, but he got 30 and a rejection email!</b>" Something is broken. Pick a mode and try to find the bug.</p>
+ <div class="e5mode" id="dbmode"><button type="button" data-m="big" class="on">One big prompt</button><button type="button" data-m="chain">Prompt chain</button><button type="button" id="dbnew">🎲 New hidden bug</button></div>
+ <div id="dbview" class="dbview"></div>
+ <div id="dbmsg" class="dbmsg" aria-live="polite"></div>
+ <p class="small mute">A teaching game: one step is secretly broken each time. Skills are from Sir's demo resume and JD.</p>
+</div></section>
+
+<section class="band alt" id="e9-cost"><div class="wrap">
+ <h2>Model cost lab: strong model only where needed</h2>
+ <p>Sir: you wouldn't disturb the topper to ask where the best golgappa outside college is; ask that to anyone. Pick a model for each step.</p>
+ <div id="costlab" class="costlab"></div>
+ <div id="costsum" class="costsum"></div>
+ <p class="small mute">Made-up relative prices (₹ per 1,000 calls) just to show the idea; real prices depend on the provider and model.</p>
+</div></section>
+
+<section class="band" id="e9-vs"><div class="wrap">
+ <h2>Prompt chaining vs ReAct</h2>
+ <div class="vs2">
+  <div class="card"><h3>ReAct (Episode 8)</h3><p class="small">You write <b>tools</b> (PDF reader, score, extract, email) and give one big goal. The <b>LLM decides</b> the order: "Email first? No, extract first, then score, then email." If it gets confused it might make the map before buying land.</p></div>
+  <div class="card hl"><h3>Prompt chaining (this episode)</h3><p class="small"><b>You decide</b> the steps and order in code: "Today, go buy land. Only that." Then "Now make the map." Each prompt does one fixed job; the order never changes.</p></div>
+ </div>
+ <div class="tabwrap"><table class="rt">
+  <thead><tr><th></th><th>ReAct</th><th>Prompt chaining</th></tr></thead>
+  <tbody>
+   <tr><td>Who decides the steps?</td><td>The LLM</td><td>The developer</td></tr>
+   <tr><td>Order of steps</td><td>Can change per question</td><td>Fixed in code (maybe with if-else)</td></tr>
+   <tr><td>Good for</td><td>Open questions with many tools</td><td>Known workflows (resume screening, report pipelines)</td></tr>
+   <tr><td>Debugging</td><td>Read the Thought / Action log</td><td>Print each step's output</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="band alt" id="e9-code"><div class="wrap">
+ <h2>Code: chain.py (week2/day8)</h2>
+ <div class="codehead"><h3>chain.py (fixed version)</h3><button data-copy="c9py">Copy</button></div>
+<pre id="c9py">import os, time
+from dotenv import load_dotenv
+from groq import Groq
+
+load_dotenv()
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+model = "llama-3.3-70b-versatile"
+
+jd = """We need a backend developer with Python, FastAPI, Django,
+PostgreSQL, Docker, AWS and REST API experience."""
+resume = """Rahul Sharma - 3 years experience. Built REST APIs with Python and
+FastAPI, MySQL database, Docker containers, Git for version control."""
+
+def ask_llm(system_prompt, user_prompt):
+    """One reusable LLM call: give a system + user prompt, get text back."""
+    sys_message = {"role": "system", "content": system_prompt}
+    user_message = {"role": "user", "content": user_prompt}
+    messages = [sys_message, user_message]
+    response = client.chat.completions.create(model=model, messages=messages)
+    return response.choices[0].message.content
+
+def step1_resume_extract(resume):
+    system_prompt = """You are a professional HR assistant. Extract the skills from the
+candidate's resume provided. Only return the skills, no other information.
+Do not invent any skills by yourself.
+Output format: just return comma-separated skills, no other filler information."""
+    user_prompt = f"Extract the skills from this resume: {resume}"   # f is a MUST
+    return ask_llm(system_prompt, user_prompt)
+
+def step2_jd_extract(jd):
+    system_prompt = """You are a professional HR assistant. Extract the skills from the
+job description provided. Only return the skills. Do not invent any skills.
+Output format: just return comma-separated skills, no other filler information."""
+    user_prompt = f"Extract the skills from this JD: {jd}"
+    return ask_llm(system_prompt, user_prompt)
+
+def step3_match(candidate, jd_skills):
+    system_prompt = """You are a professional HR assistant. Compare the skills of the
+candidate and the skills required in the JD and produce a final score between 1 and 100.
+Also produce a short verdict whether the candidate is a good fit for the role."""
+    user_prompt = f"Compare and match the skills.\nJD skills: {jd_skills}\nCandidate skills: {candidate}"
+    return ask_llm(system_prompt, user_prompt)
+
+candidate = step1_resume_extract(resume)   # LLM call 1
+print("STEP 1:", candidate)
+time.sleep(2)
+jd_skills = step2_jd_extract(jd)           # LLM call 2
+print("STEP 2:", jd_skills)
+time.sleep(2)
+score = step3_match(candidate, jd_skills)  # LLM call 3 (uses outputs 1 + 2)
+print("STEP 3:", score)</pre>
+ <h3>Sir's final output</h3>
+ <div class="tabwrap"><table class="rt">
+  <thead><tr><th>Skill (JD)</th><th>Candidate</th><th>Result</th></tr></thead>
+  <tbody>
+   <tr><td>Python</td><td>✓</td><td class="ok">match</td></tr><tr><td>FastAPI</td><td>✓</td><td class="ok">match</td></tr><tr><td>Docker</td><td>✓</td><td class="ok">match</td></tr><tr><td>REST API</td><td>✓</td><td class="ok">match</td></tr>
+   <tr><td>Django</td><td>✗</td><td class="cut">missing</td></tr><tr><td>PostgreSQL</td><td>✗ (knows MySQL)</td><td class="cut">missing</td></tr><tr><td>AWS</td><td>✗</td><td class="cut">missing</td></tr>
+   <tr><td>Git</td><td>✓ (not required)</td><td>extra skill</td></tr>
+  </tbody></table></div>
+ <div class="say"><b>Result:</b> 4 of 7 required skills matched, plus Git as a bonus → <b>score 60</b>, verdict: "a fair fit, strong foundation". The scoring logic was the LLM's own; you can write your own algorithm too.</div>
+</div></section>
+
+<section class="band" id="e9-bug"><div class="wrap">
+ <h2>Animated lesson: Sir's live bug hunt</h2>
+ <div class="player" id="pl-bug9"></div>
+ <div class="say"><b>Sir:</b> "This live debugging was important to show you; no fake 'it always works' tutorials. If I had written one giant prompt, I could not have found this. Here I changed only step 1 and step 2's prompts; step 3 never needed touching."</div>
+</div></section>
+
+<section class="band alt" id="e9-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">The video description mentions these; they were not shown in the video.</p>
+ <div class="grid">
+  <div class="card"><h3>"1 employee vs 4 specialists"</h3><p class="small">One employee doing everything gets tired and makes mixed-up mistakes. Four specialists each do one job well. Each chain step is a specialist.</p></div>
+  <div class="card"><h3>Conditional routing</h3><p class="small">Step 1 can classify the message (Episode 7!), then code sends it to a different "specialist" prompt: billing prompt, technical prompt, refund prompt. Most support bots work like this.</p></div>
+  <div class="card"><h3>When NOT to chain</h3><p class="small">Simple one-step tasks. Every extra step = one more LLM call (more time, more tokens, more rate-limit risk). Chain only when steps are really different.</p></div>
+  <div class="card"><h3>Make links stable</h3><p class="small">Ask each step for a fixed output format (comma list, one word, or JSON with Pydantic, Episode 5), so the next step always receives clean input.</p></div>
+ </div>
+ <div class="say"><b>Homework:</b> implement this chain yourself, make it more complex (add step 4: score &gt; 60 → "call for interview", else → "rejection email"), or plug it into your Week 1 resume project.</div>
+</div></section>
+
+<section class="band" id="e9-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="e9cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="e9ts"></ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–9. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -4302,7 +4532,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -5634,6 +5864,84 @@ const T=[['0:02','ReAct = Reasoning + Action'],['0:32','LLM vs AI agent'],['1:26
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
 document.getElementById('e8ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=solZdnrrtG4&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai8 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+makeMindMap('mm9','Episode 9 · Prompt Chaining',[
+ ['Your doubts','#7cc4ea','L',[['ReAct','A concept name, not something to implement.'],['Interview','"What is ReAct?", not "implement ReAct".'],['Code feels hard','Give time; write it yourself line by line.'],['Notes','Make your own notes.']]],
+ ['What is it','#ff8a5c','L',[['Complex task','Company tasks have many steps.'],['Way 1','One huge prompt with every step.'],['Way 2','Split into sub-tasks, one prompt each.'],['Chain','Output of one prompt → input of next.']]],
+ ['Resume chain','#f28bb4','L',[['P1','Extract resume skills.'],['P2','Extract JD skills.'],['P3','Match + score (1–100) + verdict.'],['P4','score > 60 → HR call, else rejection email.']]],
+ ['Why chain','#7ee2a8','R',[['Debugging','See which step broke (score 30 case).'],['Modularity','Fix only that step\'s function/prompt.'],['Different models','Expensive LLM for hard steps, cheap for easy.'],['Retry steps','Re-run one step until perfect.']]],
+ ['vs ReAct','#ffd166','R',[['ReAct','LLM decides which tool and when.'],['Chaining','Developer decides steps + order.'],['House example','ReAct might make the map before buying land.']]],
+ ['Code','#c9a7ff','R',[['ask_llm(system, user)','One reusable call function.'],['step1 / step2 / step3','One function per prompt.'],['Pass outputs','step3(candidate, jd_skills).'],['time.sleep(2)','Between LLM calls.']]],
+ ['Live bug','#ff4f00','R',[['Symptom','"No resume provided."'],['Found by','Printing each step.'],['Cause','Missing f in f-string.'],['Fix 2','Output format: comma-separated skills.'],['Result','4/7 matched + Git → score 60.']]]]);
+
+MK('pl-house',[
+ {t:'Company tasks are complex',c:'Not "Raju had ₹100 and spent ₹50". Real tasks have many steps, e.g. the resume parser: extract skills, match with JD, score…',v:bw(`<div class="chips"><span>📄 read resume</span><span>🔎 extract skills</span><span>⚖ match JD</span><span>💯 score</span><span>✉ verdict</span></div>`)},
+ {t:'Way 1: one giant prompt',c:'"Buy land, then get the map made, then get permission, then dig, build rooms, paint…" Everything in ONE prompt, given to one LLM.',v:bw(`<div class="row2"><div class="box">📜 buy land + map + permission + dig + rooms + paint…</div><span>→</span><div class="box hl">🤖 one LLM</div><span>→</span><div class="box">🏠 ?</div></div>`)},
+ {t:'Way 2: break it into sub-tasks',c:'Task 1: buy land. Task 2: make the map. Task 3: digging… Each sub-task gets its own prompt.',v:bw(`<div class="row2"><div class="box">1 · land</div><div class="box">2 · map</div><div class="box">3 · dig</div><div class="box">4 · build</div></div>`)},
+ {t:'Pass the answer forward',c:'LLM 1 says "land bought at these coordinates". That output goes into prompt 2, which makes the map. The map goes to the engineer step…',v:bw(`<div class="row2"><div class="box">🤖 LLM 1<br><small>land at (x, y)</small></div><span>→</span><div class="box">🤖 LLM 2<br><small>map</small></div><span>→</span><div class="box hl">🤖 LLM 3<br><small>build</small></div></div>`)},
+ {t:'That is prompt chaining',c:'One prompt = one job. Its answer is used in the next prompt, until you reach the final answer. Chain = links joined one after another.',v:bw(`<div class="big">🔗 prompt → answer → prompt → answer → ✅</div>`)}],5400);
+
+MK('pl-why9',[
+ {t:'1 · Debugging',c:'A candidate who matches the JD gets score 30 and a rejection. With one giant prompt you only see "30". Which step was wrong?',v:bw(`<div class="chat2"><div class="m u">HR: this resume matches, why 30?? 😠</div><div class="m a bad">One big prompt → only "30" visible</div></div>`)},
+ {t:'Chain: check step by step',c:'Resume skills OK? ✓. JD skills OK? ✓. Matching… bug found! Touch only that step.',v:bw(`<div class="row2"><div class="box">P1 ✓</div><div class="box">P2 ✓</div><div class="box hl">P3 ✗ bug</div><div class="box">P4</div></div>`)},
+ {t:'2 · Modularity',c:'Bug in step 3? Change only the matching function or its prompt. The PDF reader, extractors and email step stay untouched.',v:bw(`<div class="chips"><span>pdf_reader()</span><span>extract()</span><span style="outline:3px solid #ff4f00">match() ← fix only this</span><span>email()</span></div>`)},
+ {t:'3 · Different models',c:'Reading a resume is hard → strong (costly) model. Matching two lists or sending an email is easy → cheap/free model. You pay per token, whatever the task.',v:bw(`<div class="row2"><div class="box hl">💎 strong model<br><small>extract skills</small></div><div class="box">🪙 cheap model<br><small>match · email</small></div></div>`)},
+ {t:'Topper and golgappa',c:'Ask the topper the hard doubts. Ask anyone else where the best golgappa outside college is. Don\'t waste the expensive one.',v:bw(`<div class="big">🧠 hard doubt → topper · 🥟 golgappa → anyone</div>`)},
+ {t:'4 · Retry a step',c:'If extraction keeps failing, re-run and refine just that prompt again and again until it is perfect.',v:bw(`<div class="row2"><div class="box">P1 🔁 🔁 🔁 ✓</div><span>→</span><div class="box">P2</div><span>→</span><div class="box">P3</div></div>`)}],5400);
+
+MK('pl-bug9',[
+ {t:'Run 1: wrong output',c:'Sir runs chain.py. Something is wrong. Debug like in a company: check which step broke.',v:bw(`<div class="ps"><div class="pst">$ uv run chain.py</div>… something is off ❌</div>`)},
+ {t:'Print each step',c:'print(step1), print(step2), print(step3). Step 3 says: "To compare I need the actual job description and candidate details."',v:bw(`<div class="chat2"><div class="m a bad">STEP 3: I will need the actual JD and candidate details.</div></div>`)},
+ {t:'Go back to step 1',c:'Print candidate. Step 1 says: "There is no resume provided." So the bug starts at step 1, not step 3!',v:bw(`<div class="chat2"><div class="m a bad">STEP 1: There is no resume provided.</div></div>`)},
+ {t:'Found it: missing f',c:'"Extract the skills from this resume: {resume}" without f sends the literal word {resume}, not its content. Use an f-string wherever a variable goes in a string.',v:bw(`<div class="row2"><div class="box">"…resume: {resume}" ❌</div><span>→</span><div class="box hl">f"…resume: {resume}" ✓</div></div>`)},
+ {t:'Also: file not saved 😅',c:'One run still failed because the file wasn\'t saved. Save, run again. Now it works.',v:bw(`<div class="big">💾 Ctrl+S, then run</div>`)},
+ {t:'Refine step 1 & 2 output',c:'Matching marked Git as "non-matching" by mistake. Fix: an output format in steps 1 and 2: "return only comma-separated skills, no filler".',v:bw(`<div class="chips"><span>Python</span><span>FastAPI</span><span>MySQL</span><span>Docker</span><span>REST API</span><span>Git</span></div>`)},
+ {t:'Final: score 60',c:'4 of 7 matched (Python, FastAPI, Docker, REST API), missing Django, PostgreSQL, AWS, extra Git. Score 60, "fair fit". Only prompts 1 and 2 were changed.',v:bw(`<div class="big">💯 60 · fair fit</div>`)}],5400);
+
+/* debug lab */
+const STEPS=[
+ ['P1','Extract resume skills','Python, FastAPI, MySQL, Docker, REST API, Git','There is no resume provided.','f-string missing: the LLM got the word {resume}, not the text.'],
+ ['P2','Extract JD skills','Python, FastAPI, Django, PostgreSQL, Docker, AWS, REST API','Python, Docker','Prompt too vague; it dropped most required skills.'],
+ ['P3','Match + score','matched 4/7 (+Git) → score 60','matched 4/7 (+Git) → score 30','Scoring formula bug: it divided by the wrong number.'],
+ ['P4','score > 60 ? call : reject','score 60 → follow-up review','score 90 → rejection email ✉','Condition written backwards (> and < swapped).']];
+let bug=0,mode='big',found=false,checks=0;
+const view=document.getElementById('dbview'),msg=document.getElementById('dbmsg');
+function newBug(){bug=Math.floor(Math.random()*4);found=false;checks=0;render();msg.innerHTML=''}
+function render(){
+ if(mode==='big'){view.innerHTML=`<div class="big"><b>One giant prompt</b><pre>"Read the resume, extract skills, extract the JD skills,
+match them, make a score, if score &gt; 60 call HR, else send rejection…"</pre>Output: <b style="color:#ff8a8a">score 30 → rejection email sent</b><br><br><button type="button" id="dbguess" style="min-height:40px;border-radius:99px;padding:0 14px;font-weight:700">Which step is broken?</button></div>`;
+  document.getElementById('dbguess').onclick=()=>{msg.innerHTML='<span class="w">You can\'t tell!</span> You only see the final answer. You\'d have to ask the AI to dump its whole reasoning and read all of it. Switch to <b>Prompt chain</b>.'};return}
+ view.innerHTML=STEPS.map((s,i)=>`<div class="stp9" data-i="${i}"><b>${s[0]}</b><div>${esc(s[1])}<div class="out">${esc(i===bug?s[3]:s[2])}</div></div><button type="button">Print output</button></div>`).join('');
+ view.querySelectorAll('.stp9').forEach(el=>{el.querySelector('button').onclick=()=>{const i=+el.dataset.i;el.classList.add('open');checks++;
+  if(i===bug){el.classList.add('bad');found=true;msg.innerHTML=`<span class="w">Bug found in ${STEPS[i][0]}</span> after ${checks} check${checks>1?'s':''}: ${esc(STEPS[i][4])} Fix only this step; the others stay as they are. That's <b>modularity</b>.`}
+  else{el.classList.add('ok');if(!found)msg.innerHTML=`<span class="g">${STEPS[i][0]} looks right ✓</span> Don't touch it. Check the next one.`}}});
+}
+document.querySelectorAll('#dbmode [data-m]').forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll('#dbmode [data-m]').forEach(x=>x.classList.toggle('on',x===b));msg.innerHTML='';render()});
+document.getElementById('dbnew').onclick=newBug;newBug();
+
+/* cost lab */
+const CS=[['Extract resume skills','hard: messy text',true],['Extract JD skills','hard: long paragraph',true],['Match two lists + score','easy',false],['Send email / call HR','very easy',false]];
+const PR={strong:100,cheap:8};
+const cl=document.getElementById('costlab');
+cl.innerHTML=CS.map((s,i)=>`<label class="r"><span>${esc(s[0])}<small>${esc(s[1])}</small></span><select data-i="${i}"><option value="strong">💎 strong model</option><option value="cheap">🪙 cheap model</option></select></label>`).join('');
+function cost(){let t=0,warn='';cl.querySelectorAll('select').forEach(s=>{t+=PR[s.value];const c=CS[s.dataset.i];if(c[2]&&s.value==='cheap')warn=' ⚠ A cheap model may extract skills badly here; quality can drop.'});
+ document.getElementById('costsum').innerHTML=`Cost: <b>₹${t}</b> per 1,000 resumes (all-strong = ₹400). ${t===216&&!warn?'✅ Best mix: strong only where needed.':''}${warn}<div class="bar2"><i style="width:${t/4}%"></i></div>`}
+cl.querySelectorAll('select').forEach(s=>s.onchange=cost);cost();
+
+const C=[['What is prompt chaining?','Splitting a complex task into small prompts, each doing one job, and passing each LLM answer into the next prompt.'],['Two ways to do a complex task?','1) One giant prompt with all steps. 2) Sub-tasks, one prompt each, chained.'],['4 reasons to chain?','Debugging, modularity, different models per step (cost), retry single steps.'],['Why is debugging easier?','You can print and check each step\'s output, and find exactly which step broke.'],['Modularity means?','A bug means changing only that step\'s function or prompt, not the whole code.'],['Why use different models?','You pay per token whatever the task. Use a strong model only for hard steps, cheap/free for easy ones.'],['Chaining vs ReAct?','ReAct: the LLM decides which tool and when. Chaining: the developer fixes the steps and their order.'],['What were the 4 resume steps?','Resume skills → JD skills → match + score + verdict → if score > 60 call HR else rejection email.'],['What was Sir\'s live bug?','Missing f before the string, so {resume} was sent as literal text: "no resume provided".'],['How to make chain links stable?','Give each step a clear output format, e.g. "only comma-separated skills, no filler".'],['Is ReAct something you implement?','No. It\'s the concept name for an LLM deciding its own tool use. Interviews ask what it is.'],['Final score in the demo?','60: 4/7 skills matched (missing Django, PostgreSQL, AWS), Git extra.']];
+document.getElementById('e9cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e9cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:02','Intro: Episode 9'],['0:22','Comments: RAG project'],['0:29','Doubt: where is ReAct implemented?'],['1:49','Doubt: code feels complex'],['2:05','Why no notes are uploaded'],['3:55','Today: prompt chaining'],['4:14','How we used prompts so far'],['5:01','Company tasks are complex'],['5:52','Way 1: one giant prompt (house)'],['6:44','Way 2: break into sub-tasks'],['8:18','Chain: answer → next prompt'],['9:09','Why? Resume example'],['10:12','P1: extract resume skills'],['11:00','P2: extract JD skills'],['11:41','P3: match + score'],['12:31','P4: if score > 60'],['13:36','Reason 1: debugging'],['14:06','Score 30 story'],['17:24','Bad house: whose fault?'],['18:22','Reason 2: modularity'],['18:59','Reason 3: different models'],['20:57','Topper vs golgappa'],['21:12','Reason 4: retry steps'],['21:43','Chaining vs ReAct'],['24:00','Code: chain.py setup'],['24:50','ask_llm function'],['26:05','Step 1 function'],['29:06','Step 2: JD'],['29:26','Step 3: match'],['31:32','Run the chain + sleep'],['32:38','Live bug!'],['34:49','"No resume provided"'],['36:04','Fix: f-string'],['38:03','Add output format'],['39:29','Score 60 explained'],['40:13','Why chaining helped + homework']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e9ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=-aOdRksvZSo&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#ai9 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
 
