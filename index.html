@@ -675,6 +675,32 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .pbs span{font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px}
 .pbs .y{background:#137a4522;color:#137a45}.pbs .n{background:#b3261e22;color:#b3261e}
 
+.rloop{width:100%;height:auto}
+.rloop .rl-ring{fill:none;stroke:#ffffff33;stroke-width:3;stroke-dasharray:6 8}
+.rloop .rl-dot{fill:#ff4f00}
+.rloop .rn rect{fill:#2a2b30;stroke:#ffd166;stroke-width:2}
+.rloop .rn text{fill:#f1f1f1}
+.rloop .n1{animation:rnp 6s infinite}.rloop .n2{animation:rnp 6s 2s infinite}.rloop .n3{animation:rnp 6s 4s infinite}
+@keyframes rnp{0%,25%{opacity:1}35%,100%{opacity:.45}}
+.sim8{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px}
+@media (max-width:760px){.sim8{grid-template-columns:1fr}}
+#sq8 button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.st8{display:flex;flex-direction:column;gap:6px}
+.st8 label{display:flex;gap:10px;align-items:center;background:#fff;border:2px solid #0001;border-radius:10px;padding:8px 12px;cursor:pointer;min-height:44px;font-size:14px}
+.st8 label.on{border-color:#137a45}.st8 input{width:20px;height:20px;accent-color:#137a45}
+.st8 code{font-size:12px}
+.mini8{width:100%;max-width:340px;margin-top:10px}
+.mini8 .m8 rect{fill:#fff;stroke:#bbb;stroke-width:2;transition:.3s}
+.mini8 .m8.on rect{fill:#ff4f00;stroke:#ff4f00}.mini8 .m8.on text{fill:#fff}
+.mini8 .m8[data-k="f"].on rect{fill:#137a45;stroke:#137a45}
+.smsg8{background:#1e1f22;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:320px;max-height:480px;overflow:auto}
+.smsg8 .mm{border-radius:10px;padding:8px 12px;font-size:13.5px;line-height:1.55;animation:pop .35s;white-space:pre-wrap;font-family:"Geist Mono",monospace}
+.smsg8 .mm small{display:block;font-family:Geist,sans-serif;font-size:11px;font-weight:700;letter-spacing:.5px;opacity:.8;margin-bottom:2px}
+.smsg8 .sys{background:#ffd16622;color:#ffd166}.smsg8 .usr{background:#1f5fd6;color:#fff}.smsg8 .ast{background:#2a2b30;color:#eee;border:1px solid #444}
+.smsg8 .obs{background:#137a4533;color:#7ee2a8}.smsg8 .fin{background:#137a45;color:#fff;font-family:Geist,sans-serif;font-size:15px}
+.smsg8 .err{background:#b3261e33;color:#ff8a5c}
+.sysp{border-left:5px solid #ffd166}
+
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
@@ -714,7 +740,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -3987,7 +4013,232 @@ print(llm_answer(good_prompt))   # technical</pre>
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–7. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<div class="day" id="ai8" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 8 · Week 2</span>
+   <h1>ReAct: Your First AI Agent</h1>
+   <p><b>ReAct = Reasoning + Acting</b> (not the JavaScript library!). An LLM alone only knows its old training data. Give it <b>tools</b>, and let it run a loop: <b>Thought → Action (call one tool) → Observation (tool result) → repeat</b>, until it has the <b>Final Answer</b>. This is the line between a plain LLM and an AI agent.</p>
+   <p class="small mute">Video about 38 minutes (Hindi). Notes made from the full transcript. Board redrawn in the style of Sir's iPad notes.</p>
+  </div>
+  <div class="board" aria-label="Animated ReAct loop">
+   <svg viewBox="0 0 360 260" class="rloop">
+    <circle cx="180" cy="130" r="92" class="rl-ring"/>
+    <circle r="7" class="rl-dot"><animateMotion dur="6s" repeatCount="indefinite" path="M180 38 A92 92 0 1 1 179.9 38"/></circle>
+    <g class="hand" text-anchor="middle" font-size="17">
+     <g class="rn n1"><rect x="120" y="18" width="120" height="38" rx="12"/><text x="180" y="43">💭 Thought</text></g>
+     <g class="rn n2"><rect x="232" y="150" width="120" height="38" rx="12"/><text x="292" y="175">🔧 Action</text></g>
+     <g class="rn n3"><rect x="8" y="150" width="130" height="38" rx="12"/><text x="73" y="175">👀 Observation</text></g>
+     <text x="180" y="136" fill="#7ee2a8" font-size="15">repeat until</text><text x="180" y="156" fill="#7ee2a8" font-size="15">Final Answer ✓</text>
+    </g>
+   </svg>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 8 sections">
+ <a href="#e8-tldr">Summary</a><a href="#e8-map">Mind map</a><a href="#e8-why">Why tools (video)</a><a href="#e8-amz">Which tool? (video)</a><a href="#e8-loop">The loop (video)</a><a href="#e8-sim">Agent simulator</a><a href="#e8-sys">System prompt</a><a href="#e8-code">Code walkthrough</a><a href="#e8-run">Live run</a><a href="#e8-bonus">Bonus</a><a href="#e8-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e8-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li><b>Plain LLM:</b> question in, answer out. <b>AI agent:</b> a full service that can book tickets, check flights, track orders… ReAct is the most important step from one to the other.</li>
+  <li>LLMs are trained on data <b>up to a date</b>. "Temperature in Bangalore today?", "Dubai hotel prices now?", "Who is the new PM?" are <b>present-time questions</b>: training data can't answer them.</li>
+  <li>Fix: give the LLM <b>tools</b> (APIs: weather service, travel site, news, calculator…). Answer = <b>historical knowledge + tool results</b>.</li>
+  <li>New problem: with many tools (ChatGPT has thousands), <b>which tool, when, how many times?</b> Thousands of combinations; output of one tool may be the input of the next. You can't write if-else for it.</li>
+  <li><b>ReAct loop:</b> the LLM itself decides the next small step, calls <b>one tool</b>, <b>stops</b>, reads the <b>observation</b>, and repeats until it can give the <b>Final Answer</b>.</li>
+  <li>In code: tools = plain Python functions; a detailed system prompt explains the loop and format; a <code>for</code> loop with a step limit; regex to read the Action; append each answer + observation to <code>messages</code> (memory); <code>time.sleep</code> for rate limits.</li>
+ </ul>
+</div></section>
+
+<section class="band alt" id="e8-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm8all">Open all</button><button type="button" id="mm8none">Close all</button><button type="button" id="mm8quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm8" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 8"></svg></div>
+ <div class="mmnote" id="mm8note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e8-why"><div class="wrap">
+ <h2>Animated lesson: why LLMs need tools</h2>
+ <div class="player" id="pl-why8"></div>
+ <div class="say"><b>API in one line (Sir):</b> a travel company says "if you want hotel prices, ask me and I'll tell you". That "ask me" door is an API. A tool for the LLM is just such a door (or a Python function).</div>
+</div></section>
+
+<section class="band alt" id="e8-amz"><div class="wrap">
+ <h2>Animated lesson: the real problem, which tool?</h2>
+ <p>Sir's example: an online shop hands customer support to an AI agent = an LLM + tools for everything you can do on the site.</p>
+ <div class="player" id="pl-amz"></div>
+ <div class="say"><b>Key point:</b> the user writes normal English, not code. The LLM must decide which tools, in what order, and how many times. With only 7 tools there are thousands of possible combinations, so no human can pre-write if-else rules for all of them.</div>
+</div></section>
+
+<section class="band" id="e8-loop"><div class="wrap">
+ <h2>Animated lesson: the ReAct loop on Sir's iPhone question</h2>
+ <p><b>"I want to buy an iPhone 17. I have ₹5,000. If I buy it, how much money will I be left with?"</b> Looks simple, but it has layers.</p>
+ <div class="player" id="pl-loop8"></div>
+ <div class="board wide">
+  <svg viewBox="0 0 760 300" class="bdraw">
+   <g class="ink"><path d="M40 60 H280" /><path d="M560 30 C 600 40, 610 110, 600 150 C 610 190, 600 260, 560 270" style="stroke:#ffd166"/><path d="M60 120 L90 120 M60 175 L90 175 M60 230 L90 230 M60 280 L90 280"/></g>
+   <g class="hand" font-size="21"><text x="40" y="50">System prompt:</text><text x="100" y="128">decide karna hai ki kya kaam</text><text x="100" y="183">iske liye kaunsa available tool</text><text x="100" y="238">tool ko execute</text><text x="100" y="288">observation reuse kar lena</text>
+   <text x="620" y="130" fill="#ffd166">jab tak</text><text x="620" y="165" fill="#ffd166">final answer</text><text x="620" y="200" fill="#ffd166">mil jaaye</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="band alt" id="e8-sim"><div class="wrap">
+ <h2>Agent simulator: run a ReAct agent step by step</h2>
+ <p>Pick a question, switch tools on/off, and press <b>Next step</b>. Watch the loop light up and the <code>messages</code> list (the agent's memory) grow.</p>
+ <div class="sim8">
+  <div class="sim8l">
+   <h3 class="small">1 · Question</h3><div class="presets" id="sq8"></div>
+   <h3 class="small">2 · Tools given to the agent</h3><div id="st8" class="st8"></div>
+   <div class="e5mode"><button type="button" id="snext8">Next step ▶</button><button type="button" id="sauto8">Auto-run</button><button type="button" id="sreset8">Reset</button></div>
+   <svg viewBox="0 0 300 120" class="mini8" aria-hidden="true">
+    <g text-anchor="middle" font-size="13" font-family="Geist,sans-serif">
+     <g class="m8" data-k="t"><rect x="10" y="40" width="80" height="34" rx="10"/><text x="50" y="62">Thought</text></g>
+     <g class="m8" data-k="a"><rect x="110" y="40" width="80" height="34" rx="10"/><text x="150" y="62">Action</text></g>
+     <g class="m8" data-k="o"><rect x="210" y="40" width="80" height="34" rx="10"/><text x="250" y="62">Observation</text></g>
+     <path d="M90 57 H110 M190 57 H210 M250 74 V100 H50 V74" fill="none" stroke="#999" stroke-width="2"/>
+     <g class="m8" data-k="f"><rect x="105" y="2" width="90" height="28" rx="10"/><text x="150" y="21">Final ✓</text></g>
+    </g>
+   </svg>
+  </div>
+  <div class="sim8r">
+   <h3 class="small">messages (memory) <span id="sstep8" class="mute"></span></h3>
+   <div id="smsg8" class="smsg8" aria-live="polite"></div>
+  </div>
+ </div>
+ <p class="small mute">A scripted simulation of the agent's behaviour (prices are Sir's toy values; Dubai/order numbers are made up for these notes).</p>
+</div></section>
+
+<section class="band" id="e8-sys"><div class="wrap">
+ <h2>The system prompt (the most important part)</h2>
+ <p>"ReAct is a concept for us. The model doesn't understand the word 'ReAct'; you must explain the steps." Sir's prompt has: role, tools + exact call examples, the rules (the loop), and the format.</p>
+<pre class="sysp">You are a shopping assistant.
+
+You have these tools:
+1. get_product_price[product_name]  -> returns the price of a product
+2. calculator[expression]           -> returns the result of a math expression
+
+IMPORTANT: call tools exactly like these examples:
+Action: get_product_price[iPhone 17]
+Action: calculator[5000 - 1000]
+Never write: get_product_price(product="iPhone 17")
+
+Follow these rules:
+1. Decide what you need to do next.
+2. Call only ONE tool at a time.
+3. After writing an Action, STOP immediately.
+4. Never guess or invent a tool result.
+5. Wait until you receive an Observation.
+6. Then decide your next action. Repeat 1-6.
+7. When the task is complete, give the final answer.
+
+Format:
+Thought: what you are thinking
+Action: tool_name[argument]
+
+When finished:
+Final Answer: your answer</pre>
+ <div class="grid">
+  <div class="card"><h3>Why so detailed?</h3><p class="small">A free model is "a bit dumb". If the prompt is loose, it won't follow the loop. "Assume it is a very simple person and explain from its level." A strong paid model needs less help.</p></div>
+  <div class="card"><h3>Thought is for debugging</h3><p class="small">We ask it to print its Thought so we can see if it is reasoning wrong, and then fix the prompt.</p></div>
+  <div class="card"><h3>"Never invent a result"</h3><p class="small">Otherwise it may skip the tool and just say "iPhone 17 costs 2 lakh". Answers must come from your tools.</p></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="e8-code"><div class="wrap">
+ <h2>Code walkthrough: react_agent.py</h2>
+ <div class="cw">
+  <pre id="cw8code"></pre>
+  <div class="cwside"><b id="cw8t"></b><p id="cw8c"></p><div class="cwbtn"><button type="button" id="cw8prev">◀ Back</button><button type="button" id="cw8play">▶ Play</button><button type="button" id="cw8next">Next ▶</button></div><small id="cw8n"></small></div>
+ </div>
+ <div class="codehead"><h3>Full code</h3><button data-copy="c8py">Copy</button></div>
+<pre id="c8py">import os, re, time
+from dotenv import load_dotenv
+from groq import Groq
+
+load_dotenv()
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+model = "llama-3.3-70b-versatile"
+
+# ---------- Tools: plain Python functions ----------
+def get_product_price(product):
+    prices = {"iPhone 17": 1000, "iPhone 15": 500}
+    return prices.get(product.strip(), 0)
+
+def calculator(expression):
+    return eval(expression)          # demo only: eval is unsafe for real users (see Bonus)
+
+tools = {"get_product_price": get_product_price, "calculator": calculator}
+
+system_prompt = """...the system prompt shown above..."""
+
+def run_agent(question, max_steps=5):
+    messages = [{"role": "system", "content": system_prompt},
+                {"role": "user", "content": question}]
+    for step in range(max_steps):              # 5 for a simple product; more for complex ones
+        print(f"\n--- Step {step + 1} ---")
+        response = client.chat.completions.create(
+            model=model, messages=messages, temperature=0)
+        answer = response.choices[0].message.content
+        print(answer)
+
+        if "Final Answer:" in answer:          # agent has finished
+            break
+
+        match = re.search(r"Action:\s*(\w+)\[(.*?)\]", answer)   # find the action
+        if match:
+            tool_name, tool_input = match.group(1), match.group(2)
+            if tool_name in tools:
+                observation = tools[tool_name](tool_input)
+            else:
+                observation = "Tool not found"
+            print("Observation:", observation)
+            # memory: what the LLM said + what the tool returned
+            messages.append({"role": "assistant", "content": answer})
+            messages.append({"role": "user", "content": f"Observation: {observation}"})
+        time.sleep(5)                          # rate limit between LLM calls
+
+run_agent("I have ₹5,000. What is the price of an iPhone 17 "
+          "and how much money will I have left?")</pre>
+ <p class="small mute">Shown in the shape Sir describes (tools dict, detailed system prompt, step loop, regex for the action, memory, sleep). Small details such as the exact regex are written for these notes.</p>
+</div></section>
+
+<section class="band" id="e8-run"><div class="wrap">
+ <h2>Sir's live run</h2>
+ <div class="ps"><div class="pst"><span>python react_agent.py</span><i></i><i></i><i></i></div><pre id="run8"></pre></div>
+ <div class="grid">
+  <div class="card"><h3>It decided by itself</h3><p class="small">Nobody told it "use get_product_price with iPhone 17". It read the question, picked the tool and the argument on its own.</p></div>
+  <div class="card"><h3>Memory made step 2 work</h3><p class="small">It knew the price was ₹1,000 only because the step-1 answer and observation were appended to <code>messages</code>.</p></div>
+  <div class="card"><h3>Good vs weak models</h3><p class="small">This thinking normally runs hidden (Gemini/ChatGPT show it with "show thinking"). Better models reason more carefully and pick tools better.</p></div>
+ </div>
+ <div class="say"><b>Coming next:</b> the Week 2 project will be an AI assistant for <b>your own portfolio</b>: give it your resume, education and background as tools, host it, and visitors can ask "what are this person's skills?". Homework: make this agent more complex in any way you like.</div>
+</div></section>
+
+<section class="band alt" id="e8-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">Extra notes, not shown in the video.</p>
+ <div class="grid">
+  <div class="card"><h3>Where ReAct comes from</h3><p class="small">The video description says it comes from a 2022 research paper ("ReAct: Synergizing Reasoning and Acting in Language Models"). Most agent frameworks use this same idea underneath.</p></div>
+  <div class="card"><h3>Never eval() user text</h3><p class="small"><code>eval</code> runs any Python code. In a real app a user could make the agent run something dangerous. Use a safe math parser instead.</p></div>
+  <div class="card"><h3>Always keep a step limit</h3><p class="small"><code>max_steps</code> stops an agent that keeps calling tools forever and burning tokens.</p></div>
+  <div class="card"><h3>Native tool calling</h3><p class="small">Modern APIs (including Groq) can also take a <code>tools</code> list and return structured tool calls, so you don't need regex. Writing it by hand first teaches what happens inside.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="e8-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="e8cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="e8ts"></ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–8. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -4051,7 +4302,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -5292,6 +5543,97 @@ const T=[['0:09','"B.Tech in prompt engineering"'],['0:54','Sir\'s college story
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
 document.getElementById('e7ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=hveoP-ioP9I&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai7 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+const code=c=>`<pre style="margin:8px 0 0;font-size:13px;text-align:left;max-width:580px;white-space:pre-wrap">${esc(c)}</pre>`;
+makeMindMap('mm8','Episode 8 · ReAct agents',[
+ ['LLM vs agent','#7cc4ea','L',[['Plain LLM','Question in, answer out.'],['AI agent','A full service: books tickets, checks flights, tracks orders.'],['ReAct','The key step from LLM to agent.'],['Not JavaScript','ReAct = Reasoning + Acting.']]],
+ ['Why tools','#ff8a5c','L',[['Training cut-off','Knows data only up to a date.'],['Present questions','Today\'s weather, hotel prices, new PM.'],['Tools = APIs','Weather service, travel site, news, calculator.'],['Answer =','Historical knowledge + tool results.']]],
+ ['Which tool?','#f28bb4','L',[['Many tools','ChatGPT has thousands.'],['Shop agent','order status, track, return, refund, search, update address.'],['Combinations','Thousands, even with 7 tools.'],['Chains','One tool\'s output → next tool\'s input.'],['No if-else','Can\'t pre-write rules for English questions.']]],
+ ['The loop','#7ee2a8','R',[['Thought','Decide the next small job.'],['Action','Call ONE available tool, then stop.'],['Observation','The tool\'s result.'],['Repeat','Reuse the observation for the next step.'],['Final Answer','Stop when the whole task is done.']]],
+ ['System prompt','#ffd166','R',[['Role','"You are a shopping assistant."'],['Tools + examples','Exact call format: tool[arg].'],['Rules','One tool, stop, never invent, wait, repeat.'],['Format','Thought / Action / Final Answer.'],['Be detailed','Weak models need simple, clear steps.']]],
+ ['Code','#c9a7ff','R',[['Tools','Plain Python functions in a dict.'],['for step in range(5)','Step limit = design choice.'],['"Final Answer:" → break','Agent finished.'],['Regex','Find tool name + argument.'],['Memory','Append answer + observation to messages.'],['sleep','Rate limit.']]],
+ ['Live run','#ff4f00','R',[['Step 1','get_product_price[iPhone 17] → 1000.'],['Step 2','calculator[5000 - 1000] → 4000.'],['Step 3','Final Answer: ₹1,000; ₹4,000 left.'],['Next project','AI assistant for your portfolio.']]]]);
+
+MK('pl-why8',[
+ {t:'An LLM is trained on old data',c:'Suppose a model is trained on all internet data up to 20 July. It knows how to build a website, cricket rules, past prime ministers…',v:bw(`<div class="row2"><div class="box">🌐 internet data until 20 July</div><span>→</span><div class="box hl">🤖 LLM</div></div>`)},
+ {t:'A present-time question',c:'On 25 July someone asks: "What is the temperature in Bangalore today?" The 25 July temperature can\'t be in data that ended on 20 July.',v:bw(`<div class="chat2"><div class="m u">Temperature in Bangalore today?</div><div class="m a bad">❓ not in my training data</div></div>`)},
+ {t:'More such questions',c:'Dubai hotel prices right now, today\'s match result, the new prime minister after a change… all need live information.',v:bw(`<div class="chips"><span>🌡 weather today</span><span>🏨 hotel prices now</span><span>🏏 today\'s match</span><span>🏛 new PM</span></div>`)},
+ {t:'Give the LLM tools',c:'A weather department API, a travel company API, a news API, a calculator… The LLM can ask them.',v:bw(`<div class="row2"><div class="box hl">🤖 LLM</div><span>⇄</span><div class="box">🌡 weather API</div><div class="box">🏨 travel API</div><div class="box">📰 news API</div><div class="box">🧮 calculator</div></div>`)},
+ {t:'Answer = memory + tools',c:'Static facts ("11 players in cricket") from training; live facts from tools. Great! But this creates a new problem…',v:bw(`<div class="row2"><div class="box">📚 historical knowledge</div><span>+</span><div class="box">🔧 tool results</div><span>=</span><div class="box hl">✓ answer</div></div>`)}],5400);
+
+const T7=['order_status','track_delivery','return_item','refund_item','search_product','update_address','check_eligibility'];
+const tl=(on)=>`<div class="chips">${T7.map(t=>`<span class="${on.includes(t)?'pos':''}">${t}</span>`).join('')}</div>`;
+MK('pl-amz',[
+ {t:'Shop support agent = LLM + tools',c:'Everything you can do on the site is a tool: order status, track delivery, return, refund, search product, update address…',v:bw(tl([]))},
+ {t:'"Where is my order?"',c:'Needs: order_status, then track_delivery if shipped. Refund and return are not needed.',v:bw(tl(['order_status','track_delivery']))},
+ {t:'"Refund my order"',c:'Needs: order_status, track_delivery (already delivered? maybe not eligible), a check, then refund_item.',v:bw(tl(['order_status','track_delivery','check_eligibility','refund_item']))},
+ {t:'"My comb hasn\'t reached my address"',c:'order_status, track_delivery, check the address… "Oh, wrong address? Change it" → update_address too.',v:bw(tl(['order_status','track_delivery','update_address']))},
+ {t:'Chains: output → input',c:'Find the order ID, pass it to order status, pass that result to tracking… The path is different for every question.',v:bw(`<div class="row2"><div class="box">order_id</div><span>→</span><div class="box">order_status(id)</div><span>→</span><div class="box">track_delivery(...)</div><span>→</span><div class="box hl">answer</div></div>`)},
+ {t:'So the LLM must decide',c:'Which tool, when, how many times. With ChatGPT-size tool lists (email, docs, flights, hotels, food…) the problem is huge. That is why ReAct exists.',v:bw(`<p class="big">which tool? when? how many times?</p>`)}],5600);
+
+MK('pl-loop8',[
+ {t:'The question has layers',c:'1) price of iPhone 17 (changes daily → tool). 2) user has ₹5,000 (remember it). 3) money left = subtraction (calculator tool).',v:bw(`<div class="row2"><div class="box">price? 🔧</div><div class="box">₹5,000 📝</div><div class="box">5000 − price 🧮</div></div>`)},
+ {t:'Thought 1',c:'"First I need to find the price of an iPhone 17."',v:bw(`<div class="chat2"><div class="m a">Thought: First I need the price of an iPhone 17.</div></div>`)},
+ {t:'Action 1 → STOP',c:'Calls exactly one tool and stops writing.',v:bw(`<div class="chat2"><div class="m a">Action: get_product_price[iPhone 17]</div></div>`)},
+ {t:'Observation 1',c:'Our Python code runs the tool and sends back the result. It is added to memory.',v:bw(`<div class="chat2"><div class="m u" style="background:#137a45">Observation: 1000</div></div>`)},
+ {t:'Thought 2 → Action 2',c:'"Now I know the price is ₹1,000. I need to calculate how much will be left." Looks like maths → calculator.',v:bw(`<div class="chat2"><div class="m a">Thought: Price is ₹1000. Calculate money left.</div><div class="m a">Action: calculator[5000 - 1000]</div></div>`)},
+ {t:'Observation 2',c:'The calculator tool returns 4000.',v:bw(`<div class="chat2"><div class="m u" style="background:#137a45">Observation: 4000</div></div>`)},
+ {t:'Final Answer',c:'"The task is complete." → "The price of an iPhone 17 is ₹1,000 and you will have ₹4,000 left."',v:bw(`<div class="chat2"><div class="m a" style="background:#137a45;color:#fff">Final Answer: The price of an iPhone 17 is ₹1000 and you will be left with ₹4000.</div></div>`)}],5200);
+
+/* simulator */
+const SC=[{q:'I have ₹5,000. Price of iPhone 17 and money left?',tools:['get_product_price','calculator','get_weather'],steps:[['First I need to find the price of an iPhone 17.','get_product_price','iPhone 17','1000'],['Now I know the price is ₹1000. I need to calculate how much money will be left.','calculator','5000 - 1000','4000']],final:'The price of an iPhone 17 is ₹1000 and you will be left with ₹4000.'},
+ {q:'Delhi → Dubai, non-stop flight, 3-star hotel. Total cost?',tools:['get_hotel_price','get_flight_price','calculator','get_weather'],steps:[['First find the price of a 3-star hotel in Dubai.','get_hotel_price','Dubai, 3-star','6000'],['Store it. Now find a non-stop flight from Delhi to Dubai.','get_flight_price','Delhi-Dubai, non-stop','18000'],['Add hotel and flight prices.','calculator','6000 + 18000','24000']],final:'A 3-star hotel (₹6,000) plus a non-stop Delhi–Dubai flight (₹18,000) costs about ₹24,000 in total.'},
+ {q:'Where is my order #12345?',tools:['order_status','track_delivery','refund_item','update_address'],steps:[['First check the status of order 12345.','order_status','12345','shipped'],['It is shipped, so track the delivery.','track_delivery','12345','At Bhopal hub, arriving tomorrow']],final:'Your order #12345 has been shipped. It is at the Bhopal hub and should arrive tomorrow.'}];
+let si=0,ton=new Set(),msgs=[],k=0,done=false,auto=null;
+const sq=document.getElementById('sq8'),st=document.getElementById('st8'),sm=document.getElementById('smsg8');
+sq.innerHTML=SC.map((s,i)=>`<button type="button" data-i="${i}">${esc(s.q)}</button>`).join('');
+const lit=x=>document.querySelectorAll('.mini8 .m8').forEach(g=>g.classList.toggle('on',g.dataset.k===x));
+const render=()=>{sm.innerHTML=msgs.map(m=>`<div class="mm ${m[0]}"><small>${m[1]}</small>${esc(m[2])}</div>`).join('');sm.scrollTop=1e5;document.getElementById('sstep8').textContent=` · ${msgs.length} messages`};
+const reset=()=>{clearInterval(auto);auto=null;document.getElementById('sauto8').textContent='Auto-run';const s=SC[si];k=0;done=false;msgs=[['sys','system','You are an assistant. Tools: '+[...ton].join(', ')+'. Follow Thought → Action → Observation… Final Answer.'],['usr','user',s.q]];lit('');render()};
+const drawTools=()=>{const s=SC[si];st.innerHTML=s.tools.map(t=>`<label class="${ton.has(t)?'on':''}"><input type="checkbox" data-t="${t}" ${ton.has(t)?'checked':''}><code>${t}</code></label>`).join('');st.querySelectorAll('input').forEach(x=>x.onchange=()=>{x.checked?ton.add(x.dataset.t):ton.delete(x.dataset.t);drawTools();reset()})};
+const pick=i=>{si=i;sq.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));ton=new Set(SC[i].tools);drawTools();reset()};
+let phase=0;
+const next=()=>{if(done)return;const s=SC[si];
+ if(k>=s.steps.length){msgs.push(['fin','assistant · Final Answer',s.final]);lit('f');done=true;render();return}
+ const [th,tool,arg,obs]=s.steps[k];
+ if(phase===0){msgs.push(['ast','assistant · Thought',`Thought: ${th}`]);lit('t');phase=1}
+ else if(phase===1){msgs[msgs.length-1][2]+=`\nAction: ${tool}[${arg}]`;msgs[msgs.length-1][1]='assistant · Thought + Action';lit('a');phase=2}
+ else{if(ton.has(tool)){msgs.push(['obs','user · Observation',`Observation: ${obs}`]);lit('o');k++;phase=0}
+  else{msgs.push(['err','user · Observation','Observation: Tool not found']);lit('o');msgs.push(['fin','assistant · Final Answer',`Sorry, I can't answer this fully: I don't have the "${tool}" tool. (A good prompt says: never invent a tool result.)`]);done=true}}
+ render()};
+document.getElementById('snext8').onclick=next;document.getElementById('sreset8').onclick=reset;
+document.getElementById('sauto8').onclick=e=>{if(auto){clearInterval(auto);auto=null;e.target.textContent='Auto-run';return}e.target.textContent='❚❚ Pause';auto=setInterval(()=>{if(done){clearInterval(auto);auto=null;e.target.textContent='Auto-run';return}next()},1200)};
+sq.querySelectorAll('button').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(0);
+
+/* code walkthrough */
+const CL=[['def get_product_price(product):','Tool 1','A tool is just a Python function. In the real world it would call an API (a shop, MakeMyTrip…).'],['    prices = {"iPhone 17": 1000, "iPhone 15": 500}',null],['    return prices.get(product.strip(), 0)',null],['def calculator(expression):','Tool 2','eval("5000 - 1000") → 4000. Any valid expression works.'],['    return eval(expression)',null],['tools = {"get_product_price": ..., "calculator": ...}','Tools dict','Name → function, so we can call the tool the LLM names.'],['def run_agent(question, max_steps=5):','The agent','Takes the user\'s question.'],['    messages = [system_prompt, question]','Start memory','System (the rules) + user (the question).'],['    for step in range(max_steps):','Step limit','5 here. A complex product may need 20 or 100: a design decision.'],['        answer = LLM(messages)','Ask the LLM','It replies with Thought + Action, or Final Answer.'],['        if "Final Answer:" in answer: break','Finished?','The prompt told it to write "Final Answer:" when done.'],['        match = re.search(r"Action:\\s*(\\w+)\\[(.*?)\\]", answer)','Regex','Pattern search: pull out the tool name and the argument from the text (like catching the word "toilet" in a question you only half understand).'],['        if tool_name in tools: observation = tools[tool_name](tool_input)','Run the tool','If the tool doesn\'t exist → "Tool not found".'],['        messages.append(assistant answer)','Memory 1','The assistant role: what the LLM said this step.'],['        messages.append("Observation: ...")','Memory 2','The tool result, so the next step knows the price was 1000.'],['        time.sleep(5)','Rate limit','Many LLM calls in a row → wait between them.']];
+const cc=document.getElementById('cw8code');cc.innerHTML=CL.map((l,i)=>`<span class="ln" data-i="${i}">${esc(l[0])}</span>`).join('');
+const stp=CL.map((l,i)=>[i,l]).filter(x=>x[1][1]);let ci=0,ct=null;
+const cshow=n=>{ci=(n+stp.length)%stp.length;const [i,l]=stp[ci];cc.querySelectorAll('.ln').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));document.getElementById('cw8t').textContent=l[1];document.getElementById('cw8c').textContent=l[2];document.getElementById('cw8n').textContent=`Step ${ci+1} / ${stp.length}`};
+const cstop=()=>{clearInterval(ct);ct=null;document.getElementById('cw8play').textContent='▶ Play'};
+document.getElementById('cw8prev').onclick=()=>{cstop();cshow(ci-1)};document.getElementById('cw8next').onclick=()=>{cstop();cshow(ci+1)};
+document.getElementById('cw8play').onclick=()=>{if(ct){cstop();return}document.getElementById('cw8play').textContent='❚❚ Pause';ct=setInterval(()=>{if(ci>=stp.length-1){cstop();return}cshow(ci+1)},3800)};cshow(0);
+
+/* live run typing */
+const RUN='--- Step 1 ---\nThought: First, I need to find the price of an iPhone 17 to determine how much it will cost.\nAction: get_product_price[iPhone 17]\nObservation: 1000\n\n--- Step 2 ---\nThought: Now that I know the price of an iPhone 17 is ₹1000, I need to calculate how much money will be left after buying it.\nAction: calculator[5000 - 1000]\nObservation: 4000\n\n--- Step 3 ---\nThought: I have calculated that ₹4000 will be left after buying an iPhone 17. The task is now complete.\nFinal Answer: The price of an iPhone 17 is ₹1000, and you will be left with ₹4000.';
+const r8=document.getElementById('run8');let ri=0;const rt=()=>{r8.innerHTML=esc(RUN.slice(0,ri)).replace(/(Observation: \d+)/g,'<span class="ok">$1</span>').replace(/(Final Answer:.*)/,'<span class="ok">$1</span>')+'<span class="cur"></span>';if(ri<RUN.length){ri+=3;setTimeout(rt,18)}else setTimeout(()=>{ri=0;rt()},5000)};
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)r8.textContent=RUN;else new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){rt();o.disconnect()}}).observe(r8);
+
+/* cards + ts */
+const C=[['ReAct stands for?','Reasoning + Acting.'],['Why can\'t a plain LLM answer "weather today"?','Its training data ends at a date; it needs a live tool.'],['What is a tool for an LLM?','An API or function it can call (weather, prices, calculator…).'],['What problem do many tools create?','Deciding which tool, when and how many times.'],['Why not if-else rules?','Users write free English; thousands of tool combinations.'],['The ReAct loop?','Thought → Action → Observation → repeat → Final Answer.'],['How many tools per step?','One. Then stop and wait for the observation.'],['What is an observation?','The tool\'s result fed back to the LLM.'],['How does the agent remember step 1?','Append its answer and the observation to messages.'],['How does the code know the agent is done?','"Final Answer:" appears in the answer.'],['What is max_steps for?','A limit on loop steps; set by how complex your product is.'],['Why print the Thought?','To debug wrong reasoning and improve the prompt.']];
+document.getElementById('e8cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e8cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:02','ReAct = Reasoning + Action'],['0:32','LLM vs AI agent'],['1:26','How ChatGPT is trained'],['2:10','Present-time questions'],['4:18','Giving the LLM tools'],['4:50','What an API is'],['6:12','Problem: which tool?'],['6:49','Shop support agent example'],['8:13','"Where is my order?"'],['9:18','Thousands of combinations'],['10:52','Tool output → next input'],['12:37','ReAct explained'],['12:51','iPhone 17 question'],['15:55','The ReAct loop'],['16:44','Dubai trip example'],['18:35','How to implement it'],['18:55','System prompt steps'],['20:47','Code: tools'],['22:20','Code: system prompt'],['23:25','Exact call examples'],['24:00','Rules of the loop'],['26:14','Output format'],['27:46','run_agent'],['28:47','Step limit'],['30:10','Final Answer check'],['30:41','Regex for the action'],['32:42','Memory: append messages'],['33:39','sleep for rate limit'],['34:05','Live run'],['36:26','Hidden thinking in ChatGPT/Gemini'],['37:10','Next: portfolio assistant project']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e8ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=solZdnrrtG4&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#ai8 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
 

@@ -3,7 +3,7 @@
 Interactive study notes (B1 English) with animated lessons, mind maps and revision cards.
 
 - **NLP:** Day 1 to Day 8 (Intro, Pipeline, Preprocessing, Text Representation, Word2Vec, Text Classification, POS Tagging, Duplicate Questions project)
-- **AI Engineer:** Episode 1 to 7 (Setup, First LLM call, System role + Temperature, Tokens, Pydantic + JSON, Resume Evaluator project, Prompt Engineering)
+- **AI Engineer:** Episode 1 to 8 (Setup, First LLM call, System role + Temperature, Tokens, Pydantic + JSON, Resume Evaluator project, Prompt Engineering, ReAct agents)
 
 Live site: https://shiv8434.github.io/AIENGINEERINGNOTES/
 
