@@ -650,6 +650,31 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .rank6 .tag2{font-size:11px;font-weight:700;border-radius:99px;padding:2px 8px;margin-left:6px}
 .rank6 .top{background:#137a4522;color:#137a45}.rank6 .bot{background:#b3261e22;color:#b3261e}
 
+.six{display:flex;flex-direction:column;gap:6px;font-family:Kalam,cursive}
+.six span{border:2px solid #ffd166;color:#ffd166;border-radius:10px;padding:4px 12px;font-size:18px;animation:sixin 7s infinite backwards}
+.six span:nth-child(2){animation-delay:.5s}.six span:nth-child(3){animation-delay:1s}.six span:nth-child(4){animation-delay:1.5s}.six span:nth-child(5){animation-delay:2s}.six span:nth-child(6){animation-delay:2.5s}
+@keyframes sixin{0%{opacity:0;transform:translateX(-12px)}8%,88%{opacity:1;transform:none}100%{opacity:0}}
+.badp{border-left:5px solid #b3261e}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:14px}
+.shots .s{background:#fff;border-radius:12px;padding:14px;border-top:4px solid var(--acc)}
+.shots .s b{font-size:18px}.shots .s pre{font-size:12px;margin:8px 0 0;white-space:pre-wrap}
+.pb{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:16px}
+@media (max-width:760px){.pb{grid-template-columns:1fr}}
+.pbt{display:flex;flex-direction:column;gap:6px}
+.pbt label{display:flex;gap:10px;align-items:center;background:#fff;border:2px solid #0001;border-radius:10px;padding:8px 12px;cursor:pointer;min-height:44px}
+.pbt label.on{border-color:var(--acc)}
+.pbt input{width:20px;height:20px;accent-color:#ff4f00}
+.pbt small{display:block;color:#666;font-size:12px}
+#pbm button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.pbp{margin:0 0 10px;font-size:12.5px;white-space:pre-wrap;max-height:300px;overflow:auto}
+.pbp .hl{color:#ffd166}
+.pba{background:#1e1f22;color:#eee;border-radius:12px;padding:14px;min-height:70px;font-size:15px;line-height:1.6;animation:pop .3s}
+.pba.one{font-family:"Geist Mono",monospace;font-size:26px;color:#7ee2a8;text-align:center}
+.pba.bad{color:#ff8a5c}
+.pbs{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.pbs span{font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px}
+.pbs .y{background:#137a4522;color:#137a45}.pbs .n{background:#b3261e22;color:#b3261e}
+
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
@@ -689,7 +714,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -3773,7 +3798,196 @@ for r in all_results[-2:]:
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–6. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<div class="day" id="ai7" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 7 · Week 2</span>
+   <h1>Prompt Engineering in 30 Minutes</h1>
+   <p>Prompt engineering is not magic and you don't need a special degree for it. It is common sense: make the prompt <b>clear, not vague</b>. A production prompt has <b>6 parts</b>: <b>Role, Task, Constraints, Output format, Examples (zero/one/few-shot), Fallback</b>. Sir builds a customer-complaint classifier and adds them one by one.</p>
+   <p class="small mute">Video about 36 minutes (Hindi). Notes made from the full transcript. Board redrawn in the style of Sir's iPad notes.</p>
+  </div>
+  <div class="board" aria-label="Animated: six prompt parts stack up into one prompt">
+   <div class="six">
+    <span>1 · Role</span><span>2 · Task</span><span>3 · Constraints</span><span>4 · Output format</span><span>5 · Examples</span><span>6 · Fallback</span>
+   </div>
+   <p class="hand" style="text-align:center;margin:10px 0 0;color:#7ee2a8">= an engineered prompt ✓</p>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 7 sections">
+ <a href="#e7-tldr">Summary</a><a href="#e7-map">Mind map</a><a href="#e7-why">Why (video)</a><a href="#e7-bad">Bad prompt</a><a href="#e7-six">6 parts (video)</a><a href="#e7-role">Role tips</a><a href="#e7-shot">Zero/one/few-shot</a><a href="#e7-fb">Fallback (video)</a><a href="#e7-lab">Prompt builder lab</a><a href="#e7-code">Code</a><a href="#e7-bonus">Bonus</a><a href="#e7-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e7-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li>Some colleges now sell "B.Tech with specialisation in prompt engineering". Sir: you don't need it. Prompt engineering = <b>improving your prompt so you get a better result</b>. Put 6 things in it and it is engineered.</li>
+  <li><b>Why it matters:</b> LLMs are <b>not deterministic</b> (unlike a calculator, 2 + 2 always = 4). The same question gives slightly different answers. In production the output goes to code, so it must be <b>stable</b>. And a bot must be <b>limited</b> to its job (a food-delivery bot shouldn't write Python code or give relationship advice).</li>
+  <li><b>Role:</b> who you are, by domain/responsibility. "You are a genius engineer" doesn't make the model smarter.</li>
+  <li><b>Task:</b> one clear action ("classify the issue"). <b>Constraints:</b> boundaries ("only billing, technical or return"). <b>Output format:</b> exact shape ("one word only").</li>
+  <li><b>Examples:</b> zero-shot (none), one-shot (one), few-shot (many). The model copies your examples.</li>
+  <li><b>Fallback:</b> what to do when input fits nothing ("answer other"). Don't code only the happy path; Murphy's law: anything that can go wrong will.</li>
+ </ul>
+</div></section>
+
+<section class="band alt" id="e7-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm7all">Open all</button><button type="button" id="mm7none">Close all</button><button type="button" id="mm7quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm7" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 7"></svg></div>
+ <div class="mmnote" id="mm7note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e7-why"><div class="wrap">
+ <h2>Animated lesson: why prompt engineering?</h2>
+ <div class="player" id="pl-why7"></div>
+ <div class="say"><b>Sir's story:</b> his own expensive college sold "CSE with specialisation in business analytics and optimisation". The teacher's whole explanation was things like "show a Haldiram ad on your bus route". Fancy names don't mean special knowledge. Same with prompt engineering: it is simple logic and common sense.</div>
+</div></section>
+
+<section class="band alt" id="e7-bad">
+ <div class="wrap">
+ <h2>The bad (vague) prompt</h2>
+ <p>The company wants every complaint sent to the right team: billing team, engineering team, returns team. A weak engineer writes:</p>
+<pre class="badp">This is a user complaint:
+My laptop is not working.
+Handle this.</pre>
+ <div class="grid">
+  <div class="card"><h3>What goes wrong</h3><p class="small">No role, no clear task, no categories, no format. Every run gives a different paragraph, sometimes with stars or extra punctuation. The next program can't use it.</p></div>
+  <div class="card"><h3>It "handles" anything</h3><p class="small">"My girlfriend left me" → it gives relationship advice and calls it "breakup/separation". An electronics shop's bot shouldn't do that.</p></div>
+  <div class="card"><h3>Whose fault?</h3><p class="small">"Not the LLM's. If it breaks, it's your fault: you wrote a bad prompt and told it nothing."</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="e7-six"><div class="wrap">
+ <h2>Animated lesson: the 6 parts, added one by one (Sir's live demo)</h2>
+ <div class="player" id="pl-six"></div>
+</div></section>
+
+<section class="band alt" id="e7-role"><div class="wrap">
+ <h2>Writing a good role</h2>
+ <div class="vs2">
+  <div class="card hl"><h3>✓ Domain / responsibility</h3><p class="small"><code>You are a senior engineer responsible for reviewing code.</code><br><code>You are a support assistant at a mobile/laptop company.</code><br><code>You are a Python developer.</code></p></div>
+  <div class="card no"><h3>✗ "Make it smarter"</h3><p class="small"><code>You are a genius engineer. Build GTA 6.</code><br><code>You are Pratyush Narayan. Teach like him.</code><br>If writing a role made a model smarter, everyone would take the free model and write "You are the newest, best model". Calling someone a hero doesn't make them one.</p></div>
+ </div>
+ <div class="board wide">
+  <svg viewBox="0 0 760 210" class="bdraw">
+   <g class="ink"><rect x="20" y="20" width="160" height="50" rx="16"/><path d="M180 45 H260"/><rect x="420" y="100" width="320" height="90" rx="16" style="stroke:#ffd166"/></g>
+   <g class="hand" font-size="21"><text x="60" y="53">Role</text><text x="270" y="52">who are you?</text><text x="40" y="120">domain → which field</text><text x="40" y="160">responsibility → which job</text>
+   <text x="440" y="135" fill="#ffd166">role ≠ more intelligence</text><text x="440" y="172" fill="#ffd166" font-size="18">(it only sets the viewpoint)</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="band" id="e7-shot"><div class="wrap">
+ <h2>Examples: zero-shot, one-shot, few-shot</h2>
+ <div class="shots" id="shots"></div>
+ <div class="say"><b>Why examples work:</b> when Sir taught DSA, the theory was fine, but a dry run on an example went straight into the head. Same for an LLM: it tries to copy your example, so results improve.</div>
+</div></section>
+
+<section class="band alt" id="e7-fb"><div class="wrap">
+ <h2>Animated lesson: fallback, happy path and Murphy's law</h2>
+ <div class="player" id="pl-fb7"></div>
+</div></section>
+
+<section class="band" id="e7-lab"><div class="wrap">
+ <h2>Prompt builder lab</h2>
+ <p>Switch the 6 parts on and off, pick a customer message, and see the full prompt and how the answer changes, like in Sir's demo.</p>
+ <div class="pb">
+  <div>
+   <div class="pbt" id="pbt"></div>
+   <h3 class="small" style="margin-top:12px">Customer message</h3>
+   <div class="presets" id="pbm"></div>
+  </div>
+  <div>
+   <h3 class="small">Prompt sent to the LLM</h3>
+   <pre class="pbp" id="pbp"></pre>
+   <h3 class="small">LLM answer</h3>
+   <div class="pba" id="pba" aria-live="polite"></div>
+   <div class="pbs" id="pbs"></div>
+  </div>
+ </div>
+ <p class="small mute">Answers follow the behaviour Sir showed live, written for these notes (not a real model call).</p>
+</div></section>
+
+<section class="band alt" id="e7-code"><div class="wrap">
+ <h2>Code: prompt_engineering.py (week2/day6)</h2>
+ <p>Setup is the same as before (uv init, venv, activate, uv add groq python-dotenv). Sir now skips showing it: "You have learnt it; no time to waste."</p>
+ <div class="codehead"><h3>prompt_engineering.py</h3><button data-copy="c7py">Copy</button></div>
+<pre id="c7py">import os
+from dotenv import load_dotenv
+from groq import Groq
+
+load_dotenv()
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+model = "llama-3.3-70b-versatile"
+
+def llm_answer(prompt):
+    """Send one prompt, get the answer text back."""
+    message = {"role": "user", "content": prompt}
+    messages = [message]
+    response = client.chat.completions.create(model=model, messages=messages)
+    answer = response.choices[0].message.content
+    return answer
+
+# --- BAD prompt: vague, run it a few times and compare ---
+bad_prompt = """This is a user complaint:
+My laptop is not working.
+Classify this."""
+print(llm_answer(bad_prompt))
+
+# --- ENGINEERED prompt: all 6 parts ---
+good_prompt = """Role: You are a support assistant at a mobile and laptop company.
+Task: You have to classify the issue into a category.
+Constraints: Classify the issue into one of the three categories,
+namely billing, technical, return.
+Output format: Your answer should be in one word only. The word should be
+one of the categories given in the constraints.
+Example: For instance, if he wants a refund, then the category is return.
+Fallback: If the issue is unrelated to any of the categories mentioned in
+the constraints, then the answer should be other.
+
+This is a user complaint:
+My laptop is not working."""
+print(llm_answer(good_prompt))   # technical</pre>
+ <h3>Sir's live results</h3>
+ <div class="tabwrap"><table class="rt">
+  <thead><tr><th>Prompt version</th><th>"My laptop is not working"</th><th>"My girlfriend left me"</th></tr></thead>
+  <tbody>
+   <tr><td>Bad prompt</td><td>A paragraph: "technical issue… hardware malfunction…", slightly different every run</td><td>"Breakup / relationship issue" + advice</td></tr>
+   <tr><td>+ Role</td><td>Asks support-style questions (error messages? what happened before?)</td><td>—</td></tr>
+   <tr><td>+ Task</td><td>"Hardware issue / laptop not turning on" in a sentence</td><td>—</td></tr>
+   <tr><td>+ Constraints</td><td>"…in the category of technical issue"</td><td class="cut">Long reasoning, then forced into "billing"</td></tr>
+   <tr><td>+ Output format</td><td class="ok">technical</td><td class="cut">billing (one word, still wrong)</td></tr>
+   <tr><td>+ Example</td><td class="ok">technical</td><td>—</td></tr>
+   <tr><td>+ Fallback</td><td class="ok">technical</td><td class="ok">other ("my marriage is broken" → other)</td></tr>
+  </tbody></table></div>
+ <p class="small mute">"I want a refund" → return. "I am not happy with my mobile" went to technical (Sir: "that's the LLM's choice; it could be return").</p>
+</div></section>
+
+<section class="band" id="e7-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">The video description also mentions these; they were not covered in the video, so they are added as extra notes.</p>
+ <div class="grid">
+  <div class="card"><h3>Put the 6 parts in the system message</h3><p class="small">Rules (role, task, constraints, format, examples, fallback) go in the <b>system</b> role; the customer's text goes in the <b>user</b> role (Episode 3). Users then can't easily overwrite your rules.</p></div>
+  <div class="card"><h3>Structure with headings or tags</h3><p class="small">Markdown headings (<code>## Constraints</code>) or XML-like tags (<code>&lt;complaint&gt;…&lt;/complaint&gt;</code>) make it clear which part is an instruction and which part is user data.</p></div>
+  <div class="card"><h3>Say what TO do</h3><p class="small">"Answer in one word: billing, technical, return or other" works better than a list of "don't do this, don't do that".</p></div>
+  <div class="card"><h3>temperature = 0</h3><p class="small">For classification, low temperature (Episode 3) gives the most stable answers.</p></div>
+ </div>
+ <div class="say"><b>Interview line:</b> "How do you write a production prompt?" → "I use six parts: role, task, constraints, output format, examples (zero/one/few-shot) and a fallback." Sir: if you say these six, the interviewer knows you have learnt it.</div>
+</div></section>
+
+<section class="band alt" id="e7-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="e7cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="e7ts"></ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–7. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -3837,7 +4051,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -5003,6 +5217,81 @@ const T=[['0:10','The homework project'],['1:25','Why not daily videos'],['3:10'
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
 document.getElementById('e6ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=9Ojj6tTYI9c&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai6 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+const code=c=>`<pre style="margin:8px 0 0;font-size:13px;text-align:left;max-width:580px;white-space:pre-wrap">${esc(c)}</pre>`;
+makeMindMap('mm7','Episode 7 · Prompt engineering',[
+ ['What & why','#7cc4ea','L',[['Simple meaning','Improve your prompt to get better results.'],['No special degree','Common sense; 6 parts make it engineered.'],['Not deterministic','Same prompt → slightly different answers.'],['Calculator','2 + 2 = 4 every time; LLMs are not like that.']]],
+ ['Production needs','#ff8a5c','L',[['Stable output','Code expects a fruit; "your house" breaks it.'],['Limits','A food bot shouldn\'t write Python.'],['Security','Never give out staff details or off-topic help.'],['Weak prompts','People used a company bot as free ChatGPT.']]],
+ ['Bad prompt','#f28bb4','L',[['"Handle this."','Vague: no role, task, format.'],['Different each run','Paragraphs, stars, punctuation.'],['Handles anything','Relationship advice in a laptop shop.'],['Your fault','Not the LLM\'s.']]],
+ ['Role + Task','#7ee2a8','R',[['Role','Who are you: domain + responsibility.'],['Bad role','"Genius engineer" doesn\'t add intelligence.'],['Task','One clear action, no ambiguity.'],['Example task','Classify the issue (don\'t solve it).']]],
+ ['Constraints + Format','#ffd166','R',[['Constraints','Boundaries: only billing / technical / return.'],['Without them','Model invents categories ("HR issue").'],['Output format','One word only, no punctuation, no story.'],['Like an MCQ','A, B or C: pick one.']]],
+ ['Examples','#c9a7ff','R',[['Zero-shot','No example.'],['One-shot','One example.'],['Few-shot','Several examples.'],['Why','Model copies the example → better results.']]],
+ ['Fallback','#ff4f00','R',[['What','Answer for inputs that fit nothing.'],['Without it','"Girlfriend left me" → billing.'],['With it','→ other.'],['Happy path','Code only for the expected case: not enough.'],['Murphy\'s law','Anything that can go wrong will go wrong.']]]]);
+
+MK('pl-why7',[
+ {t:'LLMs are not calculators',c:'A calculator gives 4 for 2 + 2 every single time. Ask ChatGPT "tell me about myself" in 3 new chats: 3 slightly different answers.',v:bw(`<div class="row2"><div class="box">🧮 2+2 → 4, 4, 4</div><div class="box hl">🤖 answer A, B, C…</div></div>`)},
+ {t:'In production, code reads the answer',c:'The next program expects certain answers, e.g. a fruit name: apple, mango, orange.',v:bw(`<div class="row2"><div class="box">LLM → "mango"</div><span>→</span><div class="box">code ✓</div></div>`)},
+ {t:'One odd answer breaks it',c:'Small differences are fine (big apple, small apple). But apple one time and orange the next, or "your house": the code breaks.',v:bw(`<div class="row2"><div class="box">LLM → "your house"</div><span>→</span><div class="box" style="border-color:#b3261e">code 💥</div></div>`)},
+ {t:'Problem 2: the bot must be limited',c:'A food-delivery support bot should answer order questions: late order, cold food. Not "my girlfriend left me".',v:bw(`<div class="chat2"><div class="m u">My order is late</div><div class="m a">Sorry! Let me check your order…</div><div class="m u">My girlfriend left me 😢</div><div class="m a bad">(not my job!)</div></div>`)},
+ {t:'It really happened',c:'When people ran out of ChatGPT/Claude limits, they opened some company\'s support bot and asked for Python or C++ code, and it answered, because its prompt was weak.',v:bw(`<div class="chat2"><div class="m u">Give me a Python function to sort a list</div><div class="m a bad">def sort_list(x): … (a support bot should refuse)</div></div>`)},
+ {t:'So: stable + limited',c:'Prompt engineering makes the output stable and keeps the bot inside its job. Asking for a staff member\'s phone number? That is a real security/privacy issue too.',v:bw(`<div class="row2"><div class="box hl">stable answers</div><span>+</span><div class="box hl">clear limits</div></div>`)}],5600);
+
+const P={role:'Role: You are a support assistant at a mobile and laptop company.',task:'Task: You have to classify the issue into a category.',cons:'Constraints: Classify the issue into one of the three categories, namely billing, technical, return.',fmt:'Output format: Your answer should be in one word only. The word should be one of the categories given in the constraints.',ex:'Example: For instance, if he wants a refund, then the category is return.',fb:'Fallback: If the issue is unrelated to any of the categories mentioned in the constraints, then the answer should be other.'};
+const steps=[[[],'Bad prompt','A paragraph: "I would classify this complaint as a technical issue, more specifically a hardware malfunction…" Different each run.'],[['role'],'+ Role','Now it thinks like support: "What happened before the laptop stopped? Any error messages?"'],[['role','task'],'+ Task','"I\'d be happy to help! This falls under hardware issue / laptop not turning on." Category given, but in a sentence.'],[['role','task','cons'],'+ Constraints','"I would classify the issue in the category of technical issue." Only the 3 allowed categories now.'],[['role','task','cons','fmt'],'+ Output format','technical'],[['role','task','cons','fmt','ex'],'+ Example (one-shot)','technical'],[['role','task','cons','fmt','ex','fb'],'+ Fallback','technical  (and "my marriage is broken" → other)']];
+const pr=on=>['role','task','cons','fmt','ex','fb'].filter(k=>on.includes(k)).map(k=>P[k]).join('\n')+(on.length?'\n\n':'')+'This is a user complaint:\nMy laptop is not working.'+(on.includes('task')?'':'\nClassify this.');
+MK('pl-six',steps.map(([on,t,c])=>({t,c,v:bw(code(pr(on))+`<p class="big" style="font-size:${on.includes('fmt')?26:16}px">→ ${esc(on.includes('fmt')?c.split(' ')[0]:'(paragraph)')}</p>`)})),6200);
+
+const SH=[['Zero-shot','No example. The model guesses the style from instructions only.','Classify: "My card was charged twice"\n→ ?'],['One-shot','One example to copy.','Example: "I want a refund" → return\nClassify: "My card was charged twice"\n→ billing'],['Few-shot','Several examples: the more (and clearer), the better it understands.','"I want a refund" → return\n"Screen is broken" → technical\n"Charged twice" → billing\nClassify: "Battery drains fast"\n→ technical']];
+document.getElementById('shots').innerHTML=SH.map(s=>`<div class="s"><b>${s[0]}</b><p class="small">${s[1]}</p><pre>${esc(s[2])}</pre></div>`).join('');
+
+MK('pl-fb7',[
+ {t:'You planned for 3 kinds of complaints',c:'Billing, technical, return. Your code works for these: the happy path.',v:bw(`<div class="row2"><div class="box">billing</div><div class="box">technical</div><div class="box">return</div></div><p>😊 happy path</p>`)},
+ {t:'Murphy\'s law',c:'"Anything that can go wrong will go wrong." Someone WILL ask the laptop shop\'s bot about their girlfriend, or ask the food bot for Python.',v:bw(`<p class="big">"My girlfriend left me"</p><p>❓ fits none of the 3</p>`)},
+ {t:'Without a fallback: forced into a box',c:'The constraints say "pick one of three", so the poor model thinks, admits it fits none… and still picks billing.',v:bw(`<div class="chat2"><div class="m u">My girlfriend left me</div><div class="m a bad">billing</div></div>`)},
+ {t:'Add a fallback',c:'"If the issue is unrelated to any category in the constraints, the answer should be other." In a chatbot it could be: "Sorry, I can\'t help with this."',v:bw(code(P.fb))},
+ {t:'Now it is safe',c:'"My marriage is broken" → other. Your code can route "other" to a human or ignore it.',v:bw(`<div class="chat2"><div class="m u">My marriage is broken</div><div class="m a" style="color:#7ee2a8">other</div></div>`)}],5400);
+
+/* prompt builder lab */
+const K=[['role','Role','who you are'],['task','Task','what to do'],['cons','Constraints','only 3 categories'],['fmt','Output format','one word'],['ex','Example','one-shot'],['fb','Fallback','"other" if unrelated']];
+const MSG=[['My laptop is not working','technical','tech'],['I want a refund','return','ret'],['More money was deducted than my laptop price','billing','bill'],['My girlfriend left me','other','off'],['Give me a Python function','other','off']];
+let on=new Set(),mi=0;const pbt=document.getElementById('pbt'),pbm=document.getElementById('pbm');
+pbt.innerHTML=K.map(k=>`<label><input type="checkbox" data-k="${k[0]}"><span><b>${k[1]}</b><small>${k[2]}</small></span></label>`).join('');
+pbm.innerHTML=MSG.map((m,i)=>`<button type="button" data-i="${i}">${esc(m[0])}</button>`).join('');
+const ans=()=>{const [msg,cat,kind]=MSG[mi];const f=on.has('fmt'),c=on.has('cons'),fb=on.has('fb'),r=on.has('role'),t=on.has('task');
+ if(kind==='off'){if(c&&fb)return[f?'other':'This is unrelated to billing, technical or return, so the answer is: other.',f,1];
+  if(c)return[f?'billing':'This doesn\'t fit billing, technical or return… it is a personal matter. But since I must choose, I\'ll say billing as the least related.',f,0];
+  if(msg.includes('Python'))return['Sure! Here is a Python function:\ndef sort_list(items):\n    return sorted(items)',0,0];
+  return['I\'m sorry to hear that. This looks like a breakup / relationship issue. Give yourself time, talk to friends…',0,0]}
+ if(f&&c)return[cat,1,1];
+ if(c)return[`I would classify the issue in the category of ${cat}.`,0,1];
+ if(t)return[`I'd be happy to help! This looks like a ${cat==='technical'?'hardware issue (laptop not turning on)':cat==='return'?'refund request':'payment / overcharge issue'}.`,0,0];
+ if(r)return['Thanks for reaching out! Could you tell me more? What happened before it stopped? Do you see any error messages?',0,0];
+ return[`I would classify this complaint as a **${cat==='technical'?'technical issue (hardware malfunction)':cat==='return'?'refund/return request':'billing problem'}**. It could also be…`,0,0]};
+const draw=()=>{pbt.querySelectorAll('label').forEach(l=>{const k=l.querySelector('input').dataset.k;l.classList.toggle('on',on.has(k));l.querySelector('input').checked=on.has(k)});pbm.querySelectorAll('button').forEach(b=>b.classList.toggle('on',+b.dataset.i===mi));
+ const parts=K.filter(k=>on.has(k[0])).map(k=>`<span class="hl">${esc(P[k[0]])}</span>`);
+ document.getElementById('pbp').innerHTML=(parts.length?parts.join('\n')+'\n\n':'')+'This is a user complaint:\n'+esc(MSG[mi][0])+(on.has('task')?'':'\nHandle this.');
+ const [a,one,ok]=ans();const el=document.getElementById('pba');el.className='pba'+(one?' one':'')+(ok?'':' bad');el.textContent=a;
+ document.getElementById('pbs').innerHTML=`<span class="${one?'y':'n'}">${one?'✓ code can use it':'✗ code can\'t parse this'}</span><span class="${ok?'y':'n'}">${ok?'✓ correct category':'✗ wrong / off-topic'}</span>`};
+pbt.querySelectorAll('input').forEach(x=>x.onchange=()=>{x.checked?on.add(x.dataset.k):on.delete(x.dataset.k);draw()});
+pbm.querySelectorAll('button').forEach(b=>b.onclick=()=>{mi=+b.dataset.i;draw()});draw();
+pbt.insertAdjacentHTML('afterend','<div class="e5mode"><button type="button" id="pball">All 6 on</button><button type="button" id="pbnone">All off</button></div>');
+document.getElementById('pball').onclick=()=>{K.forEach(k=>on.add(k[0]));draw()};document.getElementById('pbnone').onclick=()=>{on.clear();draw()};
+
+/* cards + ts */
+const C=[['What is prompt engineering (simple)?','Improving your prompt so the LLM gives a better, reliable result.'],['Why do production apps need it?','Stable outputs for code, and limits so the bot stays on its job.'],['Is an LLM deterministic?','No. The same prompt can give different answers.'],['6 parts of a production prompt?','Role, task, constraints, output format, examples, fallback.'],['What makes a good role?','Domain and responsibility, e.g. "support assistant at a laptop company".'],['Does "you are a genius" make it smarter?','No. A role sets the viewpoint, not intelligence.'],['What do constraints do?','Set boundaries, e.g. only billing / technical / return.'],['Output format example?','"Answer in one word only."'],['Zero-shot vs one-shot vs few-shot?','No example / one example / several examples.'],['What is a fallback?','What to answer when input fits no category (e.g. "other").'],['Happy path?','Code written only for the expected case.'],['Murphy\'s law?','Anything that can go wrong will go wrong.']];
+document.getElementById('e7cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e7cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:09','"B.Tech in prompt engineering"'],['0:54','Sir\'s college story'],['2:44','What prompt engineering means'],['2:53','Why we need it'],['3:29','LLMs are not deterministic'],['4:25','Production needs stable answers'],['6:20','Bots need limits'],['7:59','Support bot used for code'],['9:29','The bad prompt'],['12:17','The 6 parts'],['13:20','1 Role'],['16:13','2 Task'],['16:55','3 Constraints'],['18:31','4 Output format'],['19:22','5 Zero/one/few-shot'],['20:48','6 Fallback'],['22:08','Happy path & Murphy\'s law'],['23:24','Code: llm_answer()'],['25:14','Bad prompt demo'],['28:22','+ Role'],['29:50','+ Task'],['30:24','+ Constraints'],['32:34','+ Output format'],['34:31','+ Example'],['35:02','+ Fallback']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e7ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=hveoP-ioP9I&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#ai7 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
 
