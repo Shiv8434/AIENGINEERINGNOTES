@@ -790,8 +790,8 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .rq12 select,.rq12 input{min-height:44px;border-radius:8px;border:2px solid #0002;padding:0 10px;font-size:15px}
 .rq12 input{flex:1;min-width:200px}
 .rq12 button,.docs12 button{min-height:44px;border-radius:99px;padding:0 16px;border:2px solid var(--acc);background:var(--acc);color:#fff;font-weight:700;cursor:pointer}
-#r12ex{margin:10px 0}#r12ex span{cursor:pointer}
-#r12res,#r12log{min-height:130px;margin:4px 0 0;white-space:pre-wrap;font-size:12.5px}
+#rx1ex{margin:10px 0}#rx1ex span{cursor:pointer}
+#rx1res,#rx1log{min-height:130px;margin:4px 0 0;white-space:pre-wrap;font-size:12.5px}
 .docs12{background:#fff;border-radius:12px;padding:14px;border:1px solid #0001;font-size:15px}
 .docs12 .dh{font-size:20px;margin-bottom:10px}
 .docs12 .ep{display:flex;align-items:center;gap:10px;border-radius:8px;padding:8px 10px;margin-bottom:8px;font-family:"Geist Mono",monospace}
@@ -805,6 +805,24 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .docs12 .db>button{justify-self:start;background:#2f6fbd;border-color:#2f6fbd}
 .docs12 pre{margin:0;white-space:pre-wrap;font-size:12.5px}
 @media (max-width:640px){.row12,.ap12{grid-template-columns:1fr}}
+
+.pp-rg{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;color:#f1f1f1;font-family:Kalam,cursive}
+.pp-rg .s{width:80%;border:2px solid #ffffff55;border-radius:12px;padding:6px 10px;font-size:17px;text-align:center;animation:pprg 8s infinite backwards}
+.pp-rg .s small{display:block;font-size:12px;color:#ccc}
+.pp-rg .r{border-color:#ffd166}.pp-rg .a{border-color:#7cc4ea}.pp-rg .g{border-color:#7ee2a8}
+.pp-rg i{font-style:normal;color:#ffd166;animation:pprg 8s infinite backwards}
+.pp-rg>*:nth-child(2){animation-delay:.5s}.pp-rg>*:nth-child(3){animation-delay:1s}.pp-rg>*:nth-child(4){animation-delay:1.5s}.pp-rg>*:nth-child(5){animation-delay:2s}.pp-rg>*:nth-child(6){animation-delay:2.5s}.pp-rg>*:nth-child(7){animation-delay:3s}
+@keyframes pprg{0%{opacity:0}6%,88%{opacity:1}100%{opacity:0}}
+#krg-size button.on,#krg-way button.on{background:var(--acc);color:#fff}
+.rq-rg{display:flex;gap:8px;flex-wrap:wrap}
+.rq-rg input{flex:1;min-width:220px;min-height:46px;border-radius:10px;border:2px solid #0002;padding:0 12px;font-size:16px}
+.rq-rg button{min-height:46px;border-radius:99px;padding:0 18px;border:0;background:var(--acc);color:#fff;font-weight:700;cursor:pointer}
+#qrg-ex{margin:10px 0;display:flex;flex-wrap:wrap;gap:8px}#qrg-ex span{cursor:pointer;background:#fff;border:2px solid #0002;border-radius:99px;padding:8px 12px;font-size:14px;min-height:40px;display:inline-flex;align-items:center}#qrg-ex span:hover{border-color:var(--acc)}
+.steps-rg{display:grid;gap:8px}
+.steps-rg .sp{background:#fff;border-radius:12px;padding:10px 14px;border-left:5px solid #0002;font-size:14.5px}
+.steps-rg .sp b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#666;margin-bottom:3px}
+.steps-rg .sp code{font-size:13px}
+.steps-rg .ok{border-left-color:#137a45}.steps-rg .bad{border-left-color:#b3261e}.steps-rg .warn{border-left-color:#d68a00}
 
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
@@ -845,7 +863,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a><a href="#ai11" role="menuitem"><small>Ep 11</small><b>Portfolio AI Challenge</b></a><a href="#ai12" role="menuitem"><small>Ep 12</small><b>Portfolio AI: Backend (FastAPI)</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a><a href="#ai11" role="menuitem"><small>Ep 11</small><b>Portfolio AI Challenge</b></a><a href="#aix1" role="menuitem"><small>Extra 1</small><b>Portfolio AI: Backend (FastAPI)</b></a><a href="#ai12" role="menuitem"><small>Ep 12</small><b>What is RAG</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -4826,14 +4844,14 @@ PROFILE:
 </div></section>
 </div>
 
-<div class="day" id="ai12" hidden>
+<div class="day" id="aix1" hidden>
 <header class="band">
  <div class="wrap hero">
   <div>
-   <span class="tag">AI Engineer · Episode 12 · Week 2 project (part 1)</span>
+   <span class="tag">AI Engineer · Extra 1 · Week 2 project (backend)</span>
    <h1>Portfolio AI: the backend</h1>
    <p>Sir builds about <b>80%</b> of the "HireMe AI" project: the <b>backend</b>. First the big idea, <b>what an API is</b> (a waiter between your browser and Python). Then a <b>FastAPI</b> app with two routes: <code>GET /</code> (home) and <code>POST /chat</code>, which reads the resume, turns it into JSON and lets an LLM answer HR questions <b>honestly</b>. Tested from the auto-made <code>/docs</code> page. Frontend + deploy come next.</p>
-   <p class="small mute">Playlist title says "Ep 11: Personal Portfolio AI (Mini Project)"; it's the 12th video, so it's Ep 12 here. About 31 minutes (Hindi). Notes from the full transcript.</p>
+   <p class="small mute">Playlist title says "Ep 11: Personal Portfolio AI (Mini Project)"; listed here as an Extra. About 31 minutes (Hindi). Notes from the full transcript.</p>
   </div>
   <div class="board" aria-label="Animated: request travels from browser through API to Python and back">
    <div class="ap12"><div class="n">🌐<small>browser<br>(speaks HTTP)</small></div><div class="w"><span class="pk q">❓ request</span><span class="pk a">✅ response</span><small>🤵 API = waiter</small></div><div class="n">🐍<small>Python + LLM<br>(speaks Python)</small></div></div>
@@ -4841,11 +4859,11 @@ PROFILE:
  </div>
 </header>
 
-<nav class="links" aria-label="Episode 12 sections">
- <a href="#e12-tldr">Summary</a><a href="#e12-map">Mind map</a><a href="#e12-api">API (video)</a><a href="#e12-board">Waiter board</a><a href="#e12-setup">Setup</a><a href="#e12-routes">Routes (video)</a><a href="#e12-lab">Request lab</a><a href="#e12-code">main.py</a><a href="#e12-docs">/docs demo</a><a href="#e12-bonus">Bonus</a><a href="#e12-revise">Revision cards</a>
+<nav class="links" aria-label="Extra 1 sections">
+ <a href="#x1-tldr">Summary</a><a href="#x1-map">Mind map</a><a href="#x1-api">API (video)</a><a href="#x1-board">Waiter board</a><a href="#x1-setup">Setup</a><a href="#x1-routes">Routes (video)</a><a href="#x1-lab">Request lab</a><a href="#x1-code">main.py</a><a href="#x1-docs">/docs demo</a><a href="#x1-bonus">Bonus</a><a href="#x1-revise">Revision cards</a>
 </nav>
 
-<section class="band" id="e12-tldr"><div class="wrap">
+<section class="band" id="x1-tldr"><div class="wrap">
  <h2>The episode in one minute</h2>
  <ul class="tldr">
   <li>Every project has two parts: <b>frontend</b> (the website you see) and <b>backend</b> (the main code that runs). Today: backend only, so it doesn't get messy.</li>
@@ -4859,20 +4877,20 @@ PROFILE:
  <div class="say"><b>Sir:</b> "If an interviewer asks what an API is, don't recite the full form. Say: an API is a middleman that carries messages back and forth."</div>
 </div></section>
 
-<section class="band alt" id="e12-map"><div class="wrap">
+<section class="band alt" id="x1-map"><div class="wrap">
  <h2>Mind map for fast revision</h2>
  <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
- <div class="mmbar"><button type="button" id="mm12all">Open all</button><button type="button" id="mm12none">Close all</button><button type="button" id="mm12quiz" aria-pressed="false">Quiz mode: off</button></div>
- <div class="mmwrap"><svg id="mm12" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 12"></svg></div>
- <div class="mmnote" id="mm12note" aria-live="polite">Tap any node.</div>
+ <div class="mmbar"><button type="button" id="mmx1all">Open all</button><button type="button" id="mmx1none">Close all</button><button type="button" id="mmx1quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mmx1" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Extra 1"></svg></div>
+ <div class="mmnote" id="mmx1note" aria-live="polite">Tap any node.</div>
 </div></section>
 
-<section class="band" id="e12-api"><div class="wrap">
+<section class="band" id="x1-api"><div class="wrap">
  <h2>Animated lesson: what an API really is</h2>
- <div class="player" id="pl-api12"></div>
+ <div class="player" id="pl-apix1"></div>
 </div></section>
 
-<section class="band alt" id="e12-board"><div class="wrap">
+<section class="band alt" id="x1-board"><div class="wrap">
  <h2>Board: the restaurant waiter = API</h2>
  <div class="board wide">
   <svg viewBox="0 0 760 330" class="bdraw">
@@ -4888,7 +4906,7 @@ PROFILE:
  </div>
 </div></section>
 
-<section class="band" id="e12-setup"><div class="wrap">
+<section class="band" id="x1-setup"><div class="wrap">
  <h2>Project setup (week2/hiremeai)</h2>
  <div class="row12">
   <div class="scr"><div class="ps"><div class="pst">terminal</div><pre class="t12">uv init hiremeai
@@ -4914,31 +4932,31 @@ uv run uvicorn main:app --reload</pre></div></div>
  <p class="small mute">Package list follows what Sir showed (FastAPI, uvicorn + the Week 1 parser tools); exact package names may differ slightly on your setup.</p>
 </div></section>
 
-<section class="band alt" id="e12-routes"><div class="wrap">
+<section class="band alt" id="x1-routes"><div class="wrap">
  <h2>Animated lesson: routes, GET and POST</h2>
- <div class="player" id="pl-routes12"></div>
+ <div class="player" id="pl-routesx1"></div>
 </div></section>
 
-<section class="band" id="e12-lab"><div class="wrap">
+<section class="band" id="x1-lab"><div class="wrap">
  <h2>Request lab: talk to the backend</h2>
  <p>Pick a method and a path, type a question if needed, and send. See what the FastAPI app answers and what appears in the terminal.</p>
  <div class="lab12">
   <div class="rq12">
-   <select id="r12m" aria-label="HTTP method"><option>GET</option><option>POST</option></select>
-   <select id="r12p" aria-label="Path"><option>/</option><option>/chat</option><option>/docs</option><option>/videos</option></select>
-   <input id="r12q" type="text" value="Does he know networking?" aria-label="Question (for POST /chat)">
-   <button type="button" id="r12go">Send ▶</button>
+   <select id="rx1m" aria-label="HTTP method"><option>GET</option><option>POST</option></select>
+   <select id="rx1p" aria-label="Path"><option>/</option><option>/chat</option><option>/docs</option><option>/videos</option></select>
+   <input id="rx1q" type="text" value="Does he know networking?" aria-label="Question (for POST /chat)">
+   <button type="button" id="rx1go">Send ▶</button>
   </div>
-  <div class="chips" id="r12ex"><span data-q="Does he know networking?">networking?</span><span data-q="Does he know AI?">AI?</span><span data-q="What is his current role?">current role?</span></div>
-  <div class="m11grid"><div><small>Response (what the website gets)</small><pre id="r12res"></pre></div><div><small>Terminal (uvicorn log + print)</small><pre id="r12log"></pre></div></div>
+  <div class="chips" id="rx1ex"><span data-q="Does he know networking?">networking?</span><span data-q="Does he know AI?">AI?</span><span data-q="What is his current role?">current role?</span></div>
+  <div class="m11grid"><div><small>Response (what the website gets)</small><pre id="rx1res"></pre></div><div><small>Terminal (uvicorn log + print)</small><pre id="rx1log"></pre></div></div>
  </div>
  <p class="small mute">A simulated backend with a made-up example resume (skills: Python, C++, networking, Linux, SQL; no AI).</p>
 </div></section>
 
-<section class="band alt" id="e12-code"><div class="wrap">
+<section class="band alt" id="x1-code"><div class="wrap">
  <h2>Code: backend/main.py</h2>
- <div class="codehead"><h3>main.py (as built in the video)</h3><button data-copy="c12">Copy</button></div>
-<pre id="c12">import os, json
+ <div class="codehead"><h3>main.py (as built in the video)</h3><button data-copy="cx1">Copy</button></div>
+<pre id="cx1">import os, json
 from pathlib import Path
 from dotenv import load_dotenv
 from fastapi import FastAPI
@@ -5015,25 +5033,25 @@ def chat(request: ChatRequest):
  </div></div>
 </div></section>
 
-<section class="band" id="e12-docs"><div class="wrap">
+<section class="band" id="x1-docs"><div class="wrap">
  <h2>Testing with /docs (auto-generated)</h2>
  <div class="docs12" id="docs12">
   <div class="dh"><b>FastAPI</b> <small>0.1.0 · /docs</small></div>
   <div class="ep get"><span>GET</span> / <small>Home</small></div>
-  <div class="ep post"><span>POST</span> /chat <small>Chat</small><button type="button" id="d12try">Try it out</button></div>
-  <div class="db" id="d12body" hidden>
+  <div class="ep post"><span>POST</span> /chat <small>Chat</small><button type="button" id="dx1try">Try it out</button></div>
+  <div class="db" id="dx1body" hidden>
    <small>Request body</small>
-   <textarea id="d12q" rows="3" aria-label="Request body">{
+   <textarea id="dx1q" rows="3" aria-label="Request body">{
   "question": "Does he know AI?"
 }</textarea>
-   <button type="button" id="d12exec">Execute</button>
-   <small>Response body</small><pre id="d12res">–</pre>
+   <button type="button" id="dx1exec">Execute</button>
+   <small>Response body</small><pre id="dx1res">–</pre>
   </div>
  </div>
  <div class="say"><b>Sir:</b> "This is why FastAPI is used: the docs page is auto-generated. With a frontend you type in a box instead of 'Try it out', but the same request reaches the same <code>/chat</code> endpoint. Everything after that is exactly the same."</div>
 </div></section>
 
-<section class="band alt" id="e12-bonus"><div class="wrap">
+<section class="band alt" id="x1-bonus"><div class="wrap">
  <h2>Bonus (beyond the lecture)</h2>
  <p class="small mute">Not covered in the video; useful improvements for your own version.</p>
  <div class="grid">
@@ -5041,6 +5059,176 @@ def chat(request: ChatRequest):
   <div class="card"><h3>Memory (from Ep 11)</h3><p class="small">To support follow-ups, let <code>ChatRequest</code> carry a <code>history</code> list and add it to <code>messages</code>.</p></div>
   <div class="card"><h3>CORS</h3><p class="small">When a separate frontend (another port/domain) calls this API, you'll usually need FastAPI's <code>CORSMiddleware</code>.</p></div>
   <div class="card"><h3>Other methods</h3><p class="small">Besides GET and POST there are PUT/PATCH (update) and DELETE. Status codes: 200 OK, 404 Not Found, 405 Method Not Allowed, 500 server error.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="x1-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="x1cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="x1ts"></ul>
+</div></section>
+</div>
+
+<div class="day" id="ai12" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 12 · Week 3 starts</span>
+   <h1>What is RAG?</h1>
+   <p><b>R</b>etrieval <b>A</b>ugmented <b>G</b>eneration. An LLM knows public internet data, but not your <b>private or company data</b>. RAG = <b>find the relevant information</b> from your knowledge base (retrieve), <b>add it to the prompt</b> as context (augment), and let the LLM <b>write the answer</b> from it (generate). Sir: "it sounds complex, but it isn't even 10% of how it sounds."</p>
+   <p class="small mute">Video about 29 minutes (Hindi). Notes from the full transcript. Week 3 = "real" AI engineering that gets asked in interviews.</p>
+  </div>
+  <div class="board" aria-label="Animated RAG pipeline">
+   <div class="pp-rg"><div class="s qq">❓ question</div><i>⬇</i><div class="s r">🔎 Retrieve<small>from knowledge base</small></div><i>⬇</i><div class="s a">📎 Augment<small>context + question</small></div><i>⬇</i><div class="s g">🤖 Generate<small>answer</small></div></div>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 12 sections">
+ <a href="#e12-tldr">Summary</a><a href="#e12-map">Mind map</a><a href="#e12-why">Why (video)</a><a href="#e12-try">3 attempts (video)</a><a href="#e12-board">RAG board</a><a href="#e12-cost">Approach lab</a><a href="#e12-code">Code</a><a href="#e12-lab">Retrieval lab</a><a href="#e12-prob">Problems</a><a href="#e12-bonus">Bonus</a><a href="#e12-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e12-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li>Ask ChatGPT a <b>public</b> fact (a YouTube channel's subscribers) → instant answer. Ask a <b>personal</b> fact nobody put online → it <b>guesses</b>. LLMs rarely say "I don't know".</li>
+  <li>2022: companies added ChatGPT and asked about <b>their own</b> bugs and services. It wrote general code fine but <b>made up</b> answers about internal systems, because it was trained on internet data, not a company's internal knowledge.</li>
+  <li><b>RAG idea:</b> when the LLM doesn't have the knowledge, <b>give it extra information</b>; it reads that and answers. (Like giving your resume before asking "will I get a job?")</li>
+  <li>Attempts: (1) put it in the <b>system prompt</b>: fine for 2 lines, impossible for a whole company; (2) upload a <b>big PDF</b>: works for a resume or a bill, but millions of documents burn tokens ("prompt too long", huge bills); (3) <b>retrieval</b>: a separate piece of software picks only the <b>relevant</b> part and sends that as <b>context</b>.</li>
+  <li>Code (first-iteration RAG): a <b>dictionary knowledge base</b> + a <code>retrieve_info()</code> that checks keywords with if/elif + a system prompt "answer only based on this context, do not hallucinate".</li>
+  <li><b>Why v1 fails:</b> it's <b>rigid</b>. "How old is he?" ≠ "age", "how rich" ≠ "networth", typo "aeg" fails, "What is age?" wrongly returns his age. Endless if-else won't scale. That's why <b>embeddings, chunking, vector DBs</b> came; next lectures.</li>
+ </ul>
+ <div class="say"><b>Sir:</b> "If you can explain this much in an interview, it shows your RAG fundamentals are clear, not just 'I made an account on Qdrant and did something'."</div>
+</div></section>
+
+<section class="band alt" id="e12-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm12all">Open all</button><button type="button" id="mm12none">Close all</button><button type="button" id="mm12quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm12" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 12"></svg></div>
+ <div class="mmnote" id="mm12note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e12-why"><div class="wrap">
+ <h2>Animated lesson: why RAG was born</h2>
+ <div class="player" id="pl-why12"></div>
+</div></section>
+
+<section class="band alt" id="e12-try"><div class="wrap">
+ <h2>Animated lesson: three attempts to give the LLM knowledge</h2>
+ <div class="player" id="pl-try12"></div>
+</div></section>
+
+<section class="band" id="e12-board"><div class="wrap">
+ <h2>Board: RAG, first iteration</h2>
+ <div class="board wide">
+  <svg viewBox="0 0 760 360" class="bdraw">
+   <g class="ink"><rect x="20" y="60" width="170" height="60" rx="14"/><rect x="20" y="210" width="170" height="110" rx="14"/><rect x="290" y="130" width="180" height="70" rx="16" style="stroke:#ffd166"/><rect x="570" y="130" width="160" height="70" rx="16"/>
+   <path d="M190 90 L290 150 M190 260 L290 180" /><path d="M470 165 H570" style="stroke:#7ee2a8"/><path d="M650 200 V280" style="stroke:#7ee2a8"/></g>
+   <g class="hand" font-size="18"><text x="30" y="88">❓ user question</text><text x="30" y="110" font-size="14">"how to play cricket?"</text>
+   <text x="30" y="240">📚 knowledge base</text><text x="38" y="266" font-size="14">cricket chapter</text><text x="38" y="288" font-size="14">football chapter</text><text x="38" y="310" font-size="14">kho-kho chapter</text>
+   <text x="302" y="160" fill="#ffd166">🔎 retrieval software</text><text x="302" y="184" font-size="14" fill="#ffd166">keyword match → cricket</text>
+   <text x="595" y="162">🤖 LLM</text><text x="595" y="186" font-size="14">reads context</text>
+   <text x="478" y="155" font-size="14" fill="#7ee2a8">context</text><text x="600" y="310" fill="#7ee2a8">✅ answer</text>
+   <text x="20" y="35" font-size="22">Retrieve → Augment (context) → Generate</text></g>
+  </svg>
+ </div>
+ <p class="small">The LLM doesn't read the whole knowledge base any more, only the small relevant piece (the cricket chapter). Sir: "This isn't how it's done today, but this was RAG's first iteration."</p>
+</div></section>
+
+<section class="band alt" id="e12-cost"><div class="wrap">
+ <h2>Approach lab: how should the knowledge reach the LLM?</h2>
+ <p>Pick the size of your knowledge and an approach. See if it fits and how many tokens each question burns.</p>
+ <div class="e5mode" id="krg-size"><button type="button" data-k="0" class="on">2 facts (CGPA, college)</button><button type="button" data-k="1">1 resume</button><button type="button" data-k="2">Company: 1 lakh documents</button></div>
+ <div class="e5mode" id="krg-way" style="margin-top:8px"><button type="button" data-w="0" class="on">System prompt</button><button type="button" data-w="1">Upload PDF(s)</button><button type="button" data-w="2">Retrieval (RAG)</button></div>
+ <div class="costsum" id="krg-out"></div>
+ <p class="small mute">Token numbers are rough, made-up sizes to show the idea.</p>
+</div></section>
+
+<section class="band" id="e12-code"><div class="wrap">
+ <h2>Code: rag.py (week3/day11)</h2>
+ <div class="codehead"><h3>rag.py (first-iteration RAG)</h3><button data-copy="c12rg">Copy</button></div>
+<pre id="c12rg">import os
+from dotenv import load_dotenv
+from groq import Groq
+
+load_dotenv()
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+model = "llama-3.3-70b-versatile"
+
+# Step 1: knowledge base (private info the LLM can't know)
+knowledge_base = {
+    "age": "The age of Rahul is 25 years.",
+    "networth": "The networth of Rahul is 2000 rupees.",
+}
+
+# Step 2: retrieval (a simple "software", NOT the LLM)
+def retrieve_info(question):
+    question = question.lower()
+    if "age" in question:
+        return knowledge_base["age"]
+    elif "networth" in question:
+        return knowledge_base["networth"]
+    else:
+        return None
+
+# Step 3: augmented generation
+def ask_llm(question):
+    context = retrieve_info(question)
+    system_prompt = f"""Answer in one line only.
+Answer only based on this context. Do not hallucinate.
+Context: {context}"""
+    messages = [
+        {"role": "system", "content": system_prompt},
+        {"role": "user", "content": question},
+    ]
+    response = client.chat.completions.create(model=model, messages=messages)
+    return response.choices[0].message.content   # choices, not choice
+
+print(ask_llm("What is Rahul's age?"))      # → Rahul is 25 years old.
+print(ask_llm("How old is Rahul?"))         # → no information ❌</pre>
+ <div class="cw"><div class="cwside">
+  <p><b>Before RAG:</b> "Do you know [a public YouTube channel]?" → answered. "How old is [this person]?" → "I don't have information".</p>
+  <p><b><code>knowledge_base</code></b>: can be a PDF, JSON, dictionary… Sir used a dict (key → sentence). Sir used his own name with made-up values; here it's "Rahul".</p>
+  <p><b><code>retrieve_info</code></b>: lowercase the question, then check keywords. Intentionally simple so you see what "retrieval" means.</p>
+  <p><b>f-string system prompt</b> puts the retrieved <b>context</b> inside the prompt: that's the <b>augment</b> step.</p>
+  <p><b>"Answer only based on this context"</b>: even if the LLM knows something publicly, it should use only the context. No "cleverness".</p>
+  <p><b>"Answer in one line only"</b>: Sir added it just to save tokens.</p>
+  <p><b>Live bugs:</b> forgot <code>.message</code>, then wrote <code>choice</code> instead of <code>choices</code>. "We also forget syntax; no need to panic."</p>
+ </div></div>
+</div></section>
+
+<section class="band alt" id="e12-lab"><div class="wrap">
+ <h2>Retrieval lab: break the first-iteration RAG</h2>
+ <p>Type a question (or tap one). Watch the keyword retriever decide what context the LLM gets.</p>
+ <div class="rq-rg"><input id="qrg" type="text" value="What is Rahul's age?" aria-label="Question"><button type="button" id="qrg-go">Ask ▶</button></div>
+ <div class="chips" id="qrg-ex"><span>What is Rahul's age?</span><span>What is Rahul's networth?</span><span>How old is Rahul?</span><span>How rich is Rahul?</span><span>What is Rahul's aeg?</span><span>What is Sumit's age?</span><span>What is age?</span></div>
+ <div class="steps-rg" id="qrg-steps"></div>
+ <div id="qrg-msg" class="dbmsg" aria-live="polite"></div>
+</div></section>
+
+<section class="band" id="e12-prob"><div class="wrap">
+ <h2>Why the first iteration doesn't work in the real world</h2>
+ <div class="grid">
+  <div class="card no"><h3>Rigid word match</h3><p class="small">"What is his age?" works, "How old is he?" fails. Same meaning, different words. Same for "networth" vs "how rich".</p></div>
+  <div class="card no"><h3>Spelling mistakes</h3><p class="small">ChatGPT understands "aeg". The keyword retriever doesn't.</p></div>
+  <div class="card no"><h3>Wrong context</h3><p class="small">"What is age?" (whose?) still gets Rahul's age, because the word "age" appeared. The LLM should have asked "whose age?".</p></div>
+  <div class="card no"><h3>Endless if-else</h3><p class="small">Regex for typos, synonyms like "old" → age… you'd write if-else your whole life.</p></div>
+  <div class="card no"><h3>Big knowledge bases</h3><p class="small">As the knowledge base grows, storing and searching it becomes its own problem.</p></div>
+  <div class="card hl"><h3>The fix (coming next)</h3><p class="small">Embeddings, chunking, vector DBs (like the Qdrant account from Day 1): better retrieval, better storage. The concept stays the same: retrieve → augment → generate.</p></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="e12-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">Not covered in the video; context for interviews and the next lectures.</p>
+ <div class="grid">
+  <div class="card"><h3>RAG vs fine-tuning</h3><p class="small">Fine-tuning changes the model's weights (costly, slow to update). RAG keeps the model the same and just feeds fresh documents, so updating knowledge = updating the knowledge base.</p></div>
+  <div class="card"><h3>Context window</h3><p class="small">The "prompt too long" error is the model's context-window limit (Episode 4: tokens). RAG keeps the prompt small.</p></div>
+  <div class="card"><h3>Handle "no context"</h3><p class="small">When retrieval returns <code>None</code>, skip the LLM call or tell it explicitly to reply "I don't know"; this saves tokens and avoids guesses.</p></div>
+  <div class="card"><h3>You already did it</h3><p class="small">The Portfolio AI (Extra 1) put the resume JSON into the system prompt, the "small knowledge" version of RAG.</p></div>
  </div>
 </div></section>
 
@@ -5053,7 +5241,7 @@ def chat(request: ChatRequest):
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–12. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–12 + Extra 1. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -5117,7 +5305,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10','ai11','ai12'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10','ai11','aix1','ai12'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -6680,7 +6868,7 @@ document.querySelectorAll('#ai11 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
 const bw=x=>`<div class="bw">${x}</div>`;
-makeMindMap('mm12','Episode 12 · Portfolio AI backend',[
+makeMindMap('mmx1','Extra 1 · Portfolio AI backend',[
  ['Two parts','#7cc4ea','L',[['Frontend','The website you see (ChatGPT page).'],['Backend','The main code that runs (Python + LLM).'],['Today','Backend only (~80%).'],['Folders','Keep backend/ and frontend/ separate.']]],
  ['API','#ffd166','L',[['Problem','Browser speaks HTTP, script speaks Python.'],['Waiter','Translates your words into chef terms.'],['Definition','A middleman carrying messages both ways.'],['Examples','FastAPI, Django, Flask.']]],
  ['FastAPI + uvicorn','#ff8a5c','L',[['app = FastAPI()','Python file → application.'],['uvicorn','Runs the app on localhost.'],['--reload','Restarts on every save.'],['Not python main.py','Use uv run uvicorn main:app.']]],
@@ -6689,7 +6877,7 @@ makeMindMap('mm12','Episode 12 · Portfolio AI backend',[
  ['Chat logic','#c9a7ff','R',[['read_pdf','PDF → text.'],['parse_resume','Text → Resume JSON (Ep 6, copied).'],['ChatRequest','question: str.'],['ask_candidate','System prompt with resume + 5 rules.'],['print vs return','print → terminal, return → website.']]],
  ['Testing','#ff4f00','R',[['/docs','Auto-generated page.'],['Try it out','Type the question JSON, Execute.'],['Skill in resume','Real answer.'],['Skill missing','"I don\'t have enough information…"']]]]);
 
-MK('pl-api12',[
+MK('pl-apix1',[
  {t:'Frontend and backend',c:'ChatGPT\'s website is its frontend. What happens behind it is the backend. Today we build our backend.',v:bw(`<div class="row2"><div class="box">🖥 frontend<br><small>what you see</small></div><div class="box hl">⚙ backend<br><small>main code</small></div></div>`)},
  {t:'ChatGPT runs in a browser',c:'It\'s a website in Chrome. Its main logic is (imagine) a Python script, like our hello_llm.py, that talks to the model.',v:bw(`<div class="row2"><div class="box">🌐 Chrome</div><span>?</span><div class="box">🐍 chatgpt.py</div></div>`)},
  {t:'The browser speaks only HTTP',c:'https://… is a protocol. The browser can only send a request ("who is X?") and show a response. It doesn\'t understand Python, C, C++ or Java.',v:bw(`<div class="row2"><div class="box">🌐 HTTP: request → response</div></div>`)},
@@ -6699,7 +6887,7 @@ MK('pl-api12',[
  {t:'That waiter is the API',c:'The website makes an HTTP request → the API turns it into a Python call → the script runs → the API returns the answer → the browser shows it.',v:bw(`<div class="row2"><div class="box">🌐</div><span>→</span><div class="box hl">API</div><span>→</span><div class="box">🐍</div><span>→ API → 🌐</span></div>`)},
  {t:'All those frameworks',c:'FastAPI, Django, Flask… are all APIs: ways to let the browser and Python code talk. FastAPI is the most widely used and easy.',v:bw(`<div class="chips"><span>FastAPI</span><span>Django</span><span>Flask</span><span>(Java has its own)</span></div>`)}],5200);
 
-MK('pl-routes12',[
+MK('pl-routesx1',[
  {t:'Websites have many pages',c:'youtube.com is the home page. Click a channel → youtube.com/@channel. Click Videos → …/videos. Each URL shows different content.',v:bw(`<div class="chips"><span>/</span><span>/@channel</span><span>/@channel/videos</span><span>/@channel/playlists</span></div>`)},
  {t:'Someone must decide each page',c:'Which content appears on which URL? In FastAPI, a decorator like @app.get("/") decides it.',v:bw(`<div class="big">@app.get("/") → def home(): …</div>`)},
  {t:'/ is the home page',c:'Like the root directory in Linux. home() returns a JSON message: "HireMe AI is running".',v:bw(`<div class="ps"><div class="pst">localhost:8000/</div>{"message": "HireMe AI is running"}</div>`)},
@@ -6711,9 +6899,9 @@ MK('pl-routes12',[
 /* request lab */
 const R={'Does he know networking?':'Yes, networking is listed among his skills, along with Linux and SQL.','Does he know AI?':"I don't have enough information to answer that.",'What is his current role?':'He currently works as a Software Engineer, building backend services.'};
 const ans=q=>R[q]||(/python|c\+\+|linux|sql|network/i.test(q)?'Yes, that skill appears in his resume.':/ai|machine learning|ml\b|iot|aws/i.test(q)?"I don't have enough information to answer that.":'Based on his resume, he is a software engineer with Python, C++, networking, Linux and SQL skills.');
-const rm=document.getElementById('r12m'),rp=document.getElementById('r12p'),rq=document.getElementById('r12q'),rr=document.getElementById('r12res'),rl=document.getElementById('r12log');
-document.querySelectorAll('#r12ex span').forEach(s=>s.onclick=()=>{rq.value=s.dataset.q;rm.value='POST';rp.value='/chat'});
-document.getElementById('r12go').onclick=()=>{const m=rm.value,p=rp.value,q=rq.value.trim();let code,res,log='';
+const rm=document.getElementById('rx1m'),rp=document.getElementById('rx1p'),rq=document.getElementById('rx1q'),rr=document.getElementById('rx1res'),rl=document.getElementById('rx1log');
+document.querySelectorAll('#rx1ex span').forEach(s=>s.onclick=()=>{rq.value=s.dataset.q;rm.value='POST';rp.value='/chat'});
+document.getElementById('rx1go').onclick=()=>{const m=rm.value,p=rp.value,q=rq.value.trim();let code,res,log='';
  if(p==='/'){if(m==='GET'){code='200 OK';res='{"message": "HireMe AI is running"}'}else{code='405 Method Not Allowed';res='{"detail": "Method Not Allowed"}'}}
  else if(p==='/chat'){if(m==='GET'){code='405 Method Not Allowed';res='{"detail": "Method Not Allowed"}\n\n← /chat only accepts POST'}else if(!q){code='422 Unprocessable Entity';res='{"detail": "question: Field required"}'}else{code='200 OK';log='(read_pdf → parse_resume → ask_candidate)\n';res=JSON.stringify({answer:ans(q)},null,1)}}
  else if(p==='/docs'){code=m==='GET'?'200 OK':'405 Method Not Allowed';res=m==='GET'?'(the Swagger UI page opens; see the /docs demo below)':'{"detail": "Method Not Allowed"}'}
@@ -6721,16 +6909,86 @@ document.getElementById('r12go').onclick=()=>{const m=rm.value,p=rp.value,q=rq.v
  rr.textContent=res;rl.textContent=log+`INFO:  127.0.0.1 - "${m} ${p} HTTP/1.1" ${code}`};
 
 /* docs demo */
-document.getElementById('d12try').onclick=()=>{const b=document.getElementById('d12body');b.hidden=!b.hidden};
-document.getElementById('d12exec').onclick=()=>{const out=document.getElementById('d12res');out.textContent='Loading…';
- setTimeout(()=>{try{const j=JSON.parse(document.getElementById('d12q').value);if(typeof j.question!=='string')throw 0;out.textContent='Code 200\n'+JSON.stringify({answer:ans(j.question)},null,2)}catch(e){out.textContent='Code 422\n{"detail": "Invalid body: send {\\"question\\": \\"...\\"}"}'}},900)};
+document.getElementById('dx1try').onclick=()=>{const b=document.getElementById('dx1body');b.hidden=!b.hidden};
+document.getElementById('dx1exec').onclick=()=>{const out=document.getElementById('dx1res');out.textContent='Loading…';
+ setTimeout(()=>{try{const j=JSON.parse(document.getElementById('dx1q').value);if(typeof j.question!=='string')throw 0;out.textContent='Code 200\n'+JSON.stringify({answer:ans(j.question)},null,2)}catch(e){out.textContent='Code 422\n{"detail": "Invalid body: send {\\"question\\": \\"...\\"}"}'}},900)};
 
 const C=[['What is an API (interview answer)?','A middleman that carries messages back and forth, e.g. between the browser (HTTP) and Python code.'],['Why do we need an API?','The browser only understands HTTP requests/responses; the backend logic is in Python. They need a translator.'],['Restaurant analogy?','You = browser, chef = Python, waiter = API translating both ways.'],['What does FastAPI do?','Turns a Python file into an application with URLs (endpoints).'],['What does uvicorn do?','Runs the FastAPI application (on localhost); you can\'t run it with python main.py.'],['What does --reload do?','Restarts the app automatically whenever you save the code.'],['What is a route/decorator?','@app.get("/") etc.: tells the app which function runs for which URL.'],['GET vs POST?','GET: nothing sent, fixed response. POST: data (a question) is sent and the response depends on it.'],['Why "Method Not Allowed" on /chat?','The browser address bar sends GET, but /chat only accepts POST.'],['print vs return in a route?','print shows in the terminal; return is what the website/client receives.'],['What is /docs?','FastAPI\'s auto-generated page to see and test endpoints ("Try it out").'],['How does the AI stay honest?','System prompt rules: answer only from the resume, never hallucinate, otherwise say "I don\'t have enough information".']];
-document.getElementById('e12cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
-document.querySelectorAll('#e12cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+document.getElementById('x1cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#x1cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
 const T=[['0:02','Intro: build ~80% today'],['0:22','Goal recap: portfolio AI'],['1:11','Frontend vs backend'],['2:00','Where ChatGPT runs'],['2:36','Browser speaks HTTP only'],['3:29','Python speaks Python only'],['3:59','Steak + waiter analogy'],['5:31','That waiter = API'],['6:19','FastAPI, Django, Flask'],['7:22','Interview: what is an API'],['7:38','Setup: uv init hiremeai'],['8:14','uv add fastapi, uvicorn…'],['9:49','Separate backend/frontend folders'],['10:41','main.py: app = FastAPI()'],['11:17','URLs like YouTube pages'],['12:48','Decorators: @app.get("/")'],['14:22','Run: uvicorn main:app --reload'],['15:01','localhost home page'],['15:38','--reload explained'],['16:38','Add read_pdf'],['19:02','print → terminal, return → website'],['19:27','Add Groq + parse_resume'],['22:23','Bug: model is not defined'],['22:42','Resume → JSON works'],['23:17','Need a chat page'],['24:31','ChatRequest class'],['24:54','ask_candidate + system prompt'],['25:56','@app.post("/chat")'],['26:04','GET vs POST'],['28:09','Method Not Allowed'],['28:31','/docs: Try it out'],['29:04','Answer: networking ✓'],['29:42','Answer: not enough information'],['29:54','Same flow with a frontend'],['31:05','Next: frontend + deploy']];
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
-document.getElementById('e12ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=l-WFxXyM66s&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.getElementById('x1ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=l-WFxXyM66s&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#aix1 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+makeMindMap('mm12','Episode 12 · What is RAG',[
+ ['The problem','#7cc4ea','L',[['Public facts','Channel subscribers → instant answer.'],['Private facts','Not online → the LLM guesses.'],['Companies (2022)','Internal bugs/services → made-up answers.'],['Why','Trained on internet data, not internal knowledge.']]],
+ ['RAG meaning','#ffd166','L',[['R','Retrieval: find the relevant info.'],['A','Augmented: add it to the prompt as context.'],['G','Generation: LLM writes the answer.'],['Core idea','Give it extra info; it reads and answers.']]],
+ ['3 attempts','#ff8a5c','L',[['System prompt','OK for 2 lines; not a whole company.'],['Big PDF','OK for a resume; lakhs of docs burn tokens.'],['Retrieval','Software picks only the relevant part.']]],
+ ['Pipeline','#7ee2a8','R',[['Knowledge base','PDF / JSON / dict / anything.'],['Retrieve','Find info relevant to the question.'],['Context','Relevant info sent with the question.'],['Answer','LLM reads the context and replies.']]],
+ ['Code v1','#c9a7ff','R',[['Dict KB','age, networth.'],['retrieve_info','lower() + if/elif keywords.'],['System prompt','"Only this context, don\'t hallucinate".'],['Works','"What is his age?" → 25.']]],
+ ['Why v1 fails','#f28bb4','R',[['Synonyms','"How old" ≠ "age".'],['Typos','"aeg" fails.'],['Wrong context','"What is age?" → his age.'],['If-else forever','Doesn\'t scale.']]],
+ ['Next','#ff4f00','R',[['Embeddings','Meaning-based matching.'],['Chunking','Split big documents.'],['Vector DB','e.g. Qdrant from Day 1.'],['Interview','Explain this = fundamentals clear.']]]]);
+
+MK('pl-why12',[
+ {t:'A public question',c:'Ask ChatGPT how many subscribers a well-known YouTube channel has: it answers instantly. That number is public on the internet.',v:bw(`<div class="chat2"><div class="m u">Subscribers of this channel?</div><div class="m a">About 83,000 ✓</div></div>`)},
+ {t:'A personal question',c:'Ask about a personal detail nobody put online (like which brand of clothes someone buys). It doesn\'t know, but it guesses instead of saying "I don\'t know".',v:bw(`<div class="chat2"><div class="m u">Which brand does he buy?</div><div class="m a bad">Probably brand X… (guess)</div></div>`)},
+ {t:'Same LLM, same person',c:'The difference: the first is public information, the second is personal information the model was never trained on.',v:bw(`<div class="row2"><div class="box">🌐 public → known</div><div class="box hl">🔒 private → unknown</div></div>`)},
+ {t:'2022: companies try ChatGPT',c:'"Write binary search" → perfect. "This service in our company is broken, why?" → strange, wrong answers made up on its own.',v:bw(`<div class="row2"><div class="box">✓ general code</div><div class="box hl">✗ our internal systems</div></div>`)},
+ {t:'Internal knowledge isn\'t online',c:'How a company\'s software is built (say, Amazon\'s internal code) isn\'t on the internet. ChatGPT, Claude, Gemini are trained on internet data, so they can\'t know it.',v:bw(`<div class="row2"><div class="box">🌐 internet data → LLM</div><div class="box">🏢 internal docs ✗</div></div>`)},
+ {t:'Worse: wrong answers',c:'Not only no right answer, but a confident wrong one. RAG became the best and simplest solution.',v:bw(`<div class="big">RAG = Retrieval Augmented Generation</div>`)},
+ {t:'The core idea',c:'"Will I get a job?" ChatGPT can\'t say; it doesn\'t know you. Give it your resume, and it can read it and answer. Extra information in → answer out.',v:bw(`<div class="row2"><div class="box">📄 extra info</div><span>+</span><div class="box">❓ question</div><span>→</span><div class="box hl">🤖 answer</div></div>`)}],5200);
+
+MK('pl-try12',[
+ {t:'Attempt 1: system prompt',c:'"Just write the internal info in the system prompt!" Everyone clapped. It works for small things: your college, your CGPA.',v:bw(`<div class="chat2"><div class="m sys">System: Studied at X college, CGPA 8.1</div></div>`)},
+ {t:'…but not for a company',c:'Explain how Google works internally (architecture, distribution) in 10 lines? Or your whole education from LKG to B.Tech in 5 lines? Impossible.',v:bw(`<div class="row2"><div class="box">🏢 all of Google</div><span>→</span><div class="box hl">📝 10 lines? ✗</div></div>`)},
+ {t:'Attempt 2: a big PDF',c:'Write everything in a PDF (like an "Akamai PDF") and let the LLM read it, just like our resume project. Works for a resume or a hospital bill.',v:bw(`<div class="row2"><div class="box">📕 company.pdf</div><span>→</span><div class="box hl">🤖 reads all</div></div>`)},
+ {t:'…but companies have lakhs of docs',c:'20 years of architecture, design, coding, testing, usage documents. The LLM reads all of them for every question → tokens burn → a bill bigger than profit. Try a 500×200 Excel in ChatGPT: "prompt too long".',v:bw(`<div class="row2"><div class="box">📚📚📚 lakhs of docs</div><span>→</span><div class="box hl">🔥 tokens · ₹₹₹</div></div>`)},
+ {t:'Attempt 3: retrieval',c:'Keep the LLM aside. Write a separate piece of software that looks at the question first ("how to play cricket?") and searches the knowledge base for those keywords.',v:bw(`<div class="row2"><div class="box">❓ how to play cricket</div><span>→</span><div class="box hl">🔎 software</div></div>`)},
+ {t:'Send only the relevant part',c:'Out of cricket, football and kho-kho chapters, only the cricket chapter matches. That small piece goes to the LLM.',v:bw(`<div class="chips"><span style="outline:3px solid #ff4f00">🏏 cricket ✓</span><span>⚽ football</span><span>🏃 kho-kho</span></div>`)},
+ {t:'That piece = context',c:'The relevant info goes to the LLM as context ("what we\'re talking about"). The LLM reads it and generates the answer. Retrieval → Augmented → Generation.',v:bw(`<div class="row2"><div class="box">🔎 retrieve</div><span>→</span><div class="box">📎 context</div><span>→</span><div class="box hl">🤖 generate</div></div>`)}],5200);
+
+/* approach lab */
+let K=0,W=0;const NAMES=['2 facts','1 resume','1 lakh documents'];
+const RES=[[['✅ Fits easily','~50 tokens per question'],['⚠ Works, but overkill','~50 tokens'],['✅ Works','~50 tokens']],
+ [['⚠ Possible but messy to cram in','~1,500 tokens per question'],['✅ Good choice: like the resume project','~1,500 tokens'],['✅ Works','~400 tokens (only relevant parts)']],
+ [['❌ Impossible: can\'t describe a whole company in a prompt','—'],['❌ "Prompt too long" / huge bills: every question reads everything','~billions of tokens'],['✅ The way to go: only the relevant chunk reaches the LLM','~500 tokens']]];
+function kRender(){const [v,t]=RES[K][W];document.getElementById('krg-out').innerHTML=`Knowledge: <b>${NAMES[K]}</b> → ${['system prompt','PDF upload','retrieval (RAG)'][W]}<br>${esc(v)}<br><small>Tokens per question: ${esc(t)}</small>`}
+document.querySelectorAll('#krg-size [data-k]').forEach(b=>b.onclick=()=>{K=+b.dataset.k;document.querySelectorAll('#krg-size [data-k]').forEach(x=>x.classList.toggle('on',x===b));kRender()});
+document.querySelectorAll('#krg-way [data-w]').forEach(b=>b.onclick=()=>{W=+b.dataset.w;document.querySelectorAll('#krg-way [data-w]').forEach(x=>x.classList.toggle('on',x===b));kRender()});kRender();
+
+/* retrieval lab */
+const KB={age:'The age of Rahul is 25 years.',networth:'The networth of Rahul is 2000 rupees.'};
+const qi=document.getElementById('qrg');
+document.querySelectorAll('#qrg-ex span').forEach(s=>s.onclick=()=>{qi.value=s.textContent;run()});
+function run(){const q=qi.value.trim();if(!q)return;const lq=q.toLowerCase();let key=null;
+ if(lq.includes('age'))key='age';else if(lq.includes('networth'))key='networth';
+ const ctx=key?KB[key]:null;const who=(lq.match(/(rahul|sumit)/)||[])[1];
+ let ans,cls,msg;
+ if(!ctx){ans='There is no information provided in the context to answer that.';cls='bad';
+  msg=/old|rich|aeg|wealth|money/.test(lq)?'<span class="w">Same meaning, no keyword match.</span> The retriever only looks for the exact words "age" or "networth". This is the rigidity problem.':'<span class="g">Correct: nothing in the knowledge base.</span>'}
+ else if(who==='sumit'){ans='There is no information about Sumit\'s age in the context.';cls='warn';msg='<span class="g">Saved by the LLM.</span> The retriever sent Rahul\'s age (the word "age" matched), but the prompt said "only this context", so the LLM noticed it\'s about Rahul, not Sumit.'}
+ else if(!who){ans='The age of Rahul is 25 years.';cls='bad';msg='<span class="w">Wrong context.</span> "What is age?" didn\'t ask about Rahul, but the keyword "age" matched, so his age was pushed in. The LLM should have asked "whose age?".'}
+ else{ans=key==='age'?'Rahul is 25 years old.':'Rahul\'s networth is ₹2000.';cls='ok';msg='<span class="g">Works!</span> The keyword matched and the LLM answered from the context.'}
+ document.getElementById('qrg-steps').innerHTML=`<div class="sp"><b>1 · question.lower()</b><code>${esc(lq)}</code></div>
+<div class="sp ${key?'ok':'bad'}"><b>2 · retrieve_info: keyword check</b>"age" in question? ${lq.includes('age')?'✓':'✗'} · "networth" in question? ${lq.includes('networth')?'✓':'✗'}</div>
+<div class="sp ${ctx?'ok':'bad'}"><b>3 · context put in system prompt</b>${ctx?esc(ctx):'None'}</div>
+<div class="sp ${cls}"><b>4 · LLM answer</b>${esc(ans)}</div>`;document.getElementById('qrg-msg').innerHTML=msg}
+document.getElementById('qrg-go').onclick=run;qi.addEventListener('keydown',e=>{if(e.key==='Enter')run()});run();
+
+const C=[['RAG full form?','Retrieval Augmented Generation.'],['What problem does RAG solve?','LLMs don\'t know private/internal data (they\'re trained on internet data) and may make up answers. RAG feeds that data in.'],['RAG in one line?','Retrieve relevant info from a knowledge base, add it to the prompt as context, and let the LLM generate the answer from it.'],['Why not put everything in the system prompt?','Fine for a few lines; impossible for big knowledge like a whole company.'],['Why not upload all documents as PDFs?','Lakhs of documents → the LLM reads everything every time → tokens burn, "prompt too long", huge bills.'],['What does the retrieval step do?','A separate software finds only the parts of the knowledge base relevant to the question.'],['What is "context"?','The relevant retrieved information sent to the LLM along with the question.'],['What can a knowledge base be?','Anything: PDF, JSON, dictionary, documents…'],['Why "answer only based on this context"?','So the LLM doesn\'t use its own guesses or public knowledge, and doesn\'t hallucinate.'],['Why does keyword retrieval fail?','It\'s rigid: synonyms ("how old" vs "age"), typos ("aeg") and vague questions ("what is age?") break it.'],['Why not add more if-else / regex?','You\'d write endless rules for every synonym and typo; it doesn\'t scale.'],['What improves RAG next?','Embeddings, chunking and vector databases (like Qdrant).']];
+document.getElementById('e12cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e12cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:04','Public vs personal questions'],['0:51','RAG = Retrieval Augmented Generation'],['1:04','Week 3: real AI engineering'],['1:31','2022: companies try ChatGPT'],['2:26','Internal knowledge isn\'t online'],['3:00','Wrong answers → RAG'],['3:28','R, A, G meaning'],['4:04','Give extra information'],['4:22','Resume + "will I get a job?"'],['5:24','Attempt 1: system prompt'],['5:55','Why it fails for big data'],['6:58','Attempt 2: big PDF'],['7:38','Lakhs of documents'],['8:48','Token bill problem'],['9:34','Try: 500×200 Excel'],['10:09','Attempt 3: retrieval'],['10:40','"How to play cricket" example'],['12:09','Send only the relevant chapter'],['13:01','Context'],['13:19','RAG first iteration'],['13:42','Today: vector DBs'],['15:07','Code: setup day11'],['16:58','Public question works'],['17:16','System prompt: one line only'],['18:48','Bug: choices'],['19:14','Private question fails'],['19:21','Step 1: knowledge base'],['20:28','Step 2: retrieve_info'],['22:37','Context in system prompt'],['23:41','Works: age, networth'],['24:28','"How rich" fails'],['25:02','"How old" fails: rigid'],['25:43','Other names / "what is age"'],['26:32','Typo fails'],['27:02','Regex / synonyms won\'t scale'],['27:44','Why embeddings, vector DB came'],['28:31','Interview value']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e12ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=dU5Nz-sMTdk&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai12 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
