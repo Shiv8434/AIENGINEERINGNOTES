@@ -824,6 +824,36 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .steps-rg .sp code{font-size:13px}
 .steps-rg .ok{border-left-color:#137a45}.steps-rg .bad{border-left-color:#b3261e}.steps-rg .warn{border-left-color:#d68a00}
 
+.em13{display:grid;gap:10px;width:100%;font-family:Kalam,cursive;color:#f1f1f1}
+.em13>div{display:flex;justify-content:space-between;align-items:center;border:2px solid #ffffff44;border-radius:12px;padding:8px 14px;font-size:19px;opacity:0;animation:em13 9s infinite backwards}
+.em13>div:nth-child(2){animation-delay:.8s}.em13>div:nth-child(3){animation-delay:1.6s}
+.em13 span{color:#ffd166;font-family:"Geist Mono",monospace;font-size:17px}
+.em13 small{color:#ccc;text-align:center;font-size:14px}
+@keyframes em13{0%{opacity:0;transform:translateX(-8px)}8%,88%{opacity:1;transform:none}100%{opacity:0}}
+.fd13{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:16px;align-items:start}
+#fd13plot{background:#fff;border-radius:12px;width:100%}
+.fd13side{display:grid;gap:10px}
+.fd13pick{display:flex;gap:10px;flex-wrap:wrap}
+.fd13pick label,.fd13my label{display:flex;gap:8px;align-items:center;font-weight:600;font-size:14.5px}
+.fd13pick select,.fd13my input[type=text]{min-height:42px;border-radius:8px;border:2px solid #0002;padding:0 8px;font-size:15px}
+.fd13out{background:#1e1f22;color:#eee;border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.7}
+.fd13out b{color:#ffd166}
+.fd13my{border:2px dashed #0002;border-radius:12px;padding:10px 14px;display:grid;gap:8px}
+.fd13my input[type=range]{flex:1;accent-color:var(--acc)}
+.an13{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:16px;align-items:center}
+#an13svg{background:#1e1f22;border-radius:12px;width:100%}
+#an13r{width:100%;accent-color:var(--acc);margin:10px 0}
+.big13{font-size:40px;font-weight:800;color:var(--acc)}
+.sr13grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.sr13grid>div{background:#fff;border-radius:12px;padding:12px 14px}
+.sr13grid h3{margin:0 0 8px;font-size:16px}
+.sr13row{display:grid;grid-template-columns:3.4em minmax(0,1fr);gap:8px;align-items:center;font-size:13.5px;padding:5px 0;border-bottom:1px solid #0001}
+.sr13row .sc{font-family:"Geist Mono",monospace;font-weight:700;text-align:right}
+.sr13row.top{background:#e8f6ee;border-radius:6px}
+.sr13none{color:#b3261e;font-weight:600;font-size:14px}
+#sr13ex{margin:10px 0;display:flex;flex-wrap:wrap;gap:8px}#sr13ex span{cursor:pointer;background:#fff;border:2px solid #0002;border-radius:99px;padding:8px 12px;font-size:14px;min-height:40px;display:inline-flex;align-items:center}
+@media (max-width:700px){.fd13,.an13,.sr13grid{grid-template-columns:1fr}}
+
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
@@ -863,7 +893,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a><a href="#ai11" role="menuitem"><small>Ep 11</small><b>Portfolio AI Challenge</b></a><a href="#aix1" role="menuitem"><small>Extra 1</small><b>Portfolio AI: Backend (FastAPI)</b></a><a href="#ai12" role="menuitem"><small>Ep 12</small><b>What is RAG</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a><a href="#ai11" role="menuitem"><small>Ep 11</small><b>Portfolio AI Challenge</b></a><a href="#aix1" role="menuitem"><small>Extra 1</small><b>Portfolio AI: Backend (FastAPI)</b></a><a href="#ai12" role="menuitem"><small>Ep 12</small><b>What is RAG</b></a><a href="#ai13" role="menuitem"><small>Ep 13</small><b>Embeddings Without Math</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -5241,7 +5271,165 @@ print(ask_llm("How old is Rahul?"))         # → no information ❌</pre>
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–12 + Extra 1. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<div class="day" id="ai13" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 13 · Week 3</span>
+   <h1>Embeddings Without Math</h1>
+   <p>Episode 12's keyword retrieval broke on typos and on different words with the same meaning. <b>Embeddings</b> fix it: turn any data (text, music, pictures) into an <b>array of numbers based on features</b>. Similar meaning → similar numbers. Compare two arrays with <b>cosine similarity</b> (1 = very similar, around 0 = unrelated, negative = opposite). Sir: "Learn it once in 10 minutes; you'll never forget it."</p>
+   <p class="small mute">Video about 26 minutes (Hindi). Notes from the full transcript.</p>
+  </div>
+  <div class="board" aria-label="Animated: words become arrays of numbers">
+   <div class="em13"><div><b>🍎 apple</b><span>[8, 7]</span></div><div><b>🎂 cake</b><span>[10, 2]</span></div><div><b>🌶 kurkure</b><span>[1, 9]</span></div><small>[sweet, crunchy] out of 10</small></div>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 13 sections">
+ <a href="#e13-tldr">Summary</a><a href="#e13-map">Mind map</a><a href="#e13-why">Why (video)</a><a href="#e13-food">Food lab</a><a href="#e13-board">Board</a><a href="#e13-cos">Cosine (video)</a><a href="#e13-angle">Angle lab</a><a href="#e13-code">Code</a><a href="#e13-rag">Smart retrieval</a><a href="#e13-bonus">Bonus</a><a href="#e13-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e13-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li><b>Search is exact:</b> a keyword or a typo-free match. "Jam laga hua hai" and "kitna traffic hai?" share <b>no word</b>, yet humans know they mean the same thing. Computers don't.</li>
+  <li>Computers understand <b>numbers</b>, not meaning. So convert data into an <b>array (vector)</b> where each position is a <b>feature score</b>.</li>
+  <li>Sir's food example with 2 features [sweet, crunchy]: apple [8, 7], cake [10, 2], kurkure [1, 9], milkshake [10, 0], walnut [0, 10].</li>
+  <li>Compare arrays: cake vs kurkure differ by 16/20 (very different); apple vs cake by 7/20 (closer); cake vs walnut 20/20 (opposite). So cake is "more like" apple than kurkure.</li>
+  <li>That's <b>embedding</b>: data → array based on features. Real models use hundreds of features (<b>all-MiniLM-L6-v2 → 384</b>). More features = better meaning.</li>
+  <li>Scientific comparison = <b>cosine similarity</b> (angle between two arrows): 1 = very similar, 0.5 = somewhat, negative = not similar. Sir's simple subtraction was just to explain.</li>
+  <li>Code: <code>sentence-transformers</code> + <code>numpy</code>, <code>model.encode(text)</code> gives a 384-number vector. "24 paid leaves" vs "24 vacation days" scored <b>0.43</b>; vs "I love pizza" 0.05; "a cat is a wild animal" even lower.</li>
+  <li><b>Smart retrieval:</b> embed every knowledge-base line + the question → pick the top-scoring lines → send to the LLM. Typos, grammar, synonyms no longer break it.</li>
+ </ul>
+</div></section>
+
+<section class="band alt" id="e13-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm13all">Open all</button><button type="button" id="mm13none">Close all</button><button type="button" id="mm13quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm13" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 13"></svg></div>
+ <div class="mmnote" id="mm13note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e13-why"><div class="wrap">
+ <h2>Animated lesson: meaning vs keywords</h2>
+ <div class="player" id="pl-why13"></div>
+</div></section>
+
+<section class="band alt" id="e13-food"><div class="wrap">
+ <h2>Food lab: Sir's [sweet, crunchy] embedding</h2>
+ <p>Pick two foods. See their arrays, Sir's simple difference score, and the real cosine similarity. Drag the sliders to make your own food.</p>
+ <div class="fd13">
+  <svg id="fd13plot" viewBox="0 0 340 340" role="img" aria-label="Foods plotted by sweetness and crunchiness"></svg>
+  <div class="fd13side">
+   <div class="fd13pick"><label>Food A <select id="fdA"></select></label><label>Food B <select id="fdB"></select></label></div>
+   <div class="fd13out" id="fd13out"></div>
+   <fieldset class="fd13my"><legend>My food ✏</legend>
+    <label>Name <input id="myN" type="text" value="gulab jamun"></label>
+    <label>Sweet <input id="myS" type="range" min="0" max="10" value="10"> <b id="mySv">10</b></label>
+    <label>Crunchy <input id="myC" type="range" min="0" max="10" value="1"> <b id="myCv">1</b></label>
+   </fieldset>
+  </div>
+ </div>
+ <p class="small mute">Sir's "difference" = |sweet A − sweet B| + |crunchy A − crunchy B| (out of 20; lower = more alike). Cosine similarity uses the angle from (0, 0); with only positive scores it stays between 0 and 1. Real embeddings have hundreds of features and can go negative.</p>
+</div></section>
+
+<section class="band" id="e13-board"><div class="wrap">
+ <h2>Board: food → arrays</h2>
+ <div class="board wide">
+  <svg viewBox="0 0 760 330" class="bdraw">
+   <g class="ink"><rect x="210" y="70" width="70" height="40"/><rect x="280" y="70" width="70" height="40"/><rect x="210" y="130" width="70" height="40"/><rect x="280" y="130" width="70" height="40"/><rect x="210" y="190" width="70" height="40"/><rect x="280" y="190" width="70" height="40"/></g>
+   <g class="hand" font-size="20"><text x="215" y="55" font-size="16">sweet</text><text x="282" y="55" font-size="16">crunchy</text>
+   <text x="40" y="97">🍎 Apple</text><text x="238" y="97">8</text><text x="308" y="97">7</text>
+   <text x="40" y="157">🎂 Cake</text><text x="234" y="157">10</text><text x="308" y="157">2</text>
+   <text x="40" y="217">🌶 Kurkure</text><text x="238" y="217">1</text><text x="308" y="217">9</text>
+   <text x="400" y="97" fill="#ffd166">cake vs kurkure</text><text x="400" y="122" font-size="16">|10−1| + |2−9| = 16 / 20 ✗</text>
+   <text x="400" y="167" fill="#7ee2a8">apple vs cake</text><text x="400" y="192" font-size="16">|8−10| + |7−2| = 7 / 20 ✓</text>
+   <text x="40" y="280" font-size="18">Embedding = data → array, based on features</text>
+   <text x="40" y="310" font-size="16" fill="#ffd166">cosine: 1 = very similar · 0.5 = a bit · −0.5 = not similar</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="band alt" id="e13-cos"><div class="wrap">
+ <h2>Animated lesson: from 2 features to 384, and cosine</h2>
+ <div class="player" id="pl-cos13"></div>
+</div></section>
+
+<section class="band" id="e13-angle"><div class="wrap">
+ <h2>Angle lab: what cosine similarity measures</h2>
+ <p>Move the slider to change the angle between two vectors. Cosine similarity only cares about <b>direction</b>, not length.</p>
+ <div class="an13">
+  <svg id="an13svg" viewBox="-130 -130 260 260" role="img" aria-label="Two vectors and the angle between them"></svg>
+  <div><label for="an13r">Angle: <b id="an13deg">40°</b></label><input id="an13r" type="range" min="0" max="180" value="40">
+  <div class="big13" id="an13val"></div><div id="an13txt" class="small"></div></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="e13-code"><div class="wrap">
+ <h2>Code: embed.py (week3/day12)</h2>
+ <div class="codehead"><h3>embed.py</h3><button data-copy="c13">Copy</button></div>
+<pre id="c13"># uv add numpy sentence-transformers   (no Groq here: embeddings use their own model)
+import numpy as np
+from sentence_transformers import SentenceTransformer
+
+model = SentenceTransformer("all-MiniLM-L6-v2")   # small, free, 384-number vectors
+
+text = "Machine learning is fun"
+embedding = model.encode(text)
+print(embedding[:10])          # first 10 of 384 numbers (printing all is useless)
+
+def cosine_similarity(a, b):
+    return np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b))
+
+t1 = "There are 24 paid leaves"
+t2 = "There are 24 vacation days"
+v1 = model.encode(t1)
+v2 = model.encode(t2)
+print(cosine_similarity(v1, v2))   # ≈ 0.43 in the video (different words, related meaning)
+# t1 = "I love pizza"             → ≈ 0.05
+# t1 = "A cat is a wild animal"   → even lower</pre>
+ <div class="cw"><div class="cwside">
+  <p><b>numpy</b>: makes working with arrays/vectors easy.</p>
+  <p><b>sentence-transformers</b>: loads embedding models. A normal LLM (Groq) isn't used for this; embedding models are separate ML models. No client or API key needed; it downloads and runs locally (first run is slow; an "unauthenticated" warning is fine).</p>
+  <p><b><code>all-MiniLM-L6-v2</code></b>: the smallest one Sir used, gives 384 numbers. Bigger models = longer vectors = better accuracy.</p>
+  <p><b><code>model.encode()</code></b>: text → vector. Each number is a feature the model learned from internet data; you don't need to know what each one means.</p>
+  <p><b><code>cosine_similarity</code></b>: dot product ÷ (length × length). Sir: "Honestly, I also looked this syntax up on ChatGPT, but I know what cosine means."</p>
+ </div></div>
+</div></section>
+
+<section class="band" id="e13-rag">
+ <div class="wrap">
+ <h2>Smart retrieval: keyword vs embedding</h2>
+ <p>Same knowledge base, same question. Compare Episode 12's keyword retriever with an embedding retriever (top 2 lines by similarity).</p>
+ <div class="rq-rg"><input id="sr13q" type="text" value="How old is Rahul?" aria-label="Question"><button type="button" id="sr13go">Retrieve ▶</button></div>
+ <div class="chips" id="sr13ex"><span>How old is Rahul?</span><span>How rich is Rahul?</span><span>What is Rahul's aeg?</span><span>Is there traffic on the main road?</span><span>How many holidays do employees get?</span></div>
+ <div class="sr13grid"><div><h3>Keyword (Ep 12)</h3><div id="sr13k"></div></div><div><h3>Embedding (Ep 13)</h3><div id="sr13e"></div></div></div>
+ <p class="small mute">Similarity scores here are simulated from hand-made meaning tags to show the idea; a real model computes them from 384-number vectors.</p>
+</div></section>
+
+<section class="band alt" id="e13-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">Not covered in the video.</p>
+ <div class="grid">
+  <div class="card"><h3>Vector sizes</h3><p class="small">Sir mentioned "784" as a typical bigger size; common sizes you'll actually see are 384 (MiniLM), 768 (BERT-base style), 1024 and 1536+ (larger API models).</p></div>
+  <div class="card"><h3>Same model, both sides</h3><p class="small">Embed the knowledge base and the question with the <b>same</b> model; vectors from different models can't be compared.</p></div>
+  <div class="card"><h3>Embed once</h3><p class="small">Compute knowledge-base vectors once and store them; only the question is embedded per query. Storing and searching millions of them is what a <b>vector DB</b> does.</p></div>
+  <div class="card"><h3>Batch encode</h3><p class="small"><code>model.encode([s1, s2, s3])</code> takes a list and is much faster than one sentence at a time.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="e13-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="e13cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="e13ts"></ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–13 + Extra 1. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -5305,7 +5493,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10','ai11','aix1','ai12'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10','ai11','aix1','ai12','ai13'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -6990,6 +7178,94 @@ const T=[['0:04','Public vs personal questions'],['0:51','RAG = Retrieval Augmen
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
 document.getElementById('e12ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=dU5Nz-sMTdk&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai12 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+makeMindMap('mm13','Episode 13 · Embeddings',[
+ ['The problem','#7cc4ea','L',[['Search is exact','Needs the same keyword.'],['Typos','"aeg" breaks it.'],['Same meaning','"jam laga hai" = "kitna traffic?"'],['Computers','Understand numbers, not meaning.']]],
+ ['Embedding','#ffd166','L',[['Definition','Data → array based on features.'],['Any data','Text, music, pictures, files.'],['Features','e.g. sweet, crunchy.'],['Similar meaning','Similar numbers.']]],
+ ['Food example','#ff8a5c','L',[['Apple','[8, 7]'],['Cake','[10, 2]'],['Kurkure','[1, 9]'],['Milkshake / walnut','[10, 0] / [0, 10]'],['Result','Cake is closer to apple than kurkure.']]],
+ ['More features','#7ee2a8','R',[['2 is too few','Can\'t describe a person by "sweet".'],['MiniLM','384 numbers per sentence.'],['Bigger models','Longer vectors, better accuracy.']]],
+ ['Cosine','#f28bb4','R',[['Angle','Between two arrows.'],['1','Very similar.'],['0.5','Somewhat similar.'],['Negative','Not similar / opposite.']]],
+ ['Code','#c9a7ff','R',[['Packages','numpy, sentence-transformers.'],['Model','all-MiniLM-L6-v2 (no API key).'],['encode()','Text → 384 numbers.'],['Demo','leaves vs vacation = 0.43.']]],
+ ['RAG upgrade','#ff4f00','R',[['Embed KB','Every line → vector.'],['Embed query','Question → vector.'],['Top scores','Best lines → LLM.'],['Robust','Typos, grammar, synonyms OK.']]]]);
+
+MK('pl-why13',[
+ {t:'Episode 12\'s retrieval was weak',c:'It searched keywords. A spelling mistake or a question with different words but the same meaning → nothing found, and the whole RAG fails.',v:bw(`<div class="chat2"><div class="m u">How old is Rahul?</div><div class="m a bad">no "age" keyword → ✗</div></div>`)},
+ {t:'Humans match meaning',c:'Someone says "Bor main road pe jaam laga hua hai". Later someone asks "Bor main road pe kitna traffic hai?" Not one common word, but you answer: "lots of traffic, don\'t go".',v:bw(`<div class="row2"><div class="box">"jaam laga hua hai"</div><span>≈</span><div class="box hl">"kitna traffic hai?"</div></div>`)},
+ {t:'Different words, same idea',c:'People in different regions use completely different words for the same thing, and we still understand: we learn the meaning by hearing it used.',v:bw(`<div class="big">different words → same meaning</div>`)},
+ {t:'Computers can only search',c:'"Find cat in this 1000-page PDF": instant. "Find words similar to cat" (like "animal"): impossible. It never learned English or Hindi.',v:bw(`<div class="row2"><div class="box">🔎 "cat" ✓</div><div class="box hl">≈ "animal"? ✗</div></div>`)},
+ {t:'But computers love numbers',c:'Compare 1, 2, 3, 10? Instant. So someone said: turn words into numbers.',v:bw(`<div class="big">words → numbers?</div>`)},
+ {t:'Make an array of feature scores',c:'Array of length 2. Box 1: how sweet (0–10). Box 2: how crunchy (0–10). Apple → [8, 7]. Cake → [10, 2].',v:bw(`<div class="row2"><div class="box">🍎 [8, 7]</div><div class="box">🎂 [10, 2]</div></div>`)},
+ {t:'Add kurkure',c:'Sweet? Not at all → 1. Crunchy? Very → 9. Kurkure → [1, 9]. This is exactly what an embedding is.',v:bw(`<div class="row2"><div class="box hl">🌶 [1, 9]</div></div>`)}],5200);
+
+MK('pl-cos13',[
+ {t:'Compare cake and kurkure',c:'Sweet: |10 − 1| = 9. Crunchy: |2 − 9| = 7. Total 16 out of 20 → very different.',v:bw(`<div class="big">🎂 vs 🌶 = 16 / 20 ✗</div>`)},
+ {t:'Compare apple and cake',c:'Sweet: |8 − 10| = 2. Crunchy: |7 − 2| = 5. Total 7/20 → much closer. Cake is more like apple than kurkure.',v:bw(`<div class="big">🍎 vs 🎂 = 7 / 20 ✓</div>`)},
+ {t:'Milkshake and walnut',c:'Milkshake [10, 0]: max sweet, zero crunch. Walnut [0, 10]: not sweet, max crunch. Cake vs walnut = 20/20, completely opposite.',v:bw(`<div class="row2"><div class="box">🥤 [10, 0]</div><div class="box">🌰 [0, 10]</div></div>`)},
+ {t:'2 features are too few',c:'How sweet is a person? How crunchy? Meaningless. A person needs age, weight, height… The more features, the better the representation.',v:bw(`<div class="chips"><span>sweet</span><span>crunchy</span><span>salty</span><span>bitter</span><span>calories</span><span>age?</span><span>…</span></div>`)},
+ {t:'Real models: hundreds of features',c:'all-MiniLM-L6-v2 turns each sentence into 384 numbers, learned from internet data. Bigger models give longer vectors and better accuracy.',v:bw(`<div class="ps"><div class="pst">"Machine learning is fun" →</div>[-0.08, 0.02, 0.11, … 384 numbers]</div>`)},
+ {t:'Cosine similarity',c:'Think of each array as an arrow. Same direction → 1 (very similar). At right angles → 0. Opposite directions → negative. Sir\'s subtraction was only to explain the idea.',v:bw(`<div class="row2"><div class="box hl">→→ 1</div><div class="box">→↑ 0</div><div class="box">→← −1</div></div>`)},
+ {t:'Same meaning, found by numbers',c:'"Jaam laga hai" and "kitna traffic hai" become close vectors → high cosine → the computer finally "understands" they mean the same.',v:bw(`<div class="big">🚗 jaam ≈ traffic → 0.8+</div>`)}],5200);
+
+/* food lab */
+const F={'🍎 apple':[8,7],'🎂 cake':[10,2],'🌶 kurkure':[1,9],'🥤 milkshake':[10,0],'🌰 walnut':[0,10]};
+const fa=document.getElementById('fdA'),fb=document.getElementById('fdB'),plot=document.getElementById('fd13plot');
+const myN=document.getElementById('myN'),myS=document.getElementById('myS'),myC=document.getElementById('myC');
+const myKey=()=>'✏ '+(myN.value.trim()||'my food');
+function items(){return Object.assign({},F,{[myKey()]:[+myS.value,+myC.value]})}
+function opts(){const it=items(),a=fa.value,b=fb.value;const ks=Object.keys(it);
+ fa.innerHTML=ks.map(k=>`<option>${esc(k)}</option>`).join('');fb.innerHTML=fa.innerHTML;
+ fa.value=ks.includes(a)?a:'🎂 cake';fb.value=ks.includes(b)?b:(b&&b.startsWith('✏')?myKey():'🍎 apple')}
+const cos=(a,b)=>{const d=a[0]*b[0]+a[1]*b[1],n=Math.hypot(...a)*Math.hypot(...b);return n?d/n:0};
+function draw(){const it=items(),A=fa.value,B=fb.value;const X=v=>30+v*29,Y=v=>310-v*29;
+ let s=`<line x1="30" y1="310" x2="320" y2="310" stroke="#999"/><line x1="30" y1="310" x2="30" y2="20" stroke="#999"/><text x="175" y="335" font-size="12" text-anchor="middle" fill="#555">sweet →</text><text x="12" y="165" font-size="12" fill="#555" transform="rotate(-90 12 165)" text-anchor="middle">crunchy →</text>`;
+ for(const k of [A,B]){const p=it[k];if(p)s+=`<line x1="30" y1="310" x2="${X(p[0])}" y2="${Y(p[1])}" stroke="#ff4f00" stroke-width="2" stroke-dasharray="4 3"/>`}
+ for(const [k,p] of Object.entries(it)){const on=k===A||k===B;s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${on?8:6}" fill="${on?'#ff4f00':'#2f6fbd'}"/><text x="${X(p[0])+(p[0]>7?-10:10)}" y="${Y(p[1])-10}" font-size="13" text-anchor="${p[0]>7?'end':'start'}">${esc(k)}</text>`}
+ plot.innerHTML=s;const a=it[A],b=it[B];const diff=Math.abs(a[0]-b[0])+Math.abs(a[1]-b[1]);const c=cos(a,b);
+ const verdict=diff<=7?'quite alike ✓':diff<=13?'somewhat alike':'very different ✗';
+ document.getElementById('fd13out').innerHTML=`${esc(A)} = [${a}] &nbsp;·&nbsp; ${esc(B)} = [${b}]<br>Sir's difference: |${a[0]}−${b[0]}| + |${a[1]}−${b[1]}| = <b>${diff} / 20</b> → ${verdict}<br>Cosine similarity: <b>${c.toFixed(2)}</b> (closer to 1 = same direction)`}
+[fa,fb].forEach(x=>x.onchange=draw);
+[myS,myC].forEach(x=>x.oninput=()=>{document.getElementById('mySv').textContent=myS.value;document.getElementById('myCv').textContent=myC.value;const was=[fa.value,fb.value];opts();fa.value=was[0];fb.value=was[1];draw()});
+myN.oninput=()=>{const wasA=fa.value.startsWith('✏'),wasB=fb.value.startsWith('✏');opts();if(wasA)fa.value=myKey();if(wasB)fb.value=myKey();draw()};
+opts();draw();
+
+/* angle lab */
+const an=document.getElementById('an13r'),asvg=document.getElementById('an13svg');
+function ang(){const d=+an.value,r=d*Math.PI/180,c=Math.cos(r);document.getElementById('an13deg').textContent=d+'°';
+ const x2=100*Math.cos(-r),y2=100*Math.sin(-r);
+ asvg.innerHTML=`<defs><marker id="ah13" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#fff"/></marker></defs><circle r="100" fill="none" stroke="#ffffff22"/><line x1="0" y1="0" x2="100" y2="0" stroke="#7ee2a8" stroke-width="4" marker-end="url(#ah13)"/><line x1="0" y1="0" x2="${x2}" y2="${y2}" stroke="#ffd166" stroke-width="4" marker-end="url(#ah13)"/><path d="M30 0 A30 30 0 ${d>180?1:0} 0 ${30*Math.cos(-r)} ${30*Math.sin(-r)}" fill="none" stroke="#ff8a5c" stroke-width="2"/><text x="60" y="20" fill="#7ee2a8" font-size="13">A</text><text x="${x2*1.15}" y="${y2*1.15}" fill="#ffd166" font-size="13">B</text>`;
+ document.getElementById('an13val').textContent='cos = '+c.toFixed(2);
+ document.getElementById('an13txt').textContent=c>0.8?'Almost the same direction → very similar meaning.':c>0.3?'Somewhat the same direction → related (like "paid leaves" vs "vacation days", 0.43).':c>-0.3?'Close to a right angle → unrelated (like "paid leaves" vs "I love pizza", 0.05).':'Pointing away → opposite / not similar.'}
+an.oninput=ang;ang();
+
+/* smart retrieval */
+const KB=[['The age of Rahul is 25 years.',['age','rahul']],['The networth of Rahul is 2000 rupees.',['money','rahul']],['There is a traffic jam on Bor main road today.',['traffic','road']],['Employees get 24 paid leaves every year.',['leave','employee']],['Cricket is played with a bat and a ball.',['cricket']]];
+const SYN={age:'age',aeg:'age',old:'age',years:'age',born:'age',rich:'money',networth:'money',money:'money',wealth:'money',rupees:'money',salary:'money',traffic:'traffic',jam:'traffic',crowded:'traffic',road:'road',street:'road',holidays:'leave',holiday:'leave',leave:'leave',leaves:'leave',vacation:'leave',employees:'employee',employee:'employee',staff:'employee',rahul:'rahul',cricket:'cricket',bat:'cricket'};
+const STOP=new Set('is the a an of on there what how many do does get every with and to in rahul\'s'.split(' '));
+function words(s){return s.toLowerCase().replace(/[^a-z0-9' ]/g,' ').split(/\s+/).filter(w=>w&&!STOP.has(w)).map(w=>w.replace(/'s$/,''))}
+const qi=document.getElementById('sr13q');
+document.querySelectorAll('#sr13ex span').forEach(s=>s.onclick=()=>{qi.value=s.textContent;srun()});
+function srun(){const q=qi.value.trim();if(!q)return;const qw=words(q);
+ const kHits=KB.filter(([t])=>{const tw=words(t);return qw.some(w=>tw.includes(w)&&w!=='rahul')});
+ document.getElementById('sr13k').innerHTML=kHits.length?kHits.map(([t])=>`<div class="sr13row top"><span class="sc">match</span><span>${esc(t)}</span></div>`).join(''):'<div class="sr13none">No keyword matched → context = None ✗</div>';
+ const qt=new Set(qw.map(w=>SYN[w]).filter(Boolean));
+ const sc=KB.map(([t,tags],i)=>{const hit=tags.filter(x=>qt.has(x)).length;const main=tags.filter(x=>x!=='rahul'&&qt.has(x)).length;let s=0.08+0.03*i%0.05+(hit?0.22*hit:0)+(main?0.35:0);return [t,Math.min(0.92,s)]}).sort((a,b)=>b[1]-a[1]);
+ document.getElementById('sr13e').innerHTML=sc.map(([t,s],i)=>`<div class="sr13row ${i<2&&s>0.4?'top':''}"><span class="sc">${s.toFixed(2)}</span><span>${esc(t)}</span></div>`).join('')+`<p class="small" style="margin:8px 0 0">Top ${sc.filter(x=>x[1]>0.4).slice(0,2).length||0} line(s) above 0.4 go to the LLM as context.</p>`}
+document.getElementById('sr13go').onclick=srun;qi.addEventListener('keydown',e=>{if(e.key==='Enter')srun()});srun();
+
+const C=[['What problem do embeddings solve?','Keyword search fails on typos and on different words with the same meaning. Embeddings compare meaning.'],['What is an embedding?','Converting data (text, music, images…) into an array of numbers based on features.'],['Why numbers?','Computers understand and compare numbers easily, but not word meanings.'],['Sir\'s food features?','[sweet, crunchy] out of 10: apple [8,7], cake [10,2], kurkure [1,9].'],['Is cake closer to apple or kurkure?','Apple (difference 7/20 vs 16/20).'],['Why more than 2 features?','2 features can\'t describe everything (a person isn\'t "sweet/crunchy"). More features = better meaning.'],['Vector size of all-MiniLM-L6-v2?','384 numbers.'],['What is cosine similarity?','A score from the angle between two vectors: 1 very similar, ~0 unrelated, negative opposite.'],['Which Python packages?','numpy and sentence-transformers.'],['How do you get an embedding?','model = SentenceTransformer("all-MiniLM-L6-v2"); model.encode(text).'],['Score for "24 paid leaves" vs "24 vacation days"?','About 0.43 in the video: related meaning, different words.'],['How do embeddings improve RAG retrieval?','Embed knowledge lines and the question, compute similarity, send the top lines to the LLM.']];
+document.getElementById('e13cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e13cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:02','Intro'],['0:21','RAG recap: retrieval'],['0:37','Problem: keyword search'],['1:06','Embeddings: no heavy math'],['1:20','Humans: exact words don\'t matter'],['1:36','"Jaam" vs "traffic" example'],['3:05','How does a computer get meaning?'],['3:53','Search "cat" vs similar words'],['4:36','Computers understand numbers'],['5:05','Apple and cake → arrays'],['5:56','Feature 1: sweet'],['6:31','Feature 2: crunchy'],['7:04','Kurkure'],['7:38','This is embedding'],['8:22','Cake vs kurkure: 16/20'],['9:09','Apple vs cake: 7/20'],['10:18','Milkshake and walnut'],['11:46','Cosine difference'],['12:19','Real vectors: hundreds of features'],['13:43','Jaam = traffic via vectors'],['14:02','Cosine: 1 / 0.5 / negative'],['15:41','Code: day12 setup'],['16:09','numpy + sentence-transformers'],['17:24','all-MiniLM-L6-v2 = 384'],['18:20','model.encode'],['19:51','First 10 numbers'],['20:30','cosine_similarity function'],['20:51','Cosine = angle between arrows'],['21:54','Paid leaves vs vacation days'],['23:47','Result 0.43'],['24:11','I love pizza: 0.05'],['24:32','Cat is a wild animal'],['25:11','Smart retrieval for RAG'],['25:59','Vector-based retrieval']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e13ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=fqf4pdGCev0&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#ai13 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
 
