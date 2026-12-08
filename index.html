@@ -728,6 +728,28 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .costsum b{color:#ffd166;font-size:20px}
 .costsum .bar2{height:12px;border-radius:6px;background:#ffffff1a;overflow:hidden;margin-top:8px}.costsum .bar2 i{display:block;height:100%;background:linear-gradient(90deg,#7ee2a8,#ffd166,#ff4f00);transition:width .5s}
 
+.sw10{font-family:Kalam,cursive;color:#f1f1f1;width:100%}
+.sw10h{color:#ffd166;font-size:18px;margin-bottom:8px}
+.sw10t{font-size:21px;line-height:1.5}
+.sw10t span{opacity:0;animation:sw10 9s infinite backwards}
+.sw10t span:nth-child(2){animation-delay:.7s}.sw10t span:nth-child(3){animation-delay:1.4s}.sw10t span:nth-child(4){animation-delay:2.1s}.sw10t span:nth-child(5){animation-delay:2.8s}.sw10t span:nth-child(6){animation-delay:3.5s}
+@keyframes sw10{0%{opacity:0}6%,85%{opacity:1}100%{opacity:0}}
+#s10mode button.on,#h10mode button.on{background:var(--acc);color:#fff}
+.s10out{color:#e8e8e8;font-family:"Geist Mono",monospace;min-height:150px;white-space:pre-wrap;font-size:14px;line-height:1.55;margin-top:6px}
+.s10out .wait{color:#ffd166}
+.s10stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.s10stats>div{background:#f1f1f1;border-radius:12px;padding:10px 14px}
+.s10stats small{display:block;color:#666}.s10stats b{font-size:22px}
+.h10track{position:relative;height:150px;background:#fff;border-radius:12px;margin-top:12px;overflow:hidden}
+.h10line{position:absolute;left:4%;right:4%;bottom:36px;height:3px;background:#0002}
+.h10clock{position:absolute;right:14px;top:10px;font-weight:700;font-size:18px}
+.h10dish{position:absolute;bottom:46px;font-size:34px;transform:translateX(-50%);transition:opacity .3s}
+.h10dish small{display:block;font-size:12px;text-align:center}
+.h10mark{position:absolute;bottom:14px;font-size:12px;color:#666;transform:translateX(-50%)}
+.j10grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.j10grid pre{min-height:120px;margin:4px 0 0;white-space:pre-wrap}
+@media (max-width:640px){.j10grid,.s10stats{grid-template-columns:1fr}}
+
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
@@ -767,7 +789,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -4468,7 +4490,163 @@ print("STEP 3:", score)</pre>
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–9. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<div class="day" id="ai10" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 10 · Week 2</span>
+   <h1>Streaming (like ChatGPT)</h1>
+   <p>Sir calls this the <b>shortest and easiest topic so far</b>. With <code>stream=True</code> the LLM sends its answer in small pieces called <b>chunks</b> as soon as each piece is ready, instead of the whole answer at the end. Total time stays the same, but the <b>first words arrive fast</b>, so people feel the app is quick. Use it for <b>humans</b> (chatbots), and <b>never</b> when code reads the output (JSON).</p>
+   <p class="small mute">Video about 18.5 minutes (Hindi). Notes made from the full transcript. Board redrawn in the style of Sir's iPad notes.</p>
+  </div>
+  <div class="board" aria-label="Animated: text appearing chunk by chunk">
+   <div class="sw10"><div class="sw10h">stream=True</div><div class="sw10t"><span>The internet</span><span> is a giant</span><span> network of</span><span> computers that</span><span> talk using</span><span> shared rules…</span><i class="cur"></i></div></div>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 10 sections">
+ <a href="#e10-tldr">Summary</a><a href="#e10-map">Mind map</a><a href="#e10-what">What (video)</a><a href="#e10-lab">Stream lab</a><a href="#e10-why">Why (video)</a><a href="#e10-board">Hotel board</a><a href="#e10-hotel">Hotel lab</a><a href="#e10-when">When to use</a><a href="#e10-json">JSON breaks</a><a href="#e10-code">Code</a><a href="#e10-bonus">Bonus</a><a href="#e10-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e10-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li>ChatGPT doesn't think for a minute and then drop the whole answer. It prints <b>bit by bit</b>. That is <b>streaming</b>.</li>
+  <li>Same idea as Netflix/YouTube: a 1 GB video comes to your phone <b>chunk by chunk</b>, so it feels live. Like catch: throw 10 balls one by one, not all at once.</li>
+  <li>LLMs have a <code>stream</code> option. Default <code>stream=False</code>: you get the full answer at the end. <code>stream=True</code>: each small <b>chunk</b> is sent as soon as it's ready.</li>
+  <li><b>Why:</b> humans judge speed by <b>when the first item arrives</b>, not the last. Hotel example: starter in 10 min feels fast, even if main course still takes 30 min.</li>
+  <li><b>When:</b> use it when the end user is a <b>human</b> (chatbot). Don't use it when <b>code</b> reads the output (JSON, Pydantic, resume parser), because a chunk can be broken, incomplete JSON.</li>
+  <li>Code change: <code>stream=True</code>, then <code>for chunk in stream:</code> read <code>chunk.choices[0].delta.content</code>, print with <code>end=""</code> and <code>flush=True</code>.</li>
+ </ul>
+ <div class="say"><b>Sir's note on late videos:</b> he also works a product-company job, where you solve problems nobody solved before. He doesn't like switching context half-way, so he makes videos only with a calm mind instead of copy-pasting something from ChatGPT. "Have a little faith."</div>
+</div></section>
+
+<section class="band alt" id="e10-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm10all">Open all</button><button type="button" id="mm10none">Close all</button><button type="button" id="mm10quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm10" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 10"></svg></div>
+ <div class="mmnote" id="mm10note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e10-what"><div class="wrap">
+ <h2>Animated lesson: what streaming is</h2>
+ <div class="player" id="pl-what10"></div>
+</div></section>
+
+<section class="band alt" id="e10-lab"><div class="wrap">
+ <h2>Stream lab: feel the difference</h2>
+ <p>Same model, same prompt ("Explain how the internet works"). Only <code>stream</code> changes. Press Run and watch the timers.</p>
+ <div class="e5mode" id="s10mode"><button type="button" data-s="0" class="on">stream=False</button><button type="button" data-s="1">stream=True</button><button type="button" id="s10run">▶ Run</button></div>
+ <div class="scr"><div class="ps"><div class="pst">$ uv run hello_llm.py</div><div id="s10out" class="s10out" aria-live="polite"></div></div></div>
+ <div class="s10stats"><div><small>First words after</small><b id="s10first">–</b></div><div><small>Full answer after</small><b id="s10total">–</b></div><div><small>You felt</small><b id="s10feel">–</b></div></div>
+ <p class="small mute">Simulated timing (about 4 s total) to show the idea; real speed depends on the model and answer length.</p>
+</div></section>
+
+<section class="band" id="e10-why"><div class="wrap">
+ <h2>Animated lesson: why companies stream</h2>
+ <div class="player" id="pl-why10"></div>
+</div></section>
+
+<section class="band alt" id="e10-board"><div class="wrap">
+ <h2>Sir's board: the hotel example</h2>
+ <div class="board wide">
+  <svg viewBox="0 0 760 360" class="bdraw">
+   <g class="ink"><rect x="20" y="30" width="110" height="40" rx="14"/><rect x="150" y="30" width="80" height="40" rx="14"/><rect x="560" y="30" width="100" height="44" rx="14"/>
+   <path d="M560 110 q-20 0 -20 20 v70 q0 20 -20 20 q20 0 20 20 v70 q0 20 20 20" style="stroke:#ffd166"/>
+   <rect x="40" y="240" width="160" height="80" rx="30" style="stroke:#ffd166"/><rect x="240" y="252" width="250" height="40" rx="8" style="stroke:#ffd166"/></g>
+   <g class="hand" font-size="20"><text x="32" y="57">Human</text><text x="168" y="57">User</text><text x="270" y="50">Service → rate fast / slow</text><text x="585" y="59">Hotel</text>
+   <text x="60" y="140">last item kab aaya? ✗</text><text x="60" y="180" fill="#ffd166">first item kab aaya? ✓</text>
+   <text x="578" y="140">Starter → 10 min</text><text x="578" y="230">Main → 30 min</text><text x="578" y="320">Dessert → 5 min</text>
+   <text x="62" y="276" fill="#ffd166">Starter</text><text x="72" y="304" fill="#ffd166">10 min</text><text x="250" y="278" font-size="16">no stream: all after 30 min</text><text x="250" y="325" font-size="16" fill="#ffd166">stream: 1st plate at 10 min</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="band" id="e10-hotel"><div class="wrap">
+ <h2>Hotel lab: same kitchen, different feeling</h2>
+ <p>Starter takes 10 min, main course 30 min, dessert is quick (5 min) and comes after the main. Choose how the waiter serves and press Serve.</p>
+ <div class="e5mode" id="h10mode"><button type="button" data-h="0" class="on">Wait and bring all together</button><button type="button" data-h="1">Bring each dish when ready</button><button type="button" id="h10go">🍽 Serve</button></div>
+ <div class="h10track" id="h10track"><div class="h10line"></div><div class="h10clock" id="h10clock">0 min</div></div>
+ <div id="h10msg" class="dbmsg" aria-live="polite"></div>
+</div></section>
+
+<section class="band alt" id="e10-when"><div class="wrap">
+ <h2>When to stream, when not</h2>
+ <div class="vs2">
+  <div class="card hl"><h3>✅ Stream: end user is a human</h3><p class="small">A chatbot, chatgpt.com, a support assistant. A person reads the reply, so watching it appear keeps them busy and happy.</p></div>
+  <div class="card no"><h3>❌ Don't stream: end user is code</h3><p class="small">The LLM makes JSON / Pydantic output that another function or file reads (like the Week 1 resume parser). A half-sent chunk is broken JSON.</p></div>
+ </div>
+ <div class="say"><b>Interview line:</b> "Streaming is only for a pleasant human experience. There is no other technical reason." That's all Sir says you need to say.</div>
+</div></section>
+
+<section class="band" id="e10-json"><div class="wrap">
+ <h2>Why JSON breaks when streamed</h2>
+ <p>Press "Next chunk" and try to parse what code has received so far.</p>
+ <div class="e5mode"><button type="button" id="j10next">Next chunk ▶</button><button type="button" id="j10reset">Reset</button></div>
+ <div class="j10grid"><div><small>Chunks received</small><pre id="j10buf"></pre></div><div><small>json.loads(...)</small><pre id="j10res"></pre></div></div>
+</div></section>
+
+<section class="band alt" id="e10-code"><div class="wrap">
+ <h2>Code: hello_llm.py with and without streaming (week2/day9)</h2>
+ <div class="codehead"><h3>Without streaming (what we did till now)</h3><button data-copy="c10a">Copy</button></div>
+<pre id="c10a">import os
+from dotenv import load_dotenv
+from groq import Groq
+
+load_dotenv()
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+model = "llama-3.3-70b-versatile"
+
+prompt = "Explain how internet works"   # long answer, so the wait is visible
+messages = [{"role": "user", "content": prompt}]
+
+response = client.chat.completions.create(model=model, messages=messages)
+answer = response.choices[0].message.content
+print(answer)          # wait… wait… then the whole answer at once</pre>
+ <div class="codehead"><h3>With streaming</h3><button data-copy="c10b">Copy</button></div>
+<pre id="c10b">stream = client.chat.completions.create(
+    model=model,
+    messages=messages,
+    stream=True,        # default is False
+)
+
+for chunk in stream:                            # one chunk = one small piece
+    content = chunk.choices[0].delta.content    # delta, not message
+    if content:                                 # last chunk can be None
+        print(content, end="", flush=True)      # print now, no new line</pre>
+ <div class="cw"><div class="cwside">
+  <p><b><code>stream=True</code></b>: the only setting you change. Model and prompt stay the same.</p>
+  <p><b><code>for chunk in stream</code></b>: a stream is a sequence of chunks (starter, main course, dessert).</p>
+  <p><b><code>delta.content</code></b>: <i>delta</i> means "the new part". Normal replies use <code>message.content</code>; streamed chunks use <code>delta.content</code>.</p>
+  <p><b><code>if content</code></b>: some chunks carry no text, so skip them.</p>
+  <p><b><code>end=""</code></b>: no new line after each piece. <b><code>flush=True</code></b>: show it on screen immediately, don't wait.</p>
+ </div></div>
+ <div class="say"><b>Sir:</b> "Groq's model didn't change and the prompt didn't change, but now you'll say this model is so fast. What changed? Only streaming."</div>
+</div></section>
+
+<section class="band" id="e10-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">Not covered in the video; extra context for interviews and projects.</p>
+ <div class="grid">
+  <div class="card"><h3>TTFT</h3><p class="small">The industry name for "first item" is <b>time to first token</b>. Streaming improves TTFT; total generation time stays about the same.</p></div>
+  <div class="card"><h3>Keep the full text</h3><p class="small">If you also need the full answer (e.g. to save chat history), collect pieces: <code>full += content</code> inside the loop.</p></div>
+  <div class="card"><h3>Chunk ≠ line</h3><p class="small">Sir used "lines" to explain. In practice a chunk is usually a few tokens (a word or part of a word, Episode 4).</p></div>
+  <div class="card"><h3>Next up</h3><p class="small">Sir says Week 2's project is a real <b>chatbot</b> (and deploying it), combining what Week 2 taught: prompts, JSON/Pydantic, ReAct, chaining and streaming.</p></div>
+ </div>
+</div></section>
+
+<section class="band alt" id="e10-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="e10cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="e10ts"></ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–10. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -4532,7 +4710,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -5942,6 +6120,78 @@ const T=[['0:02','Intro: Episode 9'],['0:22','Comments: RAG project'],['0:29','D
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
 document.getElementById('e9ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=-aOdRksvZSo&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai9 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+makeMindMap('mm10','Episode 10 · Streaming',[
+ ['What','#7cc4ea','L',[['ChatGPT','Answer appears bit by bit, not all at once.'],['Netflix / YouTube','1 GB video sent chunk by chunk.'],['Catch','Throw 10 balls one by one.'],['Chunk','One small piece of the answer.']]],
+ ['stream option','#ff8a5c','L',[['Default','stream=False → whole answer at the end.'],['stream=True','Send each chunk when ready.'],['Same model','Model and prompt unchanged.']]],
+ ['Why','#f28bb4','L',[['Human psychology','We rate speed by the FIRST item.'],['Hotel','Starter 10 min feels fast; main still 30.'],['Same total time','Only the waiting feeling changes.'],['Busy mind','You read while the rest is made.']]],
+ ['When yes','#7ee2a8','R',[['Human end user','Chatbots, chatgpt.com.'],['Long answers','Big code, long explanations.']]],
+ ['When no','#ffd166','R',[['Code end user','Another function reads the output.'],['JSON / Pydantic','Chunks give broken, incomplete JSON.'],['Resume parser','Week 1 project: no streaming.']]],
+ ['Code','#c9a7ff','R',[['stream=True','In create(...).'],['for chunk in stream','Loop over pieces.'],['delta.content','Not message.content.'],['print(end="", flush=True)','Print immediately, same line.']]],
+ ['Next','#ff4f00','R',[['Week 2 project','A real chatbot + deployment.'],['Interview','"Only for human experience."']]]]);
+
+MK('pl-what10',[
+ {t:'Ask ChatGPT something long',c:'"Explain the internet" or "give a DP solution". It doesn\'t wait a minute and then drop 50 lines at once.',v:bw(`<div class="chat2"><div class="m u">Explain the internet</div><div class="m a">Working…</div></div>`)},
+ {t:'It appears bit by bit',c:'Line after line shows on screen, like it is being written live. That is streaming.',v:bw(`<div class="chat2"><div class="m a">The internet is a network… <span class="cur"></span></div></div>`)},
+ {t:'Netflix and YouTube do it too',c:'A 3-hour movie or a 1 GB video isn\'t sent at once. A few minutes come first; the next part arrives while you watch.',v:bw(`<div class="row2"><div class="box">☁ 1 GB video</div><span>→ ▮ ▮ ▮ →</span><div class="box hl">📱 your phone</div></div>`)},
+ {t:'Like playing catch',c:'Throw 10 balls one by one: catch, catch, catch. Throw all 10 together and nobody catches anything.',v:bw(`<div class="big">⚾ → ⚾ → ⚾ → … (not 10 at once)</div>`)},
+ {t:'stream=False vs stream=True',c:'Default False: the LLM finishes all 50 lines, then sends them. True: as soon as a few lines are ready, they are sent.',v:bw(`<div class="row2"><div class="box">False: ⏳ … 📦 all</div><div class="box hl">True: ▮ ▮ ▮ ▮ ▮</div></div>`)},
+ {t:'Each piece is a chunk',c:'Chunk = one piece. At a hotel: cold drink, starter, main course, dessert are each a chunk of your order.',v:bw(`<div class="chips"><span>🥤 chunk</span><span>🍢 chunk</span><span>🍛 chunk</span><span>🍨 chunk</span></div>`)}],5200);
+
+MK('pl-why10',[
+ {t:'Why bother?',c:'If total time is the same, why not send 50 lines at once? Because of how humans judge speed.',v:bw(`<div class="big">🤔 50 lines at once vs 3 + 3 + 3…</div>`)},
+ {t:'Humans judge the FIRST item',c:'We decide "fast or slow" by when the first thing arrives, not the last.',v:bw(`<div class="row2"><div class="box">last item kab? ✗</div><div class="box hl">first item kab? ✓</div></div>`)},
+ {t:'Hotel without streaming',c:'Starter 10, main 30, dessert 5 min. Waiter waits for all → you sit 30 minutes with nothing. "Slow hotel!"',v:bw(`<div class="chat2"><div class="m a bad">⏳ 30 min… nothing on the table 😤</div></div>`)},
+ {t:'Hotel with streaming',c:'Starter at 10 min. You eat. Main comes at 30, dessert right after. "Great, fast hotel!" Same kitchen, same time.',v:bw(`<div class="row2"><div class="box hl">🍢 10 min</div><span>→</span><div class="box">🍛 30 min</div><span>→</span><div class="box">🍨</div></div>`)},
+ {t:'ChatGPT, 1000 lines of code',c:'Maybe 5 minutes to generate. Without streaming you wait 5 minutes and complain about your paid plan. With streaming the first line comes in seconds and you start reading.',v:bw(`<div class="row2"><div class="box">❌ 5 min blank</div><div class="box hl">✓ line 1 in seconds…</div></div>`)},
+ {t:'Only for human experience',c:'Your mind stays busy reading. There is no other technical reason.',v:bw(`<div class="big">🙂 pleasant user experience</div>`)}],5200);
+
+/* stream lab */
+const TXT=`The internet is a huge network of computers connected to each other. When you open a website, your device sends a request through your router to your internet provider. Special computers called servers store websites. Data travels in small packets using shared rules called protocols (like TCP/IP and HTTP). DNS works like a phonebook: it turns names like google.com into IP addresses. The server sends packets back, and your browser joins them to show the page.`;
+let sMode=0,sTimers=[];
+const so=document.getElementById('s10out');
+document.querySelectorAll('#s10mode [data-s]').forEach(b=>b.onclick=()=>{sMode=+b.dataset.s;document.querySelectorAll('#s10mode [data-s]').forEach(x=>x.classList.toggle('on',x===b))});
+document.getElementById('s10run').onclick=()=>{sTimers.forEach(clearTimeout);sTimers=[];so.textContent='';['s10first','s10total','s10feel'].forEach(i=>document.getElementById(i).textContent='…');
+ const t0=performance.now(),TOTAL=4000;const sec=()=>((performance.now()-t0)/1000).toFixed(1)+' s';
+ if(!sMode){so.innerHTML='<span class="wait">⏳ waiting for the whole answer…</span>';sTimers.push(setTimeout(()=>{so.textContent=TXT;document.getElementById('s10first').textContent=sec();document.getElementById('s10total').textContent=sec();document.getElementById('s10feel').textContent='😴 slow'},TOTAL));return}
+ const words=TXT.split(/(?<= )/);const step=TOTAL/words.length;let i=0;
+ const tick=()=>{if(i===0)document.getElementById('s10first').textContent=sec();so.textContent+=words.slice(i,i+2).join('');i+=2;
+  if(i<words.length)sTimers.push(setTimeout(tick,step*2));else{document.getElementById('s10total').textContent=sec();document.getElementById('s10feel').textContent='⚡ fast'}};
+ sTimers.push(setTimeout(tick,250))};
+
+/* hotel lab */
+const D=[['🍢','Starter',10],['🍛','Main',30],['🍨','Dessert',32]];
+let hMode=0,hT=[];const tr=document.getElementById('h10track'),hc=document.getElementById('h10clock'),hm=document.getElementById('h10msg');
+const pos=m=>4+m/33*92;
+function hReset(){hT.forEach(clearTimeout);hT=[];tr.querySelectorAll('.h10dish,.h10mark').forEach(e=>e.remove());[0,10,20,30].forEach(m=>{const k=document.createElement('div');k.className='h10mark';k.style.left=pos(m)+'%';k.textContent=m+' min';tr.appendChild(k)});hc.textContent='0 min';hm.innerHTML=''}
+document.querySelectorAll('#h10mode [data-h]').forEach(b=>b.onclick=()=>{hMode=+b.dataset.h;document.querySelectorAll('#h10mode [data-h]').forEach(x=>x.classList.toggle('on',x===b));hReset()});
+document.getElementById('h10go').onclick=()=>{hReset();let first=null;
+ for(let m=0;m<=32;m++)hT.push(setTimeout(()=>{hc.textContent=m+' min';
+  D.forEach(([e,n,t],k)=>{const at=hMode?t:32;if(at===m){const d=document.createElement('div');d.className='h10dish';d.style.left=(pos(m)+(hMode?0:(k-1)*4))+'%';d.innerHTML=`${e}<small>${n}</small>`;tr.appendChild(d);if(first===null)first=m}});
+  if(m===32)hm.innerHTML=hMode?`<span class="g">First plate at ${first} min</span>: you start eating, the main comes at 30, dessert right after. "Fast hotel!" 🙂`:`<span class="w">First plate after 30 min</span>: you sat hungry for half an hour. "Slow hotel!" 😤 Same kitchen, same total time.`},m*110));};
+hReset();
+
+/* json lab */
+const JC=['{"name": "Prat','yush", "em','ail": "abc@mail','.com"}'];let jn=0;
+const jb=document.getElementById('j10buf'),jr=document.getElementById('j10res');
+function jShow(){const s=JC.slice(0,jn).join('');jb.textContent=s||'(nothing yet)';if(!jn){jr.textContent='';return}
+ try{const o=JSON.parse(s);jr.textContent='✓ parsed!\n'+JSON.stringify(o,null,1)+'\n(only after the LAST chunk)';jr.style.color='#7ee2a8'}catch(e){jr.textContent='✗ JSONDecodeError: incomplete JSON\nyour code crashes here';jr.style.color='#ff8a8a'}}
+document.getElementById('j10next').onclick=()=>{if(jn<JC.length)jn++;jShow()};document.getElementById('j10reset').onclick=()=>{jn=0;jShow()};jShow();
+
+const C=[['What is streaming?','The LLM sends its answer in small chunks as soon as each is ready, instead of all at once at the end.'],['What is a chunk?','One small piece of the answer (like one dish of a hotel order).'],['Default value of stream?','stream=False: the full answer comes at once after generation.'],['Real-life streaming examples?','Netflix/YouTube video sent chunk by chunk; hotel serving dishes one by one; playing catch ball by ball.'],['Why do companies stream?','Humans judge speed by when the FIRST item arrives. Streaming gives early output, so the service feels fast.'],['Does streaming reduce total time?','No. Total time is about the same; only the waiting feeling changes.'],['When should you stream?','When the end user is a human reading the reply, e.g. a chatbot.'],['When should you NOT stream?','When code reads the output (JSON, Pydantic, resume parser). Chunks give broken, incomplete JSON.'],['Which field holds a streamed piece?','chunk.choices[0].delta.content (not message.content).'],['Why end="" and flush=True?','end="": keep pieces on the same line. flush=True: show each piece on screen immediately.'],['Interview answer: why streaming?','Only for a pleasant human experience; no other technical reason.'],['Week 2 project?','A real chatbot, plus how to deploy it.']];
+document.getElementById('e10cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e10cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:00','Intro: shortest topic'],['0:16','Why videos were late'],['2:26','What streaming is: ChatGPT'],['3:27','Netflix streaming'],['4:13','YouTube: 1 GB chunk by chunk'],['4:47','Catch example'],['5:05','stream=False (default)'],['5:15','stream=True'],['6:02','What a chunk is'],['6:10','Hotel order example'],['6:44','Why stream at all?'],['7:15','Humans rate the first item'],['7:46','Starter 10 / main 30 / dessert 5'],['9:46','Human psychology'],['10:03','ChatGPT 1000 lines example'],['11:37','Why default is False'],['12:02','Use for chatbots (human user)'],['12:13','JSON breaks with streaming'],['13:19','Rule: stream only for humans'],['13:59','Code: setup day9'],['14:21','Without streaming: wait'],['15:28','Add stream=True'],['15:50','for chunk in stream'],['16:09','delta.content'],['16:20','end="" and flush=True'],['16:44','Live: text streams'],['17:15','Same model, feels faster'],['17:51','Next: chatbot project']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e10ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=U9za_updCsw&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#ai10 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
 
