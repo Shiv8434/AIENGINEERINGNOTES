@@ -773,6 +773,39 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .tk11 input{width:20px;height:20px;accent-color:var(--acc)}
 @media (max-width:640px){.m11grid,.tk11{grid-template-columns:1fr}.st11 summary .tg{display:none}}
 
+.ap12{display:grid;grid-template-columns:1fr 1.3fr 1fr;align-items:center;gap:8px;width:100%;color:#f1f1f1;text-align:center;font-size:38px}
+.ap12 small{display:block;font-size:13px;color:#ccc;margin-top:4px}
+.ap12 .w{position:relative;height:110px;border-top:2px dashed #ffffff44;border-bottom:2px dashed #ffffff44;display:flex;align-items:flex-end;justify-content:center}
+.ap12 .w small{color:#ffd166;font-size:14px;margin-bottom:6px}
+.ap12 .pk{position:absolute;font-size:13px;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.ap12 .q{top:8px;background:#ff4f00;color:#fff;animation:ap12q 4s infinite}
+.ap12 .a{top:40px;background:#137a45;color:#fff;animation:ap12a 4s infinite}
+@keyframes ap12q{0%{left:-10%;opacity:0}10%{opacity:1}45%{left:75%;opacity:1}50%,100%{left:75%;opacity:0}}
+@keyframes ap12a{0%,50%{left:75%;opacity:0}55%{opacity:1}95%{left:-10%;opacity:1}100%{opacity:0}}
+.row12{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:12px}
+.t12{margin:6px 0 0;color:#e8e8e8;font-size:13px;white-space:pre-wrap;background:none;padding:0}
+.tree12{background:#1e1f22;color:#e8e8e8;border-radius:12px;padding:16px;font-family:"Geist Mono",monospace;font-size:13.5px;white-space:pre;line-height:1.7;overflow:auto}
+.lab12{background:#fff;border-radius:12px;padding:14px}
+.rq12{display:flex;flex-wrap:wrap;gap:8px}
+.rq12 select,.rq12 input{min-height:44px;border-radius:8px;border:2px solid #0002;padding:0 10px;font-size:15px}
+.rq12 input{flex:1;min-width:200px}
+.rq12 button,.docs12 button{min-height:44px;border-radius:99px;padding:0 16px;border:2px solid var(--acc);background:var(--acc);color:#fff;font-weight:700;cursor:pointer}
+#r12ex{margin:10px 0}#r12ex span{cursor:pointer}
+#r12res,#r12log{min-height:130px;margin:4px 0 0;white-space:pre-wrap;font-size:12.5px}
+.docs12{background:#fff;border-radius:12px;padding:14px;border:1px solid #0001;font-size:15px}
+.docs12 .dh{font-size:20px;margin-bottom:10px}
+.docs12 .ep{display:flex;align-items:center;gap:10px;border-radius:8px;padding:8px 10px;margin-bottom:8px;font-family:"Geist Mono",monospace}
+.docs12 .ep span{font-weight:700;color:#fff;border-radius:6px;padding:4px 10px;font-family:Inter,sans-serif;font-size:13px}
+.docs12 .ep small{color:#666;font-family:Inter,sans-serif}
+.docs12 .ep button{margin-left:auto;background:#fff;color:#2f6fbd;border-color:#2f6fbd;min-height:36px}
+.docs12 .get{background:#ebf3fb;border:1px solid #61affe}.docs12 .get span{background:#61affe}
+.docs12 .post{background:#e8f6f0;border:1px solid #49cc90}.docs12 .post span{background:#49cc90}
+.docs12 .db{display:grid;gap:6px;padding:6px 4px}
+.docs12 textarea{font-family:"Geist Mono",monospace;font-size:13px;border-radius:8px;border:2px solid #0002;padding:8px}
+.docs12 .db>button{justify-self:start;background:#2f6fbd;border-color:#2f6fbd}
+.docs12 pre{margin:0;white-space:pre-wrap;font-size:12.5px}
+@media (max-width:640px){.row12,.ap12{grid-template-columns:1fr}}
+
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
@@ -812,7 +845,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a><a href="#ai11" role="menuitem"><small>Ep 11</small><b>Portfolio AI Challenge</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a><a href="#ai11" role="menuitem"><small>Ep 11</small><b>Portfolio AI Challenge</b></a><a href="#ai12" role="menuitem"><small>Ep 12</small><b>Portfolio AI: Backend (FastAPI)</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -4793,7 +4826,234 @@ PROFILE:
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–11. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<div class="day" id="ai12" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 12 · Week 2 project (part 1)</span>
+   <h1>Portfolio AI: the backend</h1>
+   <p>Sir builds about <b>80%</b> of the "HireMe AI" project: the <b>backend</b>. First the big idea, <b>what an API is</b> (a waiter between your browser and Python). Then a <b>FastAPI</b> app with two routes: <code>GET /</code> (home) and <code>POST /chat</code>, which reads the resume, turns it into JSON and lets an LLM answer HR questions <b>honestly</b>. Tested from the auto-made <code>/docs</code> page. Frontend + deploy come next.</p>
+   <p class="small mute">Playlist title says "Ep 11: Personal Portfolio AI (Mini Project)"; it's the 12th video, so it's Ep 12 here. About 31 minutes (Hindi). Notes from the full transcript.</p>
+  </div>
+  <div class="board" aria-label="Animated: request travels from browser through API to Python and back">
+   <div class="ap12"><div class="n">🌐<small>browser<br>(speaks HTTP)</small></div><div class="w"><span class="pk q">❓ request</span><span class="pk a">✅ response</span><small>🤵 API = waiter</small></div><div class="n">🐍<small>Python + LLM<br>(speaks Python)</small></div></div>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 12 sections">
+ <a href="#e12-tldr">Summary</a><a href="#e12-map">Mind map</a><a href="#e12-api">API (video)</a><a href="#e12-board">Waiter board</a><a href="#e12-setup">Setup</a><a href="#e12-routes">Routes (video)</a><a href="#e12-lab">Request lab</a><a href="#e12-code">main.py</a><a href="#e12-docs">/docs demo</a><a href="#e12-bonus">Bonus</a><a href="#e12-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e12-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li>Every project has two parts: <b>frontend</b> (the website you see) and <b>backend</b> (the main code that runs). Today: backend only, so it doesn't get messy.</li>
+  <li>The <b>browser</b> only understands <b>HTTP</b> (request → response). The <b>ChatGPT logic</b> is (imagine) a Python script. They don't speak each other's language.</li>
+  <li><b>API</b> (Application Programming Interface) = a <b>middleman</b> that carries messages back and forth, like a <b>waiter</b> translating "cook it well, a bit burnt" into chef terms like "well done". FastAPI, Django, Flask are all ways to build one.</li>
+  <li><b>FastAPI</b> turns your Python file into an <b>application</b>; <b>uvicorn</b> runs it (on localhost). <code>--reload</code> restarts it whenever you save.</li>
+  <li><b>Routes</b> decide what each URL does (like youtube.com → /channel → /videos). <code>@app.get("/")</code> = home page. <code>@app.post("/chat")</code> = takes the HR question and returns the answer.</li>
+  <li><b>GET</b>: nothing sent in, same response (home page). <b>POST</b>: you send data (a question) and the answer depends on it. Opening /chat in the browser gives <b>"Method Not Allowed"</b>, because the browser sends GET.</li>
+  <li>Test it in the auto-generated <b>/docs</b> page → "Try it out". A question about a skill the resume lists gets a real answer; one that isn't there gets <i>"I don't have enough information to answer that."</i></li>
+ </ul>
+ <div class="say"><b>Sir:</b> "If an interviewer asks what an API is, don't recite the full form. Say: an API is a middleman that carries messages back and forth."</div>
+</div></section>
+
+<section class="band alt" id="e12-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm12all">Open all</button><button type="button" id="mm12none">Close all</button><button type="button" id="mm12quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm12" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 12"></svg></div>
+ <div class="mmnote" id="mm12note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e12-api"><div class="wrap">
+ <h2>Animated lesson: what an API really is</h2>
+ <div class="player" id="pl-api12"></div>
+</div></section>
+
+<section class="band alt" id="e12-board"><div class="wrap">
+ <h2>Board: the restaurant waiter = API</h2>
+ <div class="board wide">
+  <svg viewBox="0 0 760 330" class="bdraw">
+   <g class="ink"><rect x="20" y="110" width="170" height="90" rx="16"/><rect x="295" y="110" width="170" height="90" rx="16" style="stroke:#ffd166"/><rect x="570" y="110" width="170" height="90" rx="16"/>
+   <path d="M190 140 H295 M465 140 H570" /><path d="M295 175 H190 M570 175 H465" style="stroke:#7ee2a8"/></g>
+   <g class="hand" font-size="19"><text x="34" y="145">🙋 you/browser</text><text x="40" y="180" font-size="15">"a bit burnt please"</text>
+   <text x="318" y="145" fill="#ffd166">🤵 waiter = API</text><text x="318" y="180" font-size="15" fill="#ffd166">translates both ways</text>
+   <text x="590" y="145">👨‍🍳 chef / Python</text><text x="590" y="180" font-size="14">"medium rare?"</text>
+   <text x="200" y="130" font-size="14">request</text><text x="200" y="195" font-size="14" fill="#7ee2a8">response</text>
+   <text x="20" y="60" font-size="24">API = middleman who carries messages</text>
+   <text x="20" y="270" font-size="17">Browser speaks HTTP · Python speaks Python · FastAPI / Django / Flask = APIs</text></g>
+  </svg>
+ </div>
+</div></section>
+
+<section class="band" id="e12-setup"><div class="wrap">
+ <h2>Project setup (week2/hiremeai)</h2>
+ <div class="row12">
+  <div class="scr"><div class="ps"><div class="pst">terminal</div><pre class="t12">uv init hiremeai
+cd hiremeai
+uv venv --python 3.1x   # then activate it
+uv add fastapi uvicorn groq python-dotenv pydantic pypdf python-docx
+mkdir backend frontend
+cd backend
+uv run uvicorn main:app --reload</pre></div></div>
+  <div class="tree12"><b>hiremeai/</b>
+├─ <b>backend/</b>
+│   ├─ main.py
+│   ├─ my_resume.pdf
+│   └─ .env  (GROQ_API_KEY)
+└─ <b>frontend/</b>  (next video)</div>
+ </div>
+ <div class="grid" style="margin-top:14px">
+  <div class="card"><h3>fastapi</h3><p class="small">Turns the Python file into an <b>application</b> (like a website) with pages/endpoints.</p></div>
+  <div class="card"><h3>uvicorn</h3><p class="small">The server that <b>runs</b> that application on your machine (localhost). You can't just do <code>python main.py</code>.</p></div>
+  <div class="card"><h3>The rest</h3><p class="small">groq, pydantic, pypdf, docx, dotenv: the same tools as the Week 1 resume parser (Episode 6).</p></div>
+  <div class="card"><h3>Good practice</h3><p class="small">Always keep <b>backend</b> and <b>frontend</b> in separate folders. They do different jobs.</p></div>
+ </div>
+ <p class="small mute">Package list follows what Sir showed (FastAPI, uvicorn + the Week 1 parser tools); exact package names may differ slightly on your setup.</p>
+</div></section>
+
+<section class="band alt" id="e12-routes"><div class="wrap">
+ <h2>Animated lesson: routes, GET and POST</h2>
+ <div class="player" id="pl-routes12"></div>
+</div></section>
+
+<section class="band" id="e12-lab"><div class="wrap">
+ <h2>Request lab: talk to the backend</h2>
+ <p>Pick a method and a path, type a question if needed, and send. See what the FastAPI app answers and what appears in the terminal.</p>
+ <div class="lab12">
+  <div class="rq12">
+   <select id="r12m" aria-label="HTTP method"><option>GET</option><option>POST</option></select>
+   <select id="r12p" aria-label="Path"><option>/</option><option>/chat</option><option>/docs</option><option>/videos</option></select>
+   <input id="r12q" type="text" value="Does he know networking?" aria-label="Question (for POST /chat)">
+   <button type="button" id="r12go">Send ▶</button>
+  </div>
+  <div class="chips" id="r12ex"><span data-q="Does he know networking?">networking?</span><span data-q="Does he know AI?">AI?</span><span data-q="What is his current role?">current role?</span></div>
+  <div class="m11grid"><div><small>Response (what the website gets)</small><pre id="r12res"></pre></div><div><small>Terminal (uvicorn log + print)</small><pre id="r12log"></pre></div></div>
+ </div>
+ <p class="small mute">A simulated backend with a made-up example resume (skills: Python, C++, networking, Linux, SQL; no AI).</p>
+</div></section>
+
+<section class="band alt" id="e12-code"><div class="wrap">
+ <h2>Code: backend/main.py</h2>
+ <div class="codehead"><h3>main.py (as built in the video)</h3><button data-copy="c12">Copy</button></div>
+<pre id="c12">import os, json
+from pathlib import Path
+from dotenv import load_dotenv
+from fastapi import FastAPI
+from pydantic import BaseModel
+from pypdf import PdfReader
+from groq import Groq
+
+load_dotenv()
+client = Groq(api_key=os.getenv("GROQ_API_KEY"))
+model = "llama-3.3-70b-versatile"
+
+app = FastAPI()                       # Python file → application
+
+# ---- copied as-is from the Week 1 resume parser (Episode 6) ----
+class Experience(BaseModel):
+    ...                               # same fields as Episode 6
+class Resume(BaseModel):
+    ...                               # name, skills, experience, ...
+
+resume_schema = Resume.model_json_schema()
+
+def read_pdf(path):                   # PDF → plain text (LLM can't read a PDF)
+    reader = PdfReader(path)
+    return "\n".join(page.extract_text() for page in reader.pages)
+
+def parse_resume(resume_text):        # text → Resume (JSON) using the LLM
+    ...                               # same function as Episode 6
+# -----------------------------------------------------------------
+
+class ChatRequest(BaseModel):         # what the frontend will send
+    question: str
+
+def ask_candidate(question: str, resume: Resume):
+    system_prompt = f"""
+You are an AI assistant representing the candidate to HR.
+Below is everything you know about the candidate:
+
+{resume.model_dump_json(indent=2)}
+
+Rules:
+1. Answer only using this information.
+2. Never hallucinate.
+3. If the information is not available, say "I don't have enough information to answer that."
+4. Be professional.
+5. Answer as if HR is interviewing this candidate.
+"""
+    response = client.chat.completions.create(
+        model=model,
+        messages=[
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": question},
+        ],
+    )
+    return response.choices[0].message.content
+
+@app.get("/")                          # home page: nothing comes in
+def home():
+    return {"message": "HireMe AI is running"}
+
+@app.post("/chat")                     # a question comes in, an answer goes out
+def chat(request: ChatRequest):
+    resume_text = read_pdf(Path("my_resume.pdf"))
+    resume = parse_resume(resume_text)
+    answer = ask_candidate(request.question, resume)
+    return {"answer": answer}</pre>
+ <div class="cw"><div class="cwside">
+  <p><b><code>app = FastAPI()</code></b>: now your code is an application that uvicorn can run.</p>
+  <p><b>Decorator <code>@app.get("/")</code></b>: "when someone opens the home page, run <code>home()</code>". <code>/</code> = root, like in Linux.</p>
+  <p><b><code>return {...}</code></b> goes to the <b>website</b>. A <b><code>print()</code></b> only shows in the <b>terminal</b>.</p>
+  <p><b>A function runs only when called.</b> Writing <code>read_pdf</code> at the top does nothing until a route calls it.</p>
+  <p><b><code>ChatRequest</code></b>: a Pydantic class saying the request carries one <code>question</code> string.</p>
+  <p><b>System prompt rules</b> keep the AI honest (Episode 7's constraints + fallback).</p>
+  <p><b>Live bug:</b> "model is not defined". The variable was typed with a capital M; lowercase fixed it.</p>
+ </div></div>
+</div></section>
+
+<section class="band" id="e12-docs"><div class="wrap">
+ <h2>Testing with /docs (auto-generated)</h2>
+ <div class="docs12" id="docs12">
+  <div class="dh"><b>FastAPI</b> <small>0.1.0 · /docs</small></div>
+  <div class="ep get"><span>GET</span> / <small>Home</small></div>
+  <div class="ep post"><span>POST</span> /chat <small>Chat</small><button type="button" id="d12try">Try it out</button></div>
+  <div class="db" id="d12body" hidden>
+   <small>Request body</small>
+   <textarea id="d12q" rows="3" aria-label="Request body">{
+  "question": "Does he know AI?"
+}</textarea>
+   <button type="button" id="d12exec">Execute</button>
+   <small>Response body</small><pre id="d12res">–</pre>
+  </div>
+ </div>
+ <div class="say"><b>Sir:</b> "This is why FastAPI is used: the docs page is auto-generated. With a frontend you type in a box instead of 'Try it out', but the same request reaches the same <code>/chat</code> endpoint. Everything after that is exactly the same."</div>
+</div></section>
+
+<section class="band alt" id="e12-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">Not covered in the video; useful improvements for your own version.</p>
+ <div class="grid">
+  <div class="card"><h3>Parse once, not per question</h3><p class="small">Sir's <code>/chat</code> reads and parses the PDF on every request (2 LLM calls per question). Parse once at startup (or save <code>resume.json</code>) and reuse it: faster and fewer tokens.</p></div>
+  <div class="card"><h3>Memory (from Ep 11)</h3><p class="small">To support follow-ups, let <code>ChatRequest</code> carry a <code>history</code> list and add it to <code>messages</code>.</p></div>
+  <div class="card"><h3>CORS</h3><p class="small">When a separate frontend (another port/domain) calls this API, you'll usually need FastAPI's <code>CORSMiddleware</code>.</p></div>
+  <div class="card"><h3>Other methods</h3><p class="small">Besides GET and POST there are PUT/PATCH (update) and DELETE. Status codes: 200 OK, 404 Not Found, 405 Method Not Allowed, 500 server error.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="e12-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="e12cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="e12ts"></ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–12. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -4857,7 +5117,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10','ai11'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10','ai11','ai12'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -6412,6 +6672,66 @@ const T=[['0:01','Two weeks done: mini project'],['0:13','Why try it yourself fi
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
 document.getElementById('e11ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=8eACtzJnAoU&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai11 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+makeMindMap('mm12','Episode 12 · Portfolio AI backend',[
+ ['Two parts','#7cc4ea','L',[['Frontend','The website you see (ChatGPT page).'],['Backend','The main code that runs (Python + LLM).'],['Today','Backend only (~80%).'],['Folders','Keep backend/ and frontend/ separate.']]],
+ ['API','#ffd166','L',[['Problem','Browser speaks HTTP, script speaks Python.'],['Waiter','Translates your words into chef terms.'],['Definition','A middleman carrying messages both ways.'],['Examples','FastAPI, Django, Flask.']]],
+ ['FastAPI + uvicorn','#ff8a5c','L',[['app = FastAPI()','Python file → application.'],['uvicorn','Runs the app on localhost.'],['--reload','Restarts on every save.'],['Not python main.py','Use uv run uvicorn main:app.']]],
+ ['Routes','#7ee2a8','R',[['Like YouTube URLs','youtube.com → /channel → /videos.'],['@app.get("/")','Home page.'],['@app.post("/chat")','Question in, answer out.'],['Decorator','Tells the app which function runs for which URL.']]],
+ ['GET vs POST','#f28bb4','R',[['GET','Nothing sent; same response.'],['POST','You send data; reply depends on it.'],['405','Opening /chat in a browser = GET → Method Not Allowed.']]],
+ ['Chat logic','#c9a7ff','R',[['read_pdf','PDF → text.'],['parse_resume','Text → Resume JSON (Ep 6, copied).'],['ChatRequest','question: str.'],['ask_candidate','System prompt with resume + 5 rules.'],['print vs return','print → terminal, return → website.']]],
+ ['Testing','#ff4f00','R',[['/docs','Auto-generated page.'],['Try it out','Type the question JSON, Execute.'],['Skill in resume','Real answer.'],['Skill missing','"I don\'t have enough information…"']]]]);
+
+MK('pl-api12',[
+ {t:'Frontend and backend',c:'ChatGPT\'s website is its frontend. What happens behind it is the backend. Today we build our backend.',v:bw(`<div class="row2"><div class="box">🖥 frontend<br><small>what you see</small></div><div class="box hl">⚙ backend<br><small>main code</small></div></div>`)},
+ {t:'ChatGPT runs in a browser',c:'It\'s a website in Chrome. Its main logic is (imagine) a Python script, like our hello_llm.py, that talks to the model.',v:bw(`<div class="row2"><div class="box">🌐 Chrome</div><span>?</span><div class="box">🐍 chatgpt.py</div></div>`)},
+ {t:'The browser speaks only HTTP',c:'https://… is a protocol. The browser can only send a request ("who is X?") and show a response. It doesn\'t understand Python, C, C++ or Java.',v:bw(`<div class="row2"><div class="box">🌐 HTTP: request → response</div></div>`)},
+ {t:'Python speaks only Python',c:'A Python script runs Python syntax; it doesn\'t understand HTTP. So how does your typed question reach the script, and the answer come back?',v:bw(`<div class="row2"><div class="box">🌐 HTTP</div><span>✗</span><div class="box">🐍 Python</div></div>`)},
+ {t:'The steak problem',c:'At a restaurant the chef asks: well done, medium rare, rare? You only know "cook it well, a bit burnt". You and the chef don\'t share a language.',v:bw(`<div class="chat2"><div class="m u">A bit burnt please?</div><div class="m a bad">👨‍🍳 Medium rare or well done?</div></div>`)},
+ {t:'The waiter translates',c:'The waiter understands both: your everyday words and the chef\'s technical terms. He carries the order in and the food out.',v:bw(`<div class="row2"><div class="box">🙋 you</div><span>⇄</span><div class="box hl">🤵 waiter</div><span>⇄</span><div class="box">👨‍🍳 chef</div></div>`)},
+ {t:'That waiter is the API',c:'The website makes an HTTP request → the API turns it into a Python call → the script runs → the API returns the answer → the browser shows it.',v:bw(`<div class="row2"><div class="box">🌐</div><span>→</span><div class="box hl">API</div><span>→</span><div class="box">🐍</div><span>→ API → 🌐</span></div>`)},
+ {t:'All those frameworks',c:'FastAPI, Django, Flask… are all APIs: ways to let the browser and Python code talk. FastAPI is the most widely used and easy.',v:bw(`<div class="chips"><span>FastAPI</span><span>Django</span><span>Flask</span><span>(Java has its own)</span></div>`)}],5200);
+
+MK('pl-routes12',[
+ {t:'Websites have many pages',c:'youtube.com is the home page. Click a channel → youtube.com/@channel. Click Videos → …/videos. Each URL shows different content.',v:bw(`<div class="chips"><span>/</span><span>/@channel</span><span>/@channel/videos</span><span>/@channel/playlists</span></div>`)},
+ {t:'Someone must decide each page',c:'Which content appears on which URL? In FastAPI, a decorator like @app.get("/") decides it.',v:bw(`<div class="big">@app.get("/") → def home(): …</div>`)},
+ {t:'/ is the home page',c:'Like the root directory in Linux. home() returns a JSON message: "HireMe AI is running".',v:bw(`<div class="ps"><div class="pst">localhost:8000/</div>{"message": "HireMe AI is running"}</div>`)},
+ {t:'--reload',c:'Change the message, press Ctrl+S, refresh: the new text shows. No need to restart the server each time.',v:bw(`<div class="row2"><div class="box">✏ edit</div><span>→</span><div class="box">💾 save</div><span>→</span><div class="box hl">♻ auto reload</div></div>`)},
+ {t:'A new page for chatting',c:'Like chatgpt.com (home) vs a new chat page. We add /chat, where HR\'s question gets answered.',v:bw(`<div class="row2"><div class="box">GET /</div><div class="box hl">POST /chat</div></div>`)},
+ {t:'GET vs POST',c:'GET: nothing comes in, response is fixed (YouTube\'s home page doesn\'t change for your question). POST: a request with data (the question) comes in; the answer depends on it.',v:bw(`<div class="row2"><div class="box">GET 📄 same page</div><div class="box hl">POST ✉ question → answer</div></div>`)},
+ {t:'"Method Not Allowed"',c:'Opening /chat in the browser address bar sends a GET, but /chat only accepts POST. So test it from /docs instead.',v:bw(`<div class="chat2"><div class="m a bad">{"detail": "Method Not Allowed"}</div></div>`)}],5200);
+
+/* request lab */
+const R={'Does he know networking?':'Yes, networking is listed among his skills, along with Linux and SQL.','Does he know AI?':"I don't have enough information to answer that.",'What is his current role?':'He currently works as a Software Engineer, building backend services.'};
+const ans=q=>R[q]||(/python|c\+\+|linux|sql|network/i.test(q)?'Yes, that skill appears in his resume.':/ai|machine learning|ml\b|iot|aws/i.test(q)?"I don't have enough information to answer that.":'Based on his resume, he is a software engineer with Python, C++, networking, Linux and SQL skills.');
+const rm=document.getElementById('r12m'),rp=document.getElementById('r12p'),rq=document.getElementById('r12q'),rr=document.getElementById('r12res'),rl=document.getElementById('r12log');
+document.querySelectorAll('#r12ex span').forEach(s=>s.onclick=()=>{rq.value=s.dataset.q;rm.value='POST';rp.value='/chat'});
+document.getElementById('r12go').onclick=()=>{const m=rm.value,p=rp.value,q=rq.value.trim();let code,res,log='';
+ if(p==='/'){if(m==='GET'){code='200 OK';res='{"message": "HireMe AI is running"}'}else{code='405 Method Not Allowed';res='{"detail": "Method Not Allowed"}'}}
+ else if(p==='/chat'){if(m==='GET'){code='405 Method Not Allowed';res='{"detail": "Method Not Allowed"}\n\n← /chat only accepts POST'}else if(!q){code='422 Unprocessable Entity';res='{"detail": "question: Field required"}'}else{code='200 OK';log='(read_pdf → parse_resume → ask_candidate)\n';res=JSON.stringify({answer:ans(q)},null,1)}}
+ else if(p==='/docs'){code=m==='GET'?'200 OK':'405 Method Not Allowed';res=m==='GET'?'(the Swagger UI page opens; see the /docs demo below)':'{"detail": "Method Not Allowed"}'}
+ else{code='404 Not Found';res='{"detail": "Not Found"}\n\n← no route was written for this path'}
+ rr.textContent=res;rl.textContent=log+`INFO:  127.0.0.1 - "${m} ${p} HTTP/1.1" ${code}`};
+
+/* docs demo */
+document.getElementById('d12try').onclick=()=>{const b=document.getElementById('d12body');b.hidden=!b.hidden};
+document.getElementById('d12exec').onclick=()=>{const out=document.getElementById('d12res');out.textContent='Loading…';
+ setTimeout(()=>{try{const j=JSON.parse(document.getElementById('d12q').value);if(typeof j.question!=='string')throw 0;out.textContent='Code 200\n'+JSON.stringify({answer:ans(j.question)},null,2)}catch(e){out.textContent='Code 422\n{"detail": "Invalid body: send {\\"question\\": \\"...\\"}"}'}},900)};
+
+const C=[['What is an API (interview answer)?','A middleman that carries messages back and forth, e.g. between the browser (HTTP) and Python code.'],['Why do we need an API?','The browser only understands HTTP requests/responses; the backend logic is in Python. They need a translator.'],['Restaurant analogy?','You = browser, chef = Python, waiter = API translating both ways.'],['What does FastAPI do?','Turns a Python file into an application with URLs (endpoints).'],['What does uvicorn do?','Runs the FastAPI application (on localhost); you can\'t run it with python main.py.'],['What does --reload do?','Restarts the app automatically whenever you save the code.'],['What is a route/decorator?','@app.get("/") etc.: tells the app which function runs for which URL.'],['GET vs POST?','GET: nothing sent, fixed response. POST: data (a question) is sent and the response depends on it.'],['Why "Method Not Allowed" on /chat?','The browser address bar sends GET, but /chat only accepts POST.'],['print vs return in a route?','print shows in the terminal; return is what the website/client receives.'],['What is /docs?','FastAPI\'s auto-generated page to see and test endpoints ("Try it out").'],['How does the AI stay honest?','System prompt rules: answer only from the resume, never hallucinate, otherwise say "I don\'t have enough information".']];
+document.getElementById('e12cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e12cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:02','Intro: build ~80% today'],['0:22','Goal recap: portfolio AI'],['1:11','Frontend vs backend'],['2:00','Where ChatGPT runs'],['2:36','Browser speaks HTTP only'],['3:29','Python speaks Python only'],['3:59','Steak + waiter analogy'],['5:31','That waiter = API'],['6:19','FastAPI, Django, Flask'],['7:22','Interview: what is an API'],['7:38','Setup: uv init hiremeai'],['8:14','uv add fastapi, uvicorn…'],['9:49','Separate backend/frontend folders'],['10:41','main.py: app = FastAPI()'],['11:17','URLs like YouTube pages'],['12:48','Decorators: @app.get("/")'],['14:22','Run: uvicorn main:app --reload'],['15:01','localhost home page'],['15:38','--reload explained'],['16:38','Add read_pdf'],['19:02','print → terminal, return → website'],['19:27','Add Groq + parse_resume'],['22:23','Bug: model is not defined'],['22:42','Resume → JSON works'],['23:17','Need a chat page'],['24:31','ChatRequest class'],['24:54','ask_candidate + system prompt'],['25:56','@app.post("/chat")'],['26:04','GET vs POST'],['28:09','Method Not Allowed'],['28:31','/docs: Try it out'],['29:04','Answer: networking ✓'],['29:42','Answer: not enough information'],['29:54','Same flow with a frontend'],['31:05','Next: frontend + deploy']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e12ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=l-WFxXyM66s&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#ai12 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
 
