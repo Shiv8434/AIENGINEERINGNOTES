@@ -750,6 +750,29 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 .j10grid pre{min-height:120px;margin:4px 0 0;white-space:pre-wrap}
 @media (max-width:640px){.j10grid,.s10stats{grid-template-columns:1fr}}
 
+.hr11{display:flex;flex-direction:column;gap:8px;width:100%;font-size:15px}
+.hr11 .m{padding:8px 12px;border-radius:14px;max-width:85%;opacity:0;animation:hr11 10s infinite backwards}
+.hr11 .m.u{align-self:flex-end;background:#ff4f00;color:#fff}
+.hr11 .m.a{align-self:flex-start;background:#ffffff1f;color:#f1f1f1}
+.hr11 .m:nth-child(2){animation-delay:1.2s}.hr11 .m:nth-child(3){animation-delay:2.6s}.hr11 .m:nth-child(4){animation-delay:3.8s}
+@keyframes hr11{0%{opacity:0;transform:translateY(6px)}6%,86%{opacity:1;transform:none}100%{opacity:0}}
+.st11{display:grid;gap:8px}
+.st11 details{background:#fff;border-radius:12px;padding:0 14px;border:2px solid #0001}
+.st11 summary{min-height:48px;display:flex;align-items:center;gap:10px;cursor:pointer;font-weight:700;list-style:none}
+.st11 summary::-webkit-details-marker{display:none}
+.st11 summary b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--acc);color:#fff;flex:none}
+.st11 summary .tg{margin-left:auto;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.st11 .tg.k{background:#e5f6ec;color:#137a45}.st11 .tg.h{background:#fff1e0;color:#9a4a00}
+.st11 details p{margin:0 0 12px 40px;font-size:14.5px}
+#m11mode button.on{background:var(--acc);color:#fff}
+.m11grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:10px}
+.m11grid .chat2{background:#fff;border-radius:12px;padding:12px;min-height:200px}
+.m11grid pre{min-height:200px;margin:4px 0 0;white-space:pre-wrap;font-size:12px}
+.tk11{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.tk11 label{display:flex;gap:10px;align-items:center;background:#fff;border-radius:12px;padding:10px 14px;min-height:48px;cursor:pointer;font-size:14.5px}
+.tk11 input{width:20px;height:20px;accent-color:var(--acc)}
+@media (max-width:640px){.m11grid,.tk11{grid-template-columns:1fr}.st11 summary .tg{display:none}}
+
 @media (prefers-reduced-motion:reduce){.scene.s2{display:none}}
 .stat b{display:block;font-size:clamp(30px,4vw,40px);line-height:1.1;font-variant-numeric:tabular-nums}
 .stat span{font-size:14px;color:var(--mute)}
@@ -789,7 +812,7 @@ table.vmat td:first-child,table.vmat th:first-child{text-align:start;color:#7cc4
 </style>
 </head>
 <body>
-<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a></div></div><span class="curday" id="curday"></span></div>
+<div class="daybar" aria-label="Choose a course and lecture"><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">NLP ▾</button><div class="ddlist" role="menu" hidden><a href="#day1" role="menuitem"><small>Day 1</small><b>Intro to NLP</b></a><a href="#day2" role="menuitem"><small>Day 2</small><b>NLP Pipeline</b></a><a href="#day3" role="menuitem"><small>Day 3</small><b>Text Preprocessing</b></a><a href="#day4" role="menuitem"><small>Day 4</small><b>Text Representation</b></a><a href="#day5" role="menuitem"><small>Day 5</small><b>Word2Vec</b></a><a href="#day6" role="menuitem"><small>Day 6</small><b>Text Classification</b></a><a href="#day7" role="menuitem"><small>Day 7</small><b>POS Tagging</b></a><a href="#day8" role="menuitem"><small>Day 8</small><b>Duplicate Questions</b></a></div></div><div class="nlpdd"><button type="button" class="nlpbtn" aria-haspopup="true" aria-expanded="false">AI Engineer ▾</button><div class="ddlist" role="menu" hidden><a href="#ai1" role="menuitem"><small>Ep 1</small><b>Intro + Setup</b></a><a href="#ai2" role="menuitem"><small>Ep 2</small><b>First LLM Call</b></a><a href="#ai3" role="menuitem"><small>Ep 3</small><b>System Role + Temperature</b></a><a href="#ai4" role="menuitem"><small>Ep 4</small><b>Tokens Explained</b></a><a href="#ai5" role="menuitem"><small>Ep 5</small><b>Pydantic + JSON</b></a><a href="#ai6" role="menuitem"><small>Ep 6</small><b>Mini Project: Resume Evaluator</b></a><a href="#ai7" role="menuitem"><small>Ep 7</small><b>Prompt Engineering</b></a><a href="#ai8" role="menuitem"><small>Ep 8</small><b>ReAct: First AI Agent</b></a><a href="#ai9" role="menuitem"><small>Ep 9</small><b>Prompt Chaining</b></a><a href="#ai10" role="menuitem"><small>Ep 10</small><b>Streaming</b></a><a href="#ai11" role="menuitem"><small>Ep 11</small><b>Portfolio AI Challenge</b></a></div></div><span class="curday" id="curday"></span></div>
 <div class="day" id="day1" hidden>
 <header class="band">
  <div class="wrap hero">
@@ -4646,7 +4669,131 @@ for chunk in stream:                            # one chunk = one small piece
 </div></section>
 </div>
 
-<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–10. Code is a short revision version, not Sir's exact notebook.</div></footer>
+<div class="day" id="ai11" hidden>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <span class="tag">AI Engineer · Episode 11 · End of Week 2</span>
+   <h1>Your Challenge: a Portfolio AI</h1>
+   <p>Two weeks are done. Instead of sending a resume PDF, build <b>your own ChatGPT-like page that knows your professional life</b>. An HR person opens your link, asks "explain his projects" or uploads a JD, and your AI answers <b>honestly</b>. Sir wants you to <b>try it yourself first</b>; he'll build it in the next video.</p>
+   <p class="small mute">Video about 10 minutes (Hindi). A project brief, no new theory. Notes made from the full transcript.</p>
+  </div>
+  <div class="board" aria-label="Animated: HR chatting with your portfolio AI">
+   <div class="hr11">
+    <div class="m u">Tell me about his projects</div>
+    <div class="m a">He built 3: a resume evaluator, a ReAct agent and…</div>
+    <div class="m u">Which was the most complex?</div>
+    <div class="m a">The ReAct agent, because…</div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="links" aria-label="Episode 11 sections">
+ <a href="#e11-tldr">Summary</a><a href="#e11-map">Mind map</a><a href="#e11-idea">Idea (video)</a><a href="#e11-steps">10 steps</a><a href="#e11-arch">How it connects (video)</a><a href="#e11-mem">Memory lab</a><a href="#e11-track">My progress</a><a href="#e11-bonus">Bonus</a><a href="#e11-revise">Revision cards</a>
+</nav>
+
+<section class="band" id="e11-tldr"><div class="wrap">
+ <h2>The episode in one minute</h2>
+ <ul class="tldr">
+  <li><b>Resume</b> PDFs often go unopened. A <b>portfolio website</b> is better: people open links out of curiosity.</li>
+  <li><b>One step further:</b> a <b>portfolio AI</b>, a chat page like chatgpt.com that knows your skills, projects, CGPA, achievements and experience.</li>
+  <li>HR can ask questions, or <b>upload a job description</b> and ask "is he a match?". The AI must answer <b>honestly</b>, never invent things.</li>
+  <li>Steps: profile → LLM (free Groq is enough) → detailed system prompt → FastAPI backend → simple chat frontend → connect (fetch/streaming) → memory → JD matching → deploy (Render/Railway + Vercel) → push to Git.</li>
+  <li>You already know <b>~70%</b> (prompts, JSON profile, resume parsing, system prompt, chat history). For backend/frontend/deploy, ask ChatGPT or Claude for help; those are tech details, not concepts.</li>
+  <li>Done? Post on LinkedIn and tag Sir (he'll repost and rate it), or share your frontend link in the comments.</li>
+ </ul>
+ <div class="say"><b>Sir:</b> "If I build it and you copy-paste it, nothing much will happen. Try it first, write the requirements in your copy, and see tomorrow how much % you could do."</div>
+</div></section>
+
+<section class="band alt" id="e11-map"><div class="wrap">
+ <h2>Mind map for fast revision</h2>
+ <p>Tap a branch to open it, tap a small node for its note. <b>Quiz mode</b> hides the points.</p>
+ <div class="mmbar"><button type="button" id="mm11all">Open all</button><button type="button" id="mm11none">Close all</button><button type="button" id="mm11quiz" aria-pressed="false">Quiz mode: off</button></div>
+ <div class="mmwrap"><svg id="mm11" viewBox="0 0 1200 760" role="img" aria-label="Mind map of Episode 11"></svg></div>
+ <div class="mmnote" id="mm11note" aria-live="polite">Tap any node.</div>
+</div></section>
+
+<section class="band" id="e11-idea"><div class="wrap">
+ <h2>Animated lesson: resume → portfolio → portfolio AI</h2>
+ <div class="player" id="pl-idea11"></div>
+</div></section>
+
+<section class="band alt" id="e11-steps"><div class="wrap">
+ <h2>The 10 steps of the challenge</h2>
+ <p>Tap a step to see what to do. Tags show what you <b>already learned</b> and what you can <b>ask ChatGPT/Claude</b> for.</p>
+ <div class="st11" id="st11"></div>
+</div></section>
+
+<section class="band" id="e11-arch"><div class="wrap">
+ <h2>Animated lesson: how frontend and backend talk</h2>
+ <div class="player" id="pl-arch11"></div>
+</div></section>
+
+<section class="band alt" id="e11-mem"><div class="wrap">
+ <h2>Memory lab: why chat history matters</h2>
+ <p>HR asks two questions. Turn memory on and off to see why every old message must be sent again each time.</p>
+ <div class="e5mode" id="m11mode"><button type="button" data-m="0" class="on">Memory OFF</button><button type="button" data-m="1">Memory ON</button><button type="button" id="m11ask">Ask next question ▶</button><button type="button" id="m11reset">Reset</button></div>
+ <div class="m11grid">
+  <div class="chat2" id="m11chat" aria-live="polite"></div>
+  <div><small>messages list sent to the LLM</small><pre id="m11msgs"></pre></div>
+ </div>
+ <p class="small mute">The profile and answers are a made-up example student.</p>
+</div></section>
+
+<section class="band" id="e11-track"><div class="wrap">
+ <h2>My progress on the challenge</h2>
+ <p>Tick what you've finished. Saved in this browser only.</p>
+ <div class="tk11" id="tk11"></div>
+ <div class="costsum"><span id="tk11txt">0 of 10 done</span><div class="bar2"><i id="tk11bar" style="width:0%"></i></div></div>
+</div></section>
+
+<section class="band alt" id="e11-bonus"><div class="wrap">
+ <h2>Bonus (beyond the lecture)</h2>
+ <p class="small mute">Sir only listed the requirements. These starters are extra help for steps 1 and 3; they were not shown in the video.</p>
+ <div class="codehead"><h3>profile.json (shape idea)</h3><button data-copy="c11p">Copy</button></div>
+<pre id="c11p">{
+  "name": "Your Name",
+  "education": {"degree": "BS ...", "college": "...", "cgpa": 8.1},
+  "skills": ["Python", "Groq API", "Pydantic", "Prompt engineering"],
+  "projects": [
+    {"title": "Resume Evaluator", "stack": ["Python", "Groq"], "what": "...", "hardest_part": "..."}
+  ],
+  "experience": [],
+  "achievements": ["..."],
+  "links": {"github": "https://github.com/...", "linkedin": "..."}
+}</pre>
+ <div class="codehead"><h3>System prompt starter (using Episode 7's six parts)</h3><button data-copy="c11s">Copy</button></div>
+<pre id="c11s">ROLE: You are the portfolio assistant of {name}. You talk to recruiters and HR.
+TASK: Answer questions about {name}'s education, skills, projects and experience,
+      using ONLY the profile below.
+CONSTRAINTS: Never invent skills, projects, numbers or experience.
+             Be honest about missing skills. Keep answers short and professional.
+             Don't share personal/family details.
+OUTPUT FORMAT: Short paragraphs or bullet points.
+EXAMPLE: Q: "Has he worked on IoT?" A: "No, his profile doesn't show IoT work.
+         His closest experience is ..."
+FALLBACK: If the profile doesn't answer it, say: "I don't have that information.
+          You can contact {name} at {email}."
+PROFILE:
+{profile_json}</pre>
+ <div class="grid" style="margin-top:14px">
+  <div class="card"><h3>FastAPI shape</h3><p class="small">One endpoint like <code>POST /chat</code> that receives the messages list and returns (or streams) the reply. A second one like <code>POST /match</code> for the uploaded JD.</p></div>
+  <div class="card"><h3>Keep keys secret</h3><p class="small">The Groq API key lives only on the backend (an environment variable on Render/Railway), never in frontend JavaScript.</p></div>
+  <div class="card"><h3>Limit history</h3><p class="small">Long chats = many tokens (Episode 4). Keep the last ~10 messages plus the system prompt.</p></div>
+ </div>
+</div></section>
+
+<section class="band" id="e11-revise"><div class="wrap">
+ <h2>Quick revision cards</h2>
+ <p>Tap a card to flip it.</p>
+ <div class="grid" id="e11cards"></div>
+ <h3 style="margin-top:28px">Jump to a part of the video</h3>
+ <ul class="ts small" id="e11ts"></ul>
+</div></section>
+</div>
+
+<footer class="band"><div class="wrap">Notes based on NLP Lecture 1 (Introduction), Lecture 2 (NLP Pipeline), Lecture 3 (Text Preprocessing), Lecture 4 (Text Representation), Lecture 5 (Word2Vec), Lecture 6 (Text Classification) Lecture 7 (POS Tagging) and Lecture 8 (Duplicate Question Pairs project) on YouTube, plus AI Engineer course Episodes 1–11. Code is a short revision version, not Sir's exact notebook.</div></footer>
 
 <script>
 {
@@ -4710,7 +4857,7 @@ document.querySelectorAll('#day6 [data-copy]').forEach(b=>b.onclick=async()=>{tr
 <script>
 {
 /* day routing */
-const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10'];
+const days=['day1','day2','day3','day4','day5','day6','day7','day8','ai1','ai2','ai3','ai4','ai5','ai6','ai7','ai8','ai9','ai10','ai11'];
 const bar=document.querySelectorAll('.daybar a');
 const DDS=[...document.querySelectorAll('.nlpdd')];const setDD=(d,o)=>{d.querySelector('.ddlist').hidden=!o;d.querySelector('.nlpbtn').setAttribute('aria-expanded',o)};DDS.forEach(d=>d.querySelector('.nlpbtn').onclick=e=>{e.stopPropagation();const o=d.querySelector('.ddlist').hidden;DDS.forEach(x=>setDD(x,false));setDD(d,o)});document.addEventListener('click',e=>{if(!e.target.closest('.nlpdd'))DDS.forEach(x=>setDD(x,false))});document.addEventListener('keydown',e=>{if(e.key==='Escape')DDS.forEach(x=>setDD(x,false))});bar.forEach(a=>a.addEventListener('click',()=>DDS.forEach(x=>setDD(x,false))));
 const showDay=d=>{days.forEach(x=>{document.getElementById(x).hidden=x!==d});const ca=[...bar].find(a=>a.getAttribute('href')==='#'+d);if(ca)document.getElementById('curday').textContent=(d.startsWith('ai')?'AI Engineer · ':'NLP · ')+ca.querySelector('small').textContent+' · '+ca.querySelector('b').textContent;DDS.forEach(x=>x.querySelector('.nlpbtn').classList.toggle('act',x.contains(ca)));bar.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+d?'page':'false'));try{localStorage.setItem('nlpday',d)}catch(e){}};
@@ -6192,6 +6339,79 @@ const T=[['0:00','Intro: shortest topic'],['0:16','Why videos were late'],['2:26
 const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
 document.getElementById('e10ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=U9za_updCsw&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
 document.querySelectorAll('#ai10 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
+}
+</script>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MK=(id,st,d)=>{makePlayer(id,st,d);document.getElementById(id)?.classList.add('boardp')};
+const bw=x=>`<div class="bw">${x}</div>`;
+makeMindMap('mm11','Episode 11 · Portfolio AI challenge',[
+ ['Why','#7cc4ea','L',[['Resume PDF','Most people never open it.'],['Portfolio site','People open links out of curiosity.'],['Portfolio AI','A chat page that knows your career.'],['Unique','Even a simple one shows real effort.']]],
+ ['What HR does','#ff8a5c','L',[['Ask','"Explain his projects", "CGPA?"'],['Upload JD','"Is he a match for this role?"'],['Follow-up','"Which was the most complex?"']]],
+ ['You know (70%)','#7ee2a8','L',[['Profile','Resume parsing → JSON profile.'],['System prompt','Role, task, constraints, format, fallback.'],['History','User + assistant messages fed back.'],['JD match','Week 1 resume project.']]],
+ ['Build steps','#f28bb4','R',[['1 Profile','Resume + extra details.'],['2 LLM','Free Groq is enough (low traffic).'],['3 System prompt','Detailed. Always honest.'],['4 Backend','FastAPI (Python).'],['5 Frontend','Chat window, input, send, auto-scroll, history.']]],
+ ['Connect','#ffd166','R',[['Frontend ⇄ backend','Letters between two people.'],['fetch / streaming','Question goes, answer comes back.'],['Memory','Send all old messages each time.'],['JD upload','PDF/Word → match % + gaps.']]],
+ ['Deploy','#c9a7ff','R',[['Backend','Render or Railway.'],['Frontend','Vercel (free).'],['Git','Push everything.'],['Extras','Dark mode, mobile, loading states.']]],
+ ['Share','#ff4f00','R',[['LinkedIn','Tag Sir; he\'ll repost and rate.'],['Comments','Drop your frontend link.'],['Next video','Sir builds it fully.']]]]);
+
+MK('pl-idea11',[
+ {t:'How students ask for referrals',c:'Most send a resume as PDF or Word to HR. Everyone does it, and many resumes are never even opened.',v:bw(`<div class="row2"><div class="box">📄 resume.pdf</div><span>→</span><div class="box">📥 HR inbox (unopened)</div></div>`)},
+ {t:'Better: a portfolio website',c:'A link that opens a website with your projects, CGPA and more. People click links out of curiosity.',v:bw(`<div class="row2"><div class="box">🔗 link</div><span>→</span><div class="box hl">🌐 your portfolio site</div></div>`)},
+ {t:'One step further: a portfolio AI',c:'Send a link to YOUR AI. It opens a ChatGPT-like page that knows your technical and professional life (not your family details).',v:bw(`<div class="chat2"><div class="m sys">👋 Hi! Ask me anything about this candidate.</div></div>`)},
+ {t:'HR just asks',c:'No searching through a site: "Tell me about his projects", "What is his CGPA?"',v:bw(`<div class="chat2"><div class="m u">What is his CGPA?</div><div class="m a">8.1 in BS …</div></div>`)},
+ {t:'Upload a job description',c:'HR uploads a JD file and asks "is he a match for this role?" Your AI answers honestly, gaps included.',v:bw(`<div class="row2"><div class="box">📎 JD.pdf</div><span>→</span><div class="box hl">🤖 72% match · missing: AWS</div></div>`)},
+ {t:'Why it works',c:'Sir hasn\'t heard of any student doing this. Even if the HR has no opening, they will open it. "The very fact that you have taken this effort" helps a lot.',v:bw(`<div class="big">✨ unique + practical</div>`)}],5200);
+
+MK('pl-arch11',[
+ {t:'Your .py file = backend',c:'The hello_llm.py style script (profile + system prompt + LLM call) is your backend. FastAPI turns it into an API on a server.',v:bw(`<div class="row2"><div class="box hl">🐍 FastAPI backend<br><small>profile + prompt + Groq</small></div></div>`)},
+ {t:'The website = frontend',c:'A simple ChatGPT-like page: chat window, input box, send button, auto-scroll, conversation history.',v:bw(`<div class="row2"><div class="box">💬 chat window</div><div class="box">⌨ input</div><div class="box">➤ send</div></div>`)},
+ {t:'Two people exchanging letters',c:'The frontend sends a letter (the question) to the backend. The backend replies with a letter (the answer). The frontend shows it.',v:bw(`<div class="row2"><div class="box">🧑 frontend</div><span>✉ →<br>← ✉</span><div class="box">🧑 backend</div></div>`)},
+ {t:'That\'s how ChatGPT works too',c:'You type on the website → it goes to a backend server → their ".py" runs the model → the answer comes back to the page. Done with fetch / streaming.',v:bw(`<div class="row2"><div class="box">🌐 page</div><span>→</span><div class="box">🖥 server</div><span>→</span><div class="box hl">🤖 LLM</div><span>→ 🌐</span></div>`)},
+ {t:'Deploy both',c:'Backend on Render or Railway, frontend on Vercel. Free for light use (one HR a day, not 1000).',v:bw(`<div class="row2"><div class="box">🖥 Render / Railway</div><span>⇄</span><div class="box hl">▲ Vercel</div></div>`)}],5200);
+
+const S=[['Make your candidate profile','Upload your resume (you know resume parsing). Add everything else in a text/PDF/Word file: skills, achievements, college journey, professional experience. More detail = better answers. Keep it as JSON or just give it to the AI; your choice.','k','learned'],
+['Choose the LLM','Keep using free Groq. Traffic will be tiny (maybe one HR a day or a week).','k','learned'],
+['Write a detailed system prompt','Role, output format, constraints, fallback (Episode 7). Most important: be honest. If someone asks "has he worked on IoT?" it must not say yes when you haven\'t.','k','learned'],
+['Build a backend API','Turn your .py script into a FastAPI backend (Python), with streamed responses. Ask ChatGPT/Claude to help; it\'s a one-time tech skill, not a concept.','h','ask AI'],
+['Build a frontend','A basic ChatGPT-like page (e.g. JavaScript): chat window, input box, send button, auto-scroll, conversation history. No need for a fancy design yet.','h','ask AI'],
+['Connect frontend and backend','Using fetch API / streaming: the question goes to the backend, the answer comes back and is shown.','h','ask AI'],
+['Add memory','Send every HR message and every assistant reply again each time (user + assistant roles), so "which of these was most complex?" makes sense.','k','learned'],
+['JD matching','HR uploads a PDF/Word JD; the backend matches it with your profile (like the Week 1 project): match %, what matches, what doesn\'t.','k','learned'],
+['Deploy','Backend on Render or Railway, frontend on Vercel (free for light use). Then push everything to Git.','h','ask AI'],
+['Enhance (if time)','Dark mode, mobile layout, loading states, your own design changes.','h','optional']];
+document.getElementById('st11').innerHTML=S.map((s,i)=>`<details><summary><b>${i+1}</b>${esc(s[0])}<span class="tg ${s[2]}">${esc(s[3])}</span></summary><p>${esc(s[1])}</p></details>`).join('');
+
+/* memory lab */
+const Q=[['Explain his 3 projects.','1) Resume Evaluator: scores a resume against a JD. 2) ReAct shopping agent: uses tools in a loop. 3) Prompt-chain resume screener: 4 small LLM steps.'],['Which of these was the most complex?','']];
+let mem=0,qi=0,hist=[];const ch=document.getElementById('m11chat'),mp=document.getElementById('m11msgs');
+function mRender(){ch.innerHTML=hist.map(m=>`<div class="m ${m.role==='user'?'u':m.bad?'a bad':'a'}">${esc(m.content)}</div>`).join('')||'<div class="m sys">Press "Ask next question".</div>';}
+function mReset(){qi=0;hist=[];mRender();mp.textContent='[\n  {"role": "system", "content": "You are the portfolio AI… PROFILE…"}\n]'}
+document.querySelectorAll('#m11mode [data-m]').forEach(b=>b.onclick=()=>{mem=+b.dataset.m;document.querySelectorAll('#m11mode [data-m]').forEach(x=>x.classList.toggle('on',x===b));mReset()});
+document.getElementById('m11reset').onclick=mReset;
+document.getElementById('m11ask').onclick=()=>{if(qi>=Q.length)return;const q=Q[qi][0];
+ const sent=[{role:'system',content:'You are the portfolio AI… PROFILE…'}].concat(mem?hist.map(({role,content})=>({role,content})):[],[{role:'user',content:q}]);
+ mp.textContent=JSON.stringify(sent,null,1).replace(/\n\s+"/g,' "').replace(/\n\s*}/g,' }');
+ let a=Q[qi][1],bad=false;
+ if(qi===1)a=mem?'The ReAct shopping agent: it decides which tool to call in a loop and must parse its own actions, so it had the most moving parts.':(bad=true,'"These"? I don\'t know which items you mean. Could you list them?');
+ hist.push({role:'user',content:q},{role:'assistant',content:a,bad});qi++;mRender()};
+mReset();
+
+/* tracker */
+const tk=document.getElementById('tk11');let saved=[];try{saved=JSON.parse(localStorage.getItem('e11track')||'[]')}catch(e){}
+tk.innerHTML=S.map((s,i)=>`<label><input type="checkbox" data-i="${i}" ${saved.includes(i)?'checked':''}> ${i+1}. ${esc(s[0])}</label>`).join('');
+function tkUpd(){const on=[...tk.querySelectorAll('input:checked')].map(x=>+x.dataset.i);try{localStorage.setItem('e11track',JSON.stringify(on))}catch(e){}
+ document.getElementById('tk11txt').textContent=`${on.length} of 10 done`+(on.length===10?' 🎉 Post it on LinkedIn!':'');document.getElementById('tk11bar').style.width=on.length*10+'%'}
+tk.querySelectorAll('input').forEach(x=>x.onchange=tkUpd);tkUpd();
+
+const C=[['What is the Week 2 challenge?','Build a portfolio AI: a ChatGPT-like page that knows your professional profile and answers HR honestly.'],['Why better than a resume PDF?','Resumes often go unopened; a link (portfolio, and even more an AI) makes people curious enough to open it.'],['Which LLM to use?','Free Groq. Traffic is tiny (one HR a day or week).'],['Most important rule in the system prompt?','Be honest. Never claim skills or work you don\'t have.'],['Which backend framework?','FastAPI (Python).'],['Minimum frontend features?','Chat window, input box, send button, auto-scroll, conversation history.'],['How do frontend and backend talk?','Via fetch API / streaming, like two people exchanging letters.'],['Why add memory?','Follow-ups like "which of these was most complex?" need earlier messages, so all user + assistant messages are sent each time.'],['What does JD matching do?','HR uploads a JD file; the backend compares it with your profile and returns match % and gaps.'],['Where to deploy?','Backend: Render or Railway. Frontend: Vercel. Then push to Git.'],['How much do you already know?','About 70%: profile, resume parsing, system prompt, history. Ask ChatGPT/Claude for backend, frontend, deploy help.'],['After finishing?','Post on LinkedIn tagging Sir, or share your frontend link in the comments.']];
+document.getElementById('e11cards').innerHTML=C.map(c=>`<button class="flip" aria-pressed="false"><div class="in"><div class="f"><small>Question</small>${esc(c[0])}</div><div class="b">${esc(c[1])}</div></div></button>`).join('');
+document.querySelectorAll('#e11cards .flip').forEach(b=>b.onclick=()=>{b.classList.toggle('on');b.setAttribute('aria-pressed',b.classList.contains('on'))});
+const T=[['0:01','Two weeks done: mini project'],['0:13','Why try it yourself first'],['0:26','Resume PDFs vs referrals'],['0:50','Portfolio website'],['1:21','Your own portfolio AI'],['1:40','Send the AI link to HR'],['2:07','HR uploads a JD'],['2:45','Step 1: candidate profile'],['3:35','Step 2: choose LLM (Groq)'],['3:51','Step 3: system prompt, be honest'],['4:39','Step 4: FastAPI backend'],['5:18','Step 5: frontend'],['5:54','Step 6: connect them'],['6:35','Step 7: memory'],['7:26','Step 8: JD matching'],['7:55','Step 9: deploy (Render/Railway, Vercel)'],['8:29','Push to Git, enhancements'],['8:48','You already know 70%'],['9:32','Post on LinkedIn'],['10:05','Next: Sir builds it']];
+const sec=s=>s.split(':').reduce((a,b)=>a*60+ +b,0);
+document.getElementById('e11ts').innerHTML=T.map(t=>`<li><a href="https://www.youtube.com/watch?v=8eACtzJnAoU&t=${sec(t[0])}s">${t[0]}</a> · ${esc(t[1])}</li>`).join('');
+document.querySelectorAll('#ai11 [data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById(b.dataset.copy).textContent);b.textContent='Copied ✓'}catch(e){b.textContent='Select & copy'}setTimeout(()=>b.textContent='Copy',1800)});
 }
 </script>
 
